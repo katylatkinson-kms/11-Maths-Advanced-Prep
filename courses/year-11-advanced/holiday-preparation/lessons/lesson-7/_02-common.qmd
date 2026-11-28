@@ -1,6 +1,6 @@
 ## Find a factor shared by every term {.psf-lesson .split-example}
 
-Division by zero is undefined. A **restriction** rules out any value that makes the original denominator zero.
+Division by zero is undefined. Exclude any value that makes the original denominator zero.
 
 :::::: {.example-pair}
 
@@ -12,7 +12,9 @@ $\dfrac{6x^2+9x}{3x}$
 
 ::: {.fragment}
 
-At $x=0$, the denominator is $3(0)=0$. Write $x\ne0$.
+[Check the denominator at zero.]{.annotation}
+
+$3(0)=0,\quad\text{so exclude }x=0.$
 
 :::
 
@@ -24,7 +26,9 @@ Factorise the numerator: $\dfrac{3x(2x+3)}{3x}$.
 
 ::: {.fragment}
 
-Cancelling $3x$ means dividing by $3x$. This step is valid only when $x\ne0$, so keep the restriction: $2x+3,\quad x\ne0$.
+[Divide by 3x. This is valid only for non-zero x.]{.annotation}
+
+$2x+3,\quad x\ne0$
 
 :::
 

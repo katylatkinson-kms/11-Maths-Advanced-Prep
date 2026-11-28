@@ -40,7 +40,8 @@ $\dfrac{x+3}{x-2}\div\dfrac{x-1}{x+3}$
 
 ::: {.fragment}
 
-Exclude $2,-3$. Also exclude $1$: the divisor would be $\dfrac04=0$.
+- **Denominators:** exclude $2,-3$.
+- **Divisor:** at $x=1$, it equals $\dfrac04=0$. Exclude $1$.
 
 :::
 

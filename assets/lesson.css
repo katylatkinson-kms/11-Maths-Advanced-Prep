@@ -53,3 +53,7 @@
 .reveal .psf-practice table { margin-top: 0; }
 
 .reveal .split-example .example-pair p { margin-block: .15em; }
+
+.reveal .solution-columns { display: grid; grid-template-columns: .85fr 1.15fr; gap: 2em; align-items: start; }
+.reveal .solution-columns table { width: 100%; font-size: .92em; margin: .25em 0; }
+.reveal .solution-columns td, .reveal .solution-columns th { padding-block: .1em; }

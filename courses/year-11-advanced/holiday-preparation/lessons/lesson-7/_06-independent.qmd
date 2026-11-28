@@ -15,24 +15,66 @@ Which values make the original denominator zero?
 
 ::: {.fragment}
 
-$x^2+x-2=(x+2)(x-1)$ excludes $-2,1$.
+[Check the original denominator.]{.annotation}
+
+$x^2+x-2=(x+2)(x-1),\quad x\ne-2,1$
+
+:::
+
+:::::: {.solution-columns}
+
+::::: {}
+
+::: {.fragment}
+
+**Choose the signed pair**
+
+$P=-12$, target sum $S=1$.
+
+| Pair | Sum |
+|:--|:--|
+| $(-1,12)$ | $11$ |
+| $(-2,6)$ | $4$ |
+| $(-3,4)$ | $1$ ✓ |
+
+:::
+
+:::::
+
+::::: {}
+
+::: {.fragment}
+
+[Split using −3 and 4.]{.annotation}
+
+$2x^2+4x-3x-6$
 
 :::
 
 ::: {.fragment}
 
-Numerator: $P=-12$, $S=1$. Pairs $(-1,12),(-2,6),(-3,4)$ sum to $11,4,1$. Select $-3,4$.
+[Group.]{.annotation}
+
+$=2x(x+2)-3(x+2)$
 
 :::
 
 ::: {.fragment}
 
-$2x^2+4x-3x-6=2x(x+2)-3(x+2)=(2x-3)(x+2)$.
+[Factorise.]{.annotation}
+
+$=(2x-3)(x+2)$
 
 :::
 
+:::::
+
+::::::
+
 ::: {.fragment}
 
-$\dfrac{(2x-3)(x+2)}{(x+2)(x-1)}=\dfrac{2x-3}{x-1},\quad x\ne-2,1$.
+[Cancel and keep the original restrictions.]{.annotation}
+
+$\dfrac{(2x-3)(x+2)}{(x+2)(x-1)}=\dfrac{2x-3}{x-1},\quad x\ne-2,1$
 
 :::

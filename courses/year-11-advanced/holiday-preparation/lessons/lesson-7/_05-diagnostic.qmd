@@ -19,7 +19,12 @@ Your simplification works. Check the original denominator at $x=4$. Try again.
 </div>
 <div data-result="b" hidden>
 
-**Correct.** The denominator $x(x-4)$ excludes $0,4$. Cancel the factor $x-4$ in $\dfrac{(x-4)(x+4)}{x(x-4)}$ to get $\dfrac{x+4}{x}$.
+**Correct.**
+
+1. Factorise the denominator: $x(x-4)$. Exclude $0,4$.
+2. Cancel the shared bracket:
+
+$\dfrac{(x-4)(x+4)}{x(x-4)}=\dfrac{x+4}{x},\quad x\ne0,4$.
 
 </div>
 <div data-result="c" hidden>
@@ -29,7 +34,7 @@ At $-4$, the numerator is zero and the denominator is $32$. The fraction equals 
 </div>
 <div data-result="d" hidden>
 
-You found the restrictions. Factorise both differences before cancelling. The squared terms belong to differences, so you cannot cancel them individually. Try again.
+The restrictions are correct. Factorise both differences, then look for a whole bracket to cancel.
 
 </div>
 </div>

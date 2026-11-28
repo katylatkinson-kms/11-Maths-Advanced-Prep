@@ -6,24 +6,65 @@ Simplify $\dfrac{3x^2+5x-2}{x^2-4}$ and state all restrictions.
 
 ::: {.fragment}
 
-$x^2-4=(x-2)(x+2)$ excludes $-2,2$.
+[Exclude the original zeros.]{.annotation}
+
+$x^2-4=(x-2)(x+2),\quad x\ne-2,2$
+
+:::
+
+:::::: {.solution-columns}
+
+::::: {}
+
+::: {.fragment}
+
+**Choose the signed pair**
+
+$P=-6$, target sum $S=5$.
+
+| Pair | Sum |
+|:--|:--|
+| $(-1,6)$ | $5$ ✓ |
+| $(-2,3)$ | $1$ |
+
+:::
+
+:::::
+
+::::: {}
+
+::: {.fragment}
+
+[Split using −1 and 6.]{.annotation}
+
+$3x^2+6x-x-2$
 
 :::
 
 ::: {.fragment}
 
-$P=-6$, $S=5$. The pairs $(-1,6),(-2,3)$ sum to $5,1$. Choose $-1,6$.
+[Group.]{.annotation}
+
+$=3x(x+2)-(x+2)$
 
 :::
 
 ::: {.fragment}
 
-$3x^2+6x-x-2=3x(x+2)-(x+2)=(3x-1)(x+2)$.
+[Factorise.]{.annotation}
+
+$=(3x-1)(x+2)$
 
 :::
 
+:::::
+
+::::::
+
 ::: {.fragment}
 
-$\dfrac{(3x-1)(x+2)}{(x-2)(x+2)}=\dfrac{3x-1}{x-2},\quad x\ne-2,2$.
+[Cancel and retain both restrictions.]{.annotation}
+
+$\dfrac{(3x-1)(x+2)}{(x-2)(x+2)}=\dfrac{3x-1}{x-2},\quad x\ne-2,2$
 
 :::

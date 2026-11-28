@@ -7,20 +7,70 @@ We are learning to multiply and divide algebraic fractions. I can use reciprocal
 
 $\dfrac{6x^2-x-2}{3x-2}$
 
+## Check your simplification
+
+$\dfrac{6x^2-x-2}{3x-2}$
+
 ::: {.fragment}
 
-The original denominator is zero at $x=\dfrac{2}{3}$. In the numerator, $P=-12$ and $S=-1$. The pairs $(1,-12),(2,-6),(3,-4)$ give sums $-11,-4,-1$. Choose $3,-4$.
+[Check the original denominator.]{.annotation} $3x-2=0$ at $x=\dfrac23$, so exclude $\dfrac23$.
+
+:::
+
+:::::: {.solution-columns}
+
+::::: {}
+
+::: {.fragment}
+
+**Choose the signed pair**
+
+$P=-12$, target sum $S=-1$.
+
+| Pair | Sum |
+|:--|:--|
+| $(1,-12)$ | $-11$ |
+| $(2,-6)$ | $-4$ |
+| $(3,-4)$ | $-1$ ✓ |
+
+:::
+
+:::::
+
+::::: {}
+
+::: {.fragment}
+
+[Split using 3 and −4.]{.annotation}
+
+$6x^2+3x-4x-2$
 
 :::
 
 ::: {.fragment}
 
-$6x^2+3x-4x-2=3x(2x+1)-2(2x+1)=(3x-2)(2x+1)$
+[Group the matching brackets.]{.annotation}
+
+$=3x(2x+1)-2(2x+1)$
 
 :::
 
 ::: {.fragment}
 
-$\dfrac{(3x-2)(2x+1)}{3x-2}=2x+1,\quad x\ne\dfrac{2}{3}$.
+[Take out the common bracket.]{.annotation}
+
+$=(3x-2)(2x+1)$
+
+:::
+
+:::::
+
+::::::
+
+::: {.fragment}
+
+[Cancel the common factor. Keep the restriction.]{.annotation}
+
+$\dfrac{(3x-2)(2x+1)}{3x-2}=2x+1,\quad x\ne\dfrac23$
 
 :::

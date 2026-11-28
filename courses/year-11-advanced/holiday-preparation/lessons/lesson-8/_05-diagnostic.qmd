@@ -24,7 +24,11 @@ You found the divisor zero. Check its original denominator $x+4$ too. Try again.
 </div>
 <div data-result="c" hidden>
 
-**Correct.** At $5$ the first fraction is undefined. At $-4$ the second is undefined. At $3$ the divisor equals zero, so the quotient is undefined.
+**Correct.**
+
+- $x=5$: the first denominator is zero.
+- $x=-4$: the second denominator is zero.
+- $x=3$: the divisor equals zero.
 
 </div>
 <div data-result="d" hidden>

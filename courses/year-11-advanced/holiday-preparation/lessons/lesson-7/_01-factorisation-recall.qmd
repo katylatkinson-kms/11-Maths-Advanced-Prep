@@ -4,28 +4,116 @@ We are learning to simplify algebraic fractions. I can cancel common factors and
 
 Close your notes. Factorise both expressions before selecting Next.
 
-**A.** $3x^2-10x+8$ &emsp; **B.** $8x^2+4x-12$
+**A.** $3x^2-10x+8$ · **B.** $8x^2+4x-12$
+
+:::::: {.solution-columns}
+
+::::: {}
 
 ::: {.fragment}
 
-**A.** $P=24$, $S=-10$. The pairs $(-1,-24),(-2,-12),(-3,-8),(-4,-6)$ sum to $-25,-14,-11,-10$. Choose $-4,-6$.
+**Choose the signed pair**
+
+$P=24$, target sum $S=-10$.
+
+| Pair | Sum |
+|:--|:--|
+| $(-1,-24)$ | $-25$ |
+| $(-2,-12)$ | $-14$ |
+| $(-3,-8)$ | $-11$ |
+| $(-4,-6)$ | $-10$ ✓ |
+
+:::
+
+:::::
+
+::::: {}
+
+::: {.fragment}
+
+[A. Split the middle term.]{.annotation}
+
+$3x^2-6x-4x+8$
 
 :::
 
 ::: {.fragment}
 
-$3x^2-6x-4x+8=3x(x-2)-4(x-2)=(3x-4)(x-2)$
+[Group.]{.annotation}
+
+$=3x(x-2)-4(x-2)$
 
 :::
 
 ::: {.fragment}
 
-**B.** Take out 4: $4(2x^2+x-3)$. For $P=-6$, $S=1$, choose $-2,3$ from $(-1,6),(-2,3)$; the sums are $5,1$.
+[Factorise.]{.annotation}
+
+$=(3x-4)(x-2)$
+
+:::
+
+:::::
+
+::::::
+
+## Recall B: take out the common factor
+
+$8x^2+4x-12$
+
+::: {.fragment}
+
+[Take out 4.]{.annotation}
+
+$=4(2x^2+x-3)$
+
+:::
+
+:::::: {.solution-columns}
+
+::::: {}
+
+::: {.fragment}
+
+**Choose the signed pair**
+
+$P=-6$, target sum $S=1$.
+
+| Pair | Sum |
+|:--|:--|
+| $(-1,6)$ | $5$ |
+| $(-2,3)$ | $1$ ✓ |
+
+:::
+
+:::::
+
+::::: {}
+
+::: {.fragment}
+
+[Split the middle term.]{.annotation}
+
+$=4(2x^2-2x+3x-3)$
 
 :::
 
 ::: {.fragment}
 
-$4(2x^2-2x+3x-3)=4[2x(x-1)+3(x-1)]=4(2x+3)(x-1)$
+[Group.]{.annotation}
+
+$=4[2x(x-1)+3(x-1)]$
 
 :::
+
+::: {.fragment}
+
+[Factorise.]{.annotation}
+
+$=4(2x+3)(x-1)$
+
+:::
+
+:::::
+
+::::::

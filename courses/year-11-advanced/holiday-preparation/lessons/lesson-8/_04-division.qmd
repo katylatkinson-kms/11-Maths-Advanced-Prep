@@ -12,7 +12,8 @@ $\dfrac{x^2-9}{x+4}\div\dfrac{x-3}{x+4}$
 
 ::: {.fragment}
 
-Exclude $-4$ from the denominators and $3$ from the divisor zero.
+- **Denominators:** exclude $-4$.
+- **Divisor:** exclude $3$ because $x-3=0$.
 
 :::
 
@@ -59,11 +60,12 @@ $\dfrac{(x-3)(x+3)}{x+4}\times\dfrac{x+4}{x+3}=x-3$, $x\ne-4,-3$.
 
 ::::::
 
-::: {.fragment}
+## Try a reciprocal without notes
 
-**Try without notes.** Simplify $\dfrac{x+3}{x-2}\div(x+3)$ and give all restrictions.
+$\dfrac{x+3}{x-2}\div(x+3)$
 
-:::
+1. Simplify on paper.
+2. State the excluded values.
 
 ::: {.fragment}
 

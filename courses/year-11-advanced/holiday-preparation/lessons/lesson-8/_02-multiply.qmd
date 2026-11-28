@@ -1,6 +1,8 @@
 ## Multiply and cancel whole factors {.psf-lesson .split-example}
 
-Record the zeros of both original denominators. Factorise, cancel common factors and multiply what remains.
+1. Exclude the zeros of both denominators.
+2. Factorise and cancel shared factors.
+3. Multiply what remains.
 
 :::::: {.example-pair}
 

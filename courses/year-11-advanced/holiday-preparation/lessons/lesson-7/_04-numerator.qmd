@@ -65,14 +65,30 @@ $x\ne\dfrac43,2$. The original denominator is the same.
 
 ::::::
 
+## Compare the numerators
+
+What remains on top? Try both on paper.
+
+**A.** $\dfrac{x+5}{(x+5)(x-2)}$ &emsp; **B.** $\dfrac{3(x+5)}{(x+5)(x-2)}$
+
 ::: {.fragment}
 
-**Compare on paper.** What remains on top in $\dfrac{x+5}{(x+5)(x-2)}$ and $\dfrac{3(x+5)}{(x+5)(x-2)}$?
+[A. The whole numerator divides out.]{.annotation}
+
+$\dfrac{1}{x-2}$
 
 :::
 
 ::: {.fragment}
 
-$\dfrac{1}{x-2}$ and $\dfrac{3}{x-2}$, respectively. Both exclude $-5,2$. Only the second numerator has a factor of $3$ left.
+[B. The factor 3 stays on top.]{.annotation}
+
+$\dfrac{3}{x-2}$
+
+:::
+
+::: {.fragment}
+
+Both original denominators exclude $-5$ and $2$.
 
 :::

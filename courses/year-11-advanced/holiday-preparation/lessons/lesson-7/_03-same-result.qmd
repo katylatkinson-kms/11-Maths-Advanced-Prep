@@ -61,6 +61,7 @@ $\dfrac{(x+3)(x+3)}{x+3}=x+3,\quad x\ne-3$.
 
 ::: {.fragment}
 
-Only the right-hand fraction accepts $3$: its denominator is $6$. The left denominator would be zero.
+- **Left:** $3-3=0$. The fraction is undefined.
+- **Right:** $3+3=6$. You can use $x=3$.
 
 :::
