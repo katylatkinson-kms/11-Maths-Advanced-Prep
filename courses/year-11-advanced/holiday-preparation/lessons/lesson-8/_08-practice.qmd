@@ -1,0 +1,13 @@
+## Textbook practice {#practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024). **Record all excluded values for every fraction.**
+
+| Time | Core practice |
+|:--|:--|
+| 7 min | Exercise 5C, p. 377, Q3(a, c, g). Multiply and show the factors you cancel. |
+| 9 min | Exercise 5C, p. 377, Q4(a, c, h). Mark the divisor zeros before taking reciprocals. |
+| 8 min | Exercise 5C, p. 377, Q3(h), Q4(e), Q3(d), Q4(i). Work in this order. |
+| 11 min | Exercise 5D, p. 382, Q5(c, a). Factorise and simplify the longer products. |
+| 5 min | Check simplified answers on p. 908 and restrictions in the original expression. Redo a missed part. If all are correct, explain why 5C Q4(a) excludes zero. |
+
+[Return to unit](../units/factorising-and-algebraic-fractions.qmd) · [Return to program](../index.qmd)

@@ -1,0 +1,78 @@
+## Divide using a reciprocal {.psf-lesson .split-example}
+
+Record the original restrictions before inverting the second fraction.
+
+:::::: {.example-pair}
+
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\dfrac{x^2-9}{x+4}\div\dfrac{x-3}{x+4}$
+
+::: {.fragment}
+
+Exclude $-4$ from the denominators and $3$ from the divisor zero.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{(x-3)(x+3)}{x+4}\times\dfrac{x+4}{x-3}$
+
+:::
+
+::: {.fragment}
+
+$=x+3,\quad x\ne-4,3$.
+
+:::
+
+:::::
+
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$\dfrac{x^2-9}{x+4}\div\dfrac{x+3}{x+4}$
+
+1. Predict which restriction changes.
+2. Simplify on paper.
+
+:::
+
+::: {.fragment}
+
+Exclude $-4,-3$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{(x-3)(x+3)}{x+4}\times\dfrac{x+4}{x+3}=x-3$, $x\ne-4,-3$.
+
+:::
+
+:::::
+
+::::::
+
+::: {.fragment}
+
+**Try without notes.** Simplify $\dfrac{x+3}{x-2}\div(x+3)$ and give all restrictions.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{x+3}{x-2}\times\dfrac{1}{x+3}=\dfrac{1}{x-2},\quad x\ne2,-3$.
+
+:::
+
+::: {.fragment}
+
+If you wrote $x-2$, the $x+3$ factors divide to give $1$. The factor $x-2$ stays in the denominator.
+
+:::

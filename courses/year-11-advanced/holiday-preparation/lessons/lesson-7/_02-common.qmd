@@ -1,0 +1,66 @@
+## Find a factor shared by every term {.psf-lesson .split-example}
+
+Factorise the denominator, record its zeros, then factorise the numerator and cancel whole common factors.
+
+:::::: {.example-pair}
+
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\dfrac{6x^2+9x}{3x}$
+
+::: {.fragment}
+
+The denominator $3x$ requires $x\ne0$.
+
+:::
+
+::: {.fragment}
+
+Factorise the numerator: $\dfrac{3x(2x+3)}{3x}$.
+
+:::
+
+::: {.fragment}
+
+Divide top and bottom by $3x$: $2x+3,\quad x\ne0$.
+
+:::
+
+:::::
+
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$\dfrac{6x^2+9}{3x}$
+
+1. Identify the shared factor.
+2. Simplify and give the restriction.
+
+:::
+
+::: {.fragment}
+
+$x\ne0$. The numerator is $3(2x^2+3)$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{3(2x^2+3)}{3x}=\dfrac{2x^2+3}{x},\quad x\ne0$.
+
+:::
+
+::: {.fragment}
+
+The constant $9$ has no factor of $x$.
+
+:::
+
+:::::
+
+::::::

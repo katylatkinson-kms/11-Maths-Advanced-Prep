@@ -1,0 +1,78 @@
+## What remains in the numerator? {.psf-lesson .split-example}
+
+Use the denominator from the recall. Keep both original restrictions.
+
+:::::: {.example-pair}
+
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\dfrac{x-2}{3x^2-10x+8}$
+
+::: {.fragment}
+
+$(3x-4)(x-2)=0$ at $x=\dfrac43,2$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{x-2}{x-2}\times\dfrac{1}{3x-4}$
+
+:::
+
+::: {.fragment}
+
+A non-zero factor divided by itself is $1$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{1}{3x-4},\quad x\ne\dfrac43,2$.
+
+:::
+
+:::::
+
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$\dfrac{3x-4}{3x^2-10x+8}$
+
+1. Predict which factor cancels.
+2. Simplify with both restrictions.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{3x-4}{(3x-4)(x-2)}=\dfrac{1}{x-2}$
+
+:::
+
+::: {.fragment}
+
+$x\ne\dfrac43,2$. The original denominator is the same.
+
+:::
+
+:::::
+
+::::::
+
+::: {.fragment}
+
+**Compare on paper.** What remains on top in $\dfrac{x+5}{(x+5)(x-2)}$ and $\dfrac{3(x+5)}{(x+5)(x-2)}$?
+
+:::
+
+::: {.fragment}
+
+$\dfrac{1}{x-2}$ and $\dfrac{3}{x-2}$, respectively. Both exclude $-5,2$. Only the second numerator has a factor of $3$ left.
+
+:::

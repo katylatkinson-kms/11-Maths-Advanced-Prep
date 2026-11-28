@@ -1,5 +1,7 @@
 ## Recall: factorise fully
 
+We are learning to simplify algebraic fractions. I can cancel common factors and retain every restriction from the original denominator.
+
 Close your notes. Factorise both expressions before selecting Next.
 
 **A.** $3x^2-10x+8$ &emsp; **B.** $8x^2+4x-12$

@@ -1,0 +1,13 @@
+## Textbook practice {#practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024). **Record all excluded values for every fraction.**
+
+| Time | Core practice |
+|:--|:--|
+| 6 min | Exercise 5C, p. 376, Q1(a, b, e). Simplify the monomial fractions. |
+| 8 min | Exercise 5C, p. 376, Q2(c, i, j, l). Factorise the whole numerator. |
+| 10 min | Exercise 5D, p. 382, Q4(a, c, d). For (d), check both denominator factors. |
+| 11 min | Exercise 5D, p. 382, Q4(h, e, g, f). Work in this order without a method prompt. |
+| 5 min | Check the simplified forms on p. 908. Test restrictions in the original denominators. Redo one missed part. |
+
+[Return to unit](../units/factorising-and-algebraic-fractions.qmd) · [Return to program](../index.qmd)

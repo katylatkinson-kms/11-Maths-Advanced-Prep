@@ -1,0 +1,33 @@
+---
+pagetitle: "Lesson 8 | Multiplying and dividing algebraic fractions"
+order: 8
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-8/_01-fraction-recall.qmd >}}
+
+{{< include lesson-8/_02-multiply.qmd >}}
+
+{{< include lesson-8/_03-operation.qmd >}}
+
+{{< include lesson-8/_04-division.qmd >}}
+
+{{< include lesson-8/_05-diagnostic.qmd >}}
+
+{{< include lesson-8/_06-independent.qmd >}}
+
+{{< include lesson-8/_07-retry.qmd >}}
+
+{{< include lesson-8/_08-practice.qmd >}}

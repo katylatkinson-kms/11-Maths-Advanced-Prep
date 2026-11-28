@@ -1,0 +1,66 @@
+## Multiply and cancel whole factors {.psf-lesson .split-example}
+
+Record the zeros of both original denominators. Factorise, cancel common factors and multiply what remains.
+
+:::::: {.example-pair}
+
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\dfrac{x^2-9}{5x}\times\dfrac{10}{x-3}$
+
+::: {.fragment}
+
+Exclude $0,3$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{(x-3)(x+3)}{5x}\times\dfrac{10}{x-3}$
+
+:::
+
+::: {.fragment}
+
+Cancel $x-3$. Dividing $10$ and $5$ by $5$ leaves $2$ above.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{2(x+3)}{x},\quad x\ne0,3$.
+
+:::
+
+:::::
+
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$\dfrac{x^2-9}{5x}\times\dfrac{10}{x+3}$
+
+1. Predict which bracket survives.
+2. Simplify and state the restrictions.
+
+:::
+
+::: {.fragment}
+
+Exclude $0,-3$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{(x-3)(x+3)}{5x}\times\dfrac{10}{x+3}=\dfrac{2(x-3)}{x}$, $x\ne0,-3$.
+
+:::
+
+:::::
+
+::::::

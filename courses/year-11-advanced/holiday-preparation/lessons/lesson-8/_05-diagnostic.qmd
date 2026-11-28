@@ -1,0 +1,37 @@
+## Which values must be excluded?
+
+Choose all the restrictions in a single answer for $\dfrac{x+2}{x-5}\div\dfrac{x-3}{x+4}$.
+
+<div class="index-check" role="group" aria-label="Choose one answer">
+
+<button type="button" data-choice="a" aria-pressed="false">A. $5,-4$</button>
+<button type="button" data-choice="b" aria-pressed="false">B. $5,3$</button>
+<button type="button" data-choice="c" aria-pressed="false">C. $5,-4,3$</button>
+<button type="button" data-choice="d" aria-pressed="false">D. $5,-4,3,-2$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite" aria-atomic="true">
+<div data-result="a" hidden>
+
+You found both denominator zeros. What is the divisor at $x=3$? Try again.
+
+</div>
+<div data-result="b" hidden>
+
+You found the divisor zero. Check its original denominator $x+4$ too. Try again.
+
+</div>
+<div data-result="c" hidden>
+
+**Correct.** At $5$ the first fraction is undefined. At $-4$ the second is undefined. At $3$ the divisor equals zero, so the quotient is undefined.
+
+</div>
+<div data-result="d" hidden>
+
+At $-2$, only the first numerator equals zero. The divisor is defined and non-zero, so the quotient equals zero. Try again.
+
+</div>
+</div>
+
+<button class="reset-check" type="button" hidden>Try again from the start</button>

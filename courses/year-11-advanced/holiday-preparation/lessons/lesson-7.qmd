@@ -1,0 +1,33 @@
+---
+pagetitle: "Lesson 7 | Simplifying algebraic fractions"
+order: 7
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-7/_01-factorisation-recall.qmd >}}
+
+{{< include lesson-7/_02-common.qmd >}}
+
+{{< include lesson-7/_03-same-result.qmd >}}
+
+{{< include lesson-7/_04-numerator.qmd >}}
+
+{{< include lesson-7/_05-diagnostic.qmd >}}
+
+{{< include lesson-7/_06-independent.qmd >}}
+
+{{< include lesson-7/_07-retry.qmd >}}
+
+{{< include lesson-7/_08-practice.qmd >}}

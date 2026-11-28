@@ -1,0 +1,38 @@
+## Independent check
+
+$\dfrac{2x^2+x-6}{x^2-1}\div\dfrac{2x-3}{x+1}$
+
+1. Simplify fully on paper.
+2. State every excluded value.
+
+<button type="button" class="reset-check" aria-expanded="false" aria-controls="fraction-hint" onclick="document.getElementById('fraction-hint').hidden=false; this.setAttribute('aria-expanded','true'); this.disabled=true">Show a hint</button>
+
+<div id="fraction-hint" hidden>
+
+Check both denominators. Then ask when the divisor equals zero.
+
+</div>
+
+::: {.fragment}
+
+$x^2-1=(x-1)(x+1)$ excludes $\pm1$. The divisor also vanishes at $x=\dfrac32$.
+
+:::
+
+::: {.fragment}
+
+$P=-12$, $S=1$. Pairs $(-1,12),(-2,6),(-3,4)$ sum to $11,4,1$. Choose $-3,4$.
+
+:::
+
+::: {.fragment}
+
+$2x^2+4x-3x-6=2x(x+2)-3(x+2)=(2x-3)(x+2)$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{(2x-3)(x+2)}{(x-1)(x+1)}\times\dfrac{x+1}{2x-3}=\dfrac{x+2}{x-1},\quad x\ne-1,1,\dfrac32$.
+
+:::

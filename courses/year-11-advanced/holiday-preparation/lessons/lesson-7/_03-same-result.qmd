@@ -1,0 +1,66 @@
+## Same result, different restrictions {.psf-lesson .split-example}
+
+Record the restriction before cancelling the bracket.
+
+:::::: {.example-pair}
+
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\dfrac{x^2-9}{x-3}$
+
+::: {.fragment}
+
+$x-3=0$ at $x=3$. Exclude $3$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{(x-3)(x+3)}{x-3}=x+3,\quad x\ne3$.
+
+:::
+
+:::::
+
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$\dfrac{x^2+6x+9}{x+3}$
+
+1. Record the excluded value.
+2. Factorise and simplify.
+
+:::
+
+::: {.fragment}
+
+Exclude $-3$. The numerator is a perfect square.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{(x+3)(x+3)}{x+3}=x+3,\quad x\ne-3$.
+
+:::
+
+:::::
+
+::::::
+
+::: {.fragment}
+
+**Quick check.** Which original fraction accepts $x=3$?
+
+:::
+
+::: {.fragment}
+
+Only the right-hand fraction accepts $3$: its denominator is $6$. The left denominator would be zero.
+
+:::

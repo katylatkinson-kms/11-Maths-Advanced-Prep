@@ -1,0 +1,73 @@
+## Same fractions, different operation {.psf-lesson .split-example}
+
+For division, both fractions must be defined and the divisor must be non-zero.
+
+:::::: {.example-pair}
+
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\dfrac{x+3}{x-2}\times\dfrac{x-1}{x+3}$
+
+::: {.fragment}
+
+Exclude $2,-3$ from the original denominators.
+
+:::
+
+::: {.fragment}
+
+Cancel $x+3$: $\dfrac{x-1}{x-2},\quad x\ne2,-3$.
+
+:::
+
+:::::
+
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$\dfrac{x+3}{x-2}\div\dfrac{x-1}{x+3}$
+
+1. Find every restriction.
+2. Invert the divisor.
+3. Simplify.
+
+:::
+
+::: {.fragment}
+
+Exclude $2,-3$. Also exclude $1$: the divisor would be $\dfrac04=0$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{x+3}{x-2}\times\dfrac{x+3}{x-1}$
+
+:::
+
+::: {.fragment}
+
+$=\dfrac{(x+3)^2}{(x-2)(x-1)},\quad x\ne2,-3,1$.
+
+:::
+
+:::::
+
+::::::
+
+::: {.fragment}
+
+**Quick check.** Can you use $x=1$ on the left?
+
+:::
+
+::: {.fragment}
+
+Yes. The product equals zero. On the right, substituting $1$ would divide by zero.
+
+:::

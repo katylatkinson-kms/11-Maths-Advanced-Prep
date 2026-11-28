@@ -32,7 +32,7 @@ Split the middle term and factorise by grouping.
 :::
 
 ::: {.unit-lesson}
-7\. Simplifying algebraic fractions [Planned]{.planned}
+[7. Simplifying algebraic fractions](../lessons/lesson-7.qmd)
 
 Cancel common factors and record excluded values.
 
@@ -40,7 +40,7 @@ Cancel common factors and record excluded values.
 :::
 
 ::: {.unit-lesson}
-8\. Multiplying and dividing algebraic fractions [Planned]{.planned}
+[8. Multiplying and dividing algebraic fractions](../lessons/lesson-8.qmd)
 
 Factorise, take a reciprocal when dividing and identify restrictions.
 
