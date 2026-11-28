@@ -15,4 +15,6 @@ Choose a unit to see its lessons. Work in order and finish each unit with a shor
 [[Unit 04 · Lessons 12–17]{.tile-meta} [ax² + bx + c]{.tile-maths aria-hidden="true"} [Quadratics]{.tile-title}](units/quadratics.qmd){.unit-tile}
 
 [[Unit 05 · Lessons 18–20]{.tile-meta} [y = mx + b]{.tile-maths aria-hidden="true"} [Simultaneous equations]{.tile-title}](units/simultaneous-equations.qmd){.unit-tile}
+
+[[Units 01–05]{.tile-meta} [My reflections]{.tile-title}](reflections.qmd){.unit-tile .reflections-tile}
 :::

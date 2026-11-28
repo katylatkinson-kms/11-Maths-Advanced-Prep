@@ -206,14 +206,20 @@ button:focus-visible {
 }
 .gold-band { padding: .65rem 1rem; margin-bottom: 1.5rem; background: var(--prep-gold); }
 .gold-band p, .program-grid p, .unit-lesson p:last-child { margin: 0; }
-.program-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin: 2rem 0; }
+.program-grid { display: grid; grid-auto-rows: 1fr; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin: 2rem 0; }
 .program-grid > p { display: flex; }
 .unit-tile { position: relative; width: 100%; display: grid; gap: .55rem; align-content: start;
   padding: 1.15rem 1.35rem; border: 1px solid #b5cbca; border-top: 4px solid var(--prep-teal);
   background: #f5f9f8; text-decoration: none; color: var(--prep-ink); }
 .unit-tile:hover, .unit-tile:focus-visible { background: #fff8e7; border-color: var(--prep-teal); }
-.tile-maths { font: italic 1.7rem Georgia,serif; color: var(--prep-teal); }
+.tile-maths { font: italic 1.1rem/1.35 Georgia, serif; color: var(--prep-teal); }
 .tile-title { font-size: 1.24rem; line-height: 1.25; font-weight: 720; padding-right: 1.7rem; }
+.tile-title { min-height: 2.5em; }
+.reflections-tile { border-top-color: #bd9236; }
+.reflections-tile .tile-title { grid-row: 3; }
+.reflections-tile::before { content: ""; grid-row: 2; height: 1.485rem; }
+.reflection-summary { padding-bottom: 1rem; border-bottom: 1px solid var(--prep-line); }
+.reflection-summary dd { white-space: pre-wrap; overflow-wrap: anywhere; }
 .unit-tile::after { content: '→'; position: absolute; bottom: 1rem; right: 1rem; color: var(--prep-teal); }
 .unit-back { font-weight: 650; }
 .unit-lesson { padding: .9rem 0; border-bottom: 1px solid var(--prep-line); }
