@@ -83,6 +83,10 @@ Open with a brief recap of the rules or procedures students will use. Include a 
 
 Write multi-step student instructions as a numbered list with one action per line. Use bullets for independent reminders and keep a single short prompt on one line. Keep all the instructions for a paper attempt visible together while students work.
 
+For complex worked examples, give each mathematical decision its own line. Place a short cue beside the working it explains. Reveal one decision per click and keep earlier working visible. When students compare options, align them and show why the selected option works. For example, list each factor pair beside its sum and highlight the pair that meets the target. A single-step example can use one reveal.
+
+Check the slide after its final reveal. If it feels crowded, move recall or the independent check to a separate slide. Keep the complete worked example visible during the matching “Your turn” question.
+
 ## Worked examples and paper attempts
 
 Use Lesson 1’s example-pair layout and cumulative reveals:
