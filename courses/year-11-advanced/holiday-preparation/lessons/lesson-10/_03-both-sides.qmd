@@ -43,9 +43,10 @@ $\dfrac{5x}{5}=\dfrac{30}{5}\quad\Rightarrow\quad x=6$
 
 <h3>Your turn</h3>
 
-$4(2x-3)=3(x-6)$
+$2(5-3x)=3(2x+7)$
 
-Only $+6$ changes to $-6$. Solve on paper and leave your answer as an exact fraction.
+1. Solve on paper.
+2. Give your answer as an exact fraction.
 
 :::
 ::: {.fragment}
@@ -53,14 +54,14 @@ Only $+6$ changes to $-6$. Solve on paper and leave your answer as an exact frac
 [Check your working]{.annotation}
 
 $\begin{aligned}
-8x-12&=3x-18\\
-5x-12&=-18\\
-5x&=-6\\
-\dfrac{5x}{5}&=\dfrac{-6}{5}\\
-x&=-\dfrac65
+10-6x&=6x+21\\
+10&=12x+21\\
+-11&=12x\\
+\dfrac{-11}{12}&=\dfrac{12x}{12}\\
+x&=-\dfrac{11}{12}
 \end{aligned}$
 
-The right-hand constant changes sign; the solving method stays the same.
+Adding $6x$ to both sides gathers the unknown terms on the right. Then subtract $21$ and divide by $12$.
 
 :::
 :::::

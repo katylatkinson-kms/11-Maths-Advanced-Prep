@@ -1,6 +1,6 @@
 ## Check in the original equation {#substitution}
 
-We found $x=2$ for $5x-2(x-3)=x+10$. Substitute into the **original equation** so an expansion error cannot hide in the check.
+We found $x=2$ for $2x+7=8-3(2x-5)$. Substitute into the **original equation** so an expansion error cannot hide in the check.
 
 :::::: {.example-pair}
 ::::: {.model}
@@ -9,17 +9,7 @@ We found $x=2$ for $5x-2(x-3)=x+10$. Substitute into the **original equation** s
 
 ::: {.fragment}
 
-$5(2)-2(2-3)$
-
-:::
-::: {.fragment}
-
-$=10-2(-1)$
-
-:::
-::: {.fragment}
-
-$=10+2=12$
+$2(2)+7=4+7=11$
 
 :::
 :::::
@@ -28,12 +18,22 @@ $=10+2=12$
 
 <h3>Right-hand side</h3>
 
-$2+10=12$
+$8-3\bigl(2(2)-5\bigr)$
 
 :::
 ::: {.fragment}
 
-Both sides equal $12$, so $x=2$ is a solution.
+$=8-3(-1)$
+
+:::
+::: {.fragment}
+
+$=8+3=11$
+
+:::
+::: {.fragment}
+
+Both sides equal $11$, so $x=2$ is a solution.
 
 :::
 :::::
@@ -41,12 +41,15 @@ Both sides equal $12$, so $x=2$ is a solution.
 
 ::: {.fragment}
 
-**On paper:** check your solution $x=15$ in $4(x-3)=2x+18$. Calculate each side separately before selecting Next.
+**On paper:** check $x=4$ in $7x+5=3(4x-5)$.
+
+1. Calculate each side separately.
+2. Select Next to compare your check.
 
 :::
 ::: {.fragment}
 
-$\text{LHS}=4(15-3)=48,\qquad \text{RHS}=2(15)+18=48.$
+$\text{LHS}=7(4)+5=33,\qquad \text{RHS}=3\bigl(4(4)-5\bigr)=33.$
 
 The two sides agree, so the solution is verified.
 

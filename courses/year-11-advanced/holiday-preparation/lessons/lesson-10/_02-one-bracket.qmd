@@ -43,9 +43,9 @@ $\dfrac{2x}{2}=\dfrac{6}{2}\quad\Rightarrow\quad x=3$
 
 <h3>Your turn</h3>
 
-$4(x-3)=2x+18$
+$7x+5=3(4x-5)$
 
-Only the sign inside the bracket changes. What changes after expansion? Solve on paper.
+Solve on paper, choosing operations that keep both sides equal.
 
 :::
 ::: {.fragment}
@@ -53,14 +53,14 @@ Only the sign inside the bracket changes. What changes after expansion? Solve on
 [Check your working]{.annotation}
 
 $\begin{aligned}
-4x-12&=2x+18\\
-2x-12&=18\\
-2x&=30\\
-\dfrac{2x}{2}&=\dfrac{30}{2}\\
-x&=15
+7x+5&=12x-15\\
+5&=5x-15\\
+20&=5x\\
+\dfrac{20}{5}&=\dfrac{5x}{5}\\
+x&=4
 \end{aligned}$
 
-The constant is now $-12$, so add $12$ to both sides.
+Subtracting $7x$ keeps the remaining $x$-coefficient positive. Then add $15$ and divide by $5$.
 
 :::
 :::::

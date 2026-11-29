@@ -96,7 +96,11 @@ Use Lesson 1’s example-pair layout and cumulative reveals:
 3. Reveal the matching “Your turn” question on the right. Keep the complete example visible while the student works on paper.
 4. Let the student select Next to reveal the full solution beside the model. Use consistent notation so students can compare corresponding steps.
 
-Choose numbers deliberately using Craig Barton’s approach to variation. Decide what students should notice. Where useful, vary one feature and invite a prediction. In Lesson 1, doubling the denominator coefficient changes the result from \(18a^4\) to \(9a^4\). Check whether a coefficient of one, a zero term or cancelling negatives would hide the step being taught. Use such cases deliberately when they illustrate the intended point.
+Choose numbers deliberately using Craig Barton’s approach to variation. Decide what students should notice. Controlled changes to one feature can be used within an explanation or worked comparison.
+
+For each “Your turn” question, assess the same skill as the model using a significantly different expression or equation. Change the structure or arrangement as well as the numbers where appropriate: for example, change which side contains the brackets, the order of terms or the operations needed after simplification. Students should have to choose and apply the method, rather than copy the model with one number or sign changed. Keep the difficulty comparable and avoid introducing an untaught skill.
+
+Check whether a coefficient of one, a zero term or cancelling negatives would hide the step being taught. Use such cases deliberately when they illustrate the intended point.
 
 Typeset every mathematical fraction with `\frac` or `\dfrac`, including in questions, answer options and feedback. Keep significant steps on separate lines. Use diagrams when they clarify the procedure.
 
