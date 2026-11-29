@@ -1,15 +1,34 @@
-## Check in the original equation {#substitution}
+## Check in the original equation {#substitution .substitution-check}
 
-We found $x=2$ for $2x+7=8-3(2x-5)$. Substitute into the **original equation** so an expansion error cannot hide in the check.
+Check whether $x=2$ solves $5x-2(x-3)=x+10$.
+
+Replace **every** $\mathbf{x}$ with $\mathbf{(2)}$. Matching blue symbols show exactly what changes; keep all other numbers and operations.
 
 :::::: {.example-pair}
 ::::: {.model}
 
 <h3>Left-hand side</h3>
 
+$\mathrm{LHS}=5\mathbf{x}-2(\mathbf{x}-3)$
+
 ::: {.fragment}
 
-$2(2)+7=4+7=11$
+$\phantom{\mathrm{LHS}}=5\mathbf{(2)}-2\bigl(\mathbf{(2)}-3\bigr)$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=10-2(-1)$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=10+2$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=12$
 
 :::
 :::::
@@ -18,22 +37,17 @@ $2(2)+7=4+7=11$
 
 <h3>Right-hand side</h3>
 
-$8-3\bigl(2(2)-5\bigr)$
+$\mathrm{RHS}=\mathbf{x}+10$
 
 :::
 ::: {.fragment}
 
-$=8-3(-1)$
+$\phantom{\mathrm{RHS}}=\mathbf{(2)}+10$
 
 :::
 ::: {.fragment}
 
-$=8+3=11$
-
-:::
-::: {.fragment}
-
-Both sides equal $11$, so $x=2$ is a solution.
+$\phantom{\mathrm{RHS}}=12$
 
 :::
 :::::
@@ -41,16 +55,8 @@ Both sides equal $11$, so $x=2$ is a solution.
 
 ::: {.fragment}
 
-**On paper:** check $x=4$ in $7x+5=3(4x-5)$.
+$\mathrm{LHS}=\mathrm{RHS}$, so $x=2$ is a solution.
 
-1. Calculate each side separately.
-2. Select Next to compare your check.
-
-:::
-::: {.fragment}
-
-$\text{LHS}=7(4)+5=33,\qquad \text{RHS}=3\bigl(4(4)-5\bigr)=33.$
-
-The two sides agree, so the solution is verified.
+If the values differ, write $\mathrm{LHS}\ne\mathrm{RHS}$: the tested value does not satisfy the equation.
 
 :::

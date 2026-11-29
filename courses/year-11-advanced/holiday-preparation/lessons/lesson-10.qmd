@@ -28,6 +28,8 @@ format:
 
 {{< include lesson-10/_06-substitution.qmd >}}
 
+{{< include lesson-10/_06b-substitution-practice.qmd >}}
+
 {{< include lesson-10/_07-readiness.qmd >}}
 
 {{< include lesson-10/_08-practice.qmd >}}
