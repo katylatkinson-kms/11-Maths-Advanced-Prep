@@ -56,9 +56,7 @@ A successful build alone does not mean the live website has been updated. The pu
 | Path | Purpose |
 | --- | --- |
 | `_quarto.yml` | Website configuration, navigation and render scope |
-| `index.qmd` | Homepage |
-| `courses/year-11-advanced/index.qmd` | Course page |
-| `courses/year-11-advanced/holiday-preparation/index.qmd` | Unit tile directory |
+| `index.qmd` | Holiday program homepage with instructions, five units and My reflections. Former landing page addresses redirect here. |
 | `courses/year-11-advanced/holiday-preparation/lessons/_metadata.yml` | Reveal.js defaults scoped to lessons |
 | `assets/styles.css` | Shared webpage styling |
 | `assets/lesson.css` | Slide typography, maths and touch controls |

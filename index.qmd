@@ -1,32 +1,27 @@
 ---
-title: "Year 11 Mathematics Advanced"
-subtitle: "Holiday preparation"
-pagetitle: "Year 11 Mathematics Advanced Holiday Preparation"
+title: "Holiday preparation program"
+subtitle: "Year 11 Mathematics Advanced"
+aliases:
+  - /courses/year-11-advanced/index.html
+  - /courses/year-11-advanced/holiday-preparation/index.html
 ---
 
-::: {.gold-band}
-Choose well. Prepare well. Study with intention.
-:::
+Start with Unit 1 and work through the lessons in order. Have paper, a pen and your Year 10 Cambridge textbook ready.
 
-Build your algebra fluency before Year 11. Work through the five units at your own pace with paper, a pen and your Year 10 Cambridge textbook.
+1. **Work through the lesson (15–20 minutes).** Try each question on paper before revealing the working.
+2. **Practise (about 40 minutes).** Complete the selected textbook questions, check your answers and correct any errors.
+3. **Reflect at the end of each unit.** Record what you can do independently and what you’ll practise next.
 
-[Explore the five units](courses/year-11-advanced/holiday-preparation/index.qmd){.btn .btn-primary}
+::: {.program-grid}
+[[Unit 01 · Lessons 1–3]{.tile-meta} [aᵐ · aⁿ]{.tile-maths aria-hidden="true"} [Indices and expansion]{.tile-title}](courses/year-11-advanced/holiday-preparation/units/indices-and-expansion.qmd){.unit-tile}
 
-## How to use the program
+[[Unit 02 · Lessons 4–9]{.tile-meta} [(x + p)(x + q)]{.tile-maths aria-hidden="true"} [Factorising and algebraic fractions]{.tile-title}](courses/year-11-advanced/holiday-preparation/units/factorising-and-algebraic-fractions.qmd){.unit-tile}
 
-::: {.learning-rhythm}
-::: {.rhythm-part}
-### Work through a lesson
+[[Unit 03 · Lessons 10–11]{.tile-meta} [ax + b = c]{.tile-maths aria-hidden="true"} [Linear equations]{.tile-title}](courses/year-11-advanced/holiday-preparation/units/linear-equations.qmd){.unit-tile}
 
-[15–20 minutes]{.time-label}
+[[Unit 04 · Lessons 12–17]{.tile-meta} [ax² + bx + c]{.tile-maths aria-hidden="true"} [Quadratics]{.tile-title}](courses/year-11-advanced/holiday-preparation/units/quadratics.qmd){.unit-tile}
 
-Try each question on paper, then reveal the working and check your method.
-:::
-::: {.rhythm-part}
-### Practise independently
+[[Unit 05 · Lessons 18–20]{.tile-meta} [y = mx + b]{.tile-maths aria-hidden="true"} [Simultaneous equations]{.tile-title}](courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.qmd){.unit-tile}
 
-[About 40 minutes]{.time-label}
-
-Complete the selected textbook questions and correct your work. At the end of each unit, record what you can do independently.
-:::
+[[Units 01–05]{.tile-meta} [My reflections]{.tile-title}](courses/year-11-advanced/holiday-preparation/reflections.qmd){.unit-tile .reflections-tile}
 :::

@@ -12,13 +12,6 @@ website:
   navbar:
     title: "Year 11 Maths Advanced"
     background: light
-    left:
-      - href: index.qmd
-        text: Home
-      - href: courses/year-11-advanced/index.qmd
-        text: Course
-      - href: courses/year-11-advanced/holiday-preparation/index.qmd
-        text: Holiday program
   page-footer:
     left: "Year 11 Mathematics Advanced · Holiday Preparation"
   search: false

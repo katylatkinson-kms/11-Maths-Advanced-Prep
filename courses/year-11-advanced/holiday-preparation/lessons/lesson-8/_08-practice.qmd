@@ -10,4 +10,4 @@ CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third editi
 | 11 min | Exercise 5D, p. 382, Q5(c, a). Factorise and simplify the longer products. |
 | 5 min | Check simplified answers on p. 908 and restrictions in the original expression. Redo a missed part. If all are correct, explain why 5C Q4(a) excludes zero. |
 
-[Return to unit](../units/factorising-and-algebraic-fractions.qmd) · [Return to program](../index.qmd)
+[Return to unit](../units/factorising-and-algebraic-fractions.qmd) · [Return to program](/index.qmd)

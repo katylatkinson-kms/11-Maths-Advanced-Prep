@@ -3,7 +3,7 @@ title: "Indices and expansion"
 subtitle: "Unit 01 · Lessons 1–3"
 ---
 
-[All units](../index.qmd){.unit-back}
+[All units](/index.qmd){.unit-back}
 
 ## Lessons
 
@@ -33,4 +33,4 @@ Use FOIL and recognise perfect squares and differences of two squares.
 
 {{< include _reflect.qmd >}}
 
-[Return to all units](../index.qmd){.back-link}
+[Return to all units](/index.qmd){.back-link}

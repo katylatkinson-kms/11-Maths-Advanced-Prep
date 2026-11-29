@@ -15,4 +15,4 @@ Include a full substitution check for **1B Q4(h)** and **1D Q4(f)**: show the or
 
 **Optional extension:** Exercise 1D, p. 25, **Q7(a, b)** — apply the same method to three fractional terms.
 
-[Finish Unit 03: Study with Intention](../units/linear-equations.qmd#reflection) · [Return to program](../index.qmd)
+[Finish Unit 03: Study with Intention](../units/linear-equations.qmd#reflection) · [Return to program](/index.qmd)

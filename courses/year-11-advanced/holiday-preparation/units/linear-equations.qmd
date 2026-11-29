@@ -3,7 +3,7 @@ title: "Linear equations"
 subtitle: "Unit 03 · Lessons 10–11"
 ---
 
-[All units](../index.qmd){.unit-back}
+[All units](/index.qmd){.unit-back}
 
 ## Lessons
 
@@ -25,4 +25,4 @@ Clear the denominators from every term before solving.
 
 {{< include _reflect.qmd >}}
 
-[Return to all units](../index.qmd){.back-link}
+[Return to all units](/index.qmd){.back-link}

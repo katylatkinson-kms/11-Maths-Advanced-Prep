@@ -3,7 +3,7 @@ title: "Quadratics"
 subtitle: "Unit 04 · Lessons 12–17"
 ---
 
-[All units](../index.qmd){.unit-back}
+[All units](/index.qmd){.unit-back}
 
 ## Lessons
 
@@ -57,4 +57,4 @@ Predict the number of real roots and choose a solving method.
 
 {{< include _reflect.qmd >}}
 
-[Return to all units](../index.qmd){.back-link}
+[Return to all units](/index.qmd){.back-link}

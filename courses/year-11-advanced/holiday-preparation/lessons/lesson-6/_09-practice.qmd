@@ -9,4 +9,4 @@ CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third editi
 | 15 min | Q2(o), Q4(b), Q2(s), Q4(e), in that order. Factorise each expression fully. |
 | 5 min | Check on p. 909. Redo a missed part on a blank line. If all are correct, expand Q4(b) to check all three coefficients. |
 
-[Return to program](../index.qmd)
+[Return to program](/index.qmd)

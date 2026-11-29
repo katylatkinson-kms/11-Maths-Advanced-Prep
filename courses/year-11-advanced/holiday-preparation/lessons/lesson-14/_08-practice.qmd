@@ -18,4 +18,4 @@ The textbook asks for further factorisation in Q2–4; the linked answers match 
 
 **Optional extension:** p. 393, **Q10(b)(iii)**. Hint: $(x-3)^2\ge0$ for every real $x$.
 
-[Return to the quadratics unit](../units/quadratics.qmd) · [Return to program](../index.qmd)
+[Return to the quadratics unit](../units/quadratics.qmd) · [Return to program](/index.qmd)

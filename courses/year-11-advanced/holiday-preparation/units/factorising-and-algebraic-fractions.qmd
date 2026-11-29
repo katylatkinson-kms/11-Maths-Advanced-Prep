@@ -3,7 +3,7 @@ title: "Factorising and algebraic fractions"
 subtitle: "Unit 02 · Lessons 4–9"
 ---
 
-[All units](../index.qmd){.unit-back}
+[All units](/index.qmd){.unit-back}
 
 ## Lessons
 
@@ -57,4 +57,4 @@ Find a common denominator and manage a subtracted numerator.
 
 {{< include _reflect.qmd >}}
 
-[Return to all units](../index.qmd){.back-link}
+[Return to all units](/index.qmd){.back-link}

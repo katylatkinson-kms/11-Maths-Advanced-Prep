@@ -192,4 +192,4 @@ For every real $x$, $(x-3)^2\ge0$. Therefore $x^2-6x+6\ge-3$, with equality when
 
 </details>
 
-[Return to Lesson 14](../lessons/lesson-14.qmd#practice) · [Return to program](../index.qmd)
+[Return to Lesson 14](../lessons/lesson-14.qmd#practice) · [Return to program](/index.qmd)

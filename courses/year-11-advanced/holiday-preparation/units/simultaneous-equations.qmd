@@ -3,7 +3,7 @@ title: "Simultaneous equations"
 subtitle: "Unit 05 · Lessons 18–20"
 ---
 
-[All units](../index.qmd){.unit-back}
+[All units](/index.qmd){.unit-back}
 
 ## Lessons
 
@@ -33,4 +33,4 @@ Find all intersection points and check each in both equations.
 
 {{< include _reflect.qmd >}}
 
-[Return to all units](../index.qmd){.back-link}
+[Return to all units](/index.qmd){.back-link}

@@ -17,4 +17,4 @@ Check **both roots of Q6(m)** in the original equation. Start with the original 
 
 **Optional extension:** p. 398, **Q8(d, f)** — clear the numerical denominators using Lesson 11, then solve by factorisation.
 
-[Return to the quadratics unit](../units/quadratics.qmd) · [Return to program](../index.qmd)
+[Return to the quadratics unit](../units/quadratics.qmd) · [Return to program](/index.qmd)

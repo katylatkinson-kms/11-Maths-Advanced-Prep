@@ -11,4 +11,4 @@ CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third editi
 
 **If you get stuck:** revisit “Subtracting a bracket” for sign errors, “Two valid ways to start” for method choice, or “Check in the original equation” for substitution.
 
-[Return to program](../index.qmd)
+[Return to program](/index.qmd)
