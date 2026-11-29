@@ -1,0 +1,48 @@
+## Ready to practise? {#readiness .quadratic-lesson}
+
+Solve $2x^2+5x=3$ **on paper**, then select the complete set of solutions.
+
+<div class="index-check" role="group" aria-label="Choose all solutions of the quadratic equation">
+
+<button type="button" data-choice="a" aria-pressed="false">A. $x=3$ or $x=-1$</button>
+<button type="button" data-choice="b" aria-pressed="false">B. $x=-\dfrac{1}{2}$ or $x=3$</button>
+<button type="button" data-choice="c" aria-pressed="false">C. $x=\dfrac{1}{2}$ or $x=-3$</button>
+<button type="button" data-choice="d" aria-pressed="false">D. $x=1$ or $x=-3$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite" aria-atomic="true">
+<div data-result="a" hidden>
+
+**The product must equal zero.** From $x(2x+5)=3$, you cannot conclude that $x=3$ or $2x+5=3$. Subtract $3$ from both sides first, then factorise the resulting quadratic and try again.
+
+</div>
+<div data-result="b" hidden>
+
+**Check the signs when solving each factor equation.** From $2x-1=0$, add $1$. From $x+3=0$, subtract $3$. Correct these two linear equations and try again.
+
+</div>
+<div data-result="c" hidden>
+
+**Correct.** Set equal to zero. PSF: product $-6$, sum $5$; choose $6,-1$.
+
+$\begin{aligned}
+2x^2+5x-3&=0\\
+2x^2+6x-x-3&=0\\
+2x(x+3)-(x+3)&=0\\
+(2x-1)(x+3)&=0\\
+2x-1=0&\quad\text{or}\quad x+3=0\\
+x=\dfrac{1}{2}&\quad\text{or}\quad x=-3
+\end{aligned}$
+
+Both values satisfy the original equation. Keep the fractional root exact.
+
+</div>
+<div data-result="d" hidden>
+
+**Finish solving the factor equation.** $2x-1=0$ gives $2x=1$. Divide both sides by $2$ to isolate $x$, then try again.
+
+</div>
+</div>
+
+<button class="reset-check" type="button" hidden>Try again from the start</button>

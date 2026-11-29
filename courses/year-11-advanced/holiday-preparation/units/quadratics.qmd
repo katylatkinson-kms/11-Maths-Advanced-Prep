@@ -8,7 +8,7 @@ subtitle: "Unit 04 · Lessons 12–17"
 ## Lessons
 
 ::: {.unit-lesson}
-12\. Solving quadratics by factorisation [Planned]{.planned}
+[12. Solving quadratics by factorisation](../lessons/lesson-12.qmd)
 
 Set the equation equal to zero and find its roots.
 

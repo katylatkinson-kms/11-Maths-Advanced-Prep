@@ -1,0 +1,17 @@
+## From factors to solutions {#recap}
+
+**Lesson 12 · Solving quadratics by factorisation · About 20 minutes**
+
+**We are learning to** solve quadratic equations by factorising and applying the null factor law.
+
+**I can** set an equation equal to zero, factorise it, find every solution and check each in the original equation.
+
+Use your factorising skills from Lessons 4–6 and your equation-solving skills from Lesson 10.
+
+- A quadratic equation can be written as $ax^2+bx+c=0$, where $a\ne0$.
+- **Null factor law:** if $AB=0$, then $A=0$ **or** $B=0$ (or both).
+- A solution, also called a **root**, is a value that makes the original equation true.
+
+**Our approach:** set equal to zero → factorise → set each variable factor equal to zero → solve → check every root.
+
+Have paper ready. Use **Next** to reveal each step, then attempt each **Your turn** before revealing its solution.

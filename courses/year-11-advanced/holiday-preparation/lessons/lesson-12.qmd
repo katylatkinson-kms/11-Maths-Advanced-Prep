@@ -1,0 +1,38 @@
+---
+pagetitle: "Lesson 12 | Solving quadratics by factorisation"
+order: 12
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-in-header:
+      - ../../../../assets/substitution-colours.html
+      - ../../../../assets/quadratic-equations.html
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-12/_01-recap.qmd >}}
+
+{{< include lesson-12/_02-null-factor.qmd >}}
+
+{{< include lesson-12/_03-set-zero.qmd >}}
+
+{{< include lesson-12/_04-check-roots.qmd >}}
+
+{{< include lesson-12/_05-non-monic.qmd >}}
+
+{{< include lesson-12/_06-zero-root.qmd >}}
+
+{{< include lesson-12/_07-special-products.qmd >}}
+
+{{< include lesson-12/_08-readiness.qmd >}}
+
+{{< include lesson-12/_09-practice.qmd >}}

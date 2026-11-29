@@ -1,0 +1,64 @@
+## Set the equation equal to zero first {#set-zero .quadratic-lesson}
+
+The null factor law applies only when the **product equals zero**. Use equal operations on both sides before factorising.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$x^2+3x=10$
+
+::: {.fragment}
+
+$x^2+3x-10=0$ [Subtract $10$ from both sides.]{.annotation}
+
+:::
+::: {.fragment}
+
+[PSF: product $-10$, sum $3$; choose $5,-2$.]{.annotation}
+
+$(x+5)(x-2)=0$
+
+:::
+::: {.fragment}
+
+$x+5=0\quad\text{or}\quad x-2=0$
+
+:::
+::: {.fragment}
+
+$x=-5\quad\text{or}\quad x=2$
+
+We will check both roots in the original equation on the next slide.
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$x(x-1)=20$
+
+1. Expand and set the equation equal to zero.
+2. Factorise, then find all solutions.
+
+:::
+::: {.fragment}
+
+[Check your working: product $-20$, sum $-1$.]{.annotation}
+
+$\begin{aligned}
+x^2-x&=20\\
+x^2-x-20&=0\\
+(x-5)(x+4)&=0\\
+x-5=0&\quad\text{or}\quad x+4=0\\
+x=5&\quad\text{or}\quad x=-4
+\end{aligned}$
+
+The original brackets multiply to $20$, so setting $x$ or $x-1$ equal to zero would not solve this equation.
+
+:::
+:::::
+::::::

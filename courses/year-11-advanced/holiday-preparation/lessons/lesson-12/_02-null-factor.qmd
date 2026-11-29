@@ -1,0 +1,57 @@
+## A product equal to zero {#null-factor .quadratic-lesson}
+
+For two factors to multiply to zero, **at least one factor must be zero**. If the equation is already factorised and equals zero, solve each factor equation directly.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$(2x-3)(x+4)=0$
+
+::: {.fragment}
+
+[Set each factor equal to zero.]{.annotation}
+
+$2x-3=0\quad\text{or}\quad x+4=0$
+
+:::
+::: {.fragment}
+
+$2x=3\quad\text{or}\quad x=-4$
+
+:::
+::: {.fragment}
+
+$x=\dfrac{3}{2}\quad\text{or}\quad x=-4$
+
+These are two possible values of $x$. They do not have to make both factors zero at once.
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$(5-x)(3x+2)=0$
+
+1. Set each factor equal to zero.
+2. Solve each equation and state all solutions.
+
+:::
+::: {.fragment}
+
+[Check your working]{.annotation}
+
+$\begin{aligned}
+5-x&=0 &\text{or}\quad 3x+2&=0\\
+-x&=-5 &\text{or}\quad 3x&=-2\\
+x&=5 &\text{or}\quad x&=-\dfrac{2}{3}
+\end{aligned}$
+
+The factor $5-x$ needs a negative coefficient handled carefully; the other factor gives a fractional root.
+
+:::
+:::::
+::::::

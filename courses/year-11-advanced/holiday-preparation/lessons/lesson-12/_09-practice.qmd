@@ -1,0 +1,20 @@
+## Textbook practice {#practice .quadratic-practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024). **Exercise 5G**.
+
+| Time | Core practice |
+|:--|:--|
+| 6 min | **p. 397: Q1(c, e), Q2(c, f).** Common factors, zero roots and differences of squares. |
+| 6 min | **p. 398: Q3(c, f, k).** Monic quadratics, including a repeated root. |
+| 10 min | **p. 398: Q4(a, e, h).** Non-monic quadratics using PSF. |
+| 9 min | **p. 398: Q6(a, f, m).** Expand or rearrange before factorising. |
+| 4 min | **p. 399: Q11.** Explain the error and write a correct solution. |
+| 5 min | Check against the **answers on pp. 911–912**. Find the first incorrect line and redo any part you missed. |
+
+Check **both roots of Q6(m)** in the original equation. Start with the original LHS and RHS, use bracketed substitutions, then state whether $\mathrm{LHS}=\mathrm{RHS}$.
+
+**If you get stuck:** revisit slide 3 for setting equal to zero, slide 5 for PSF, slide 6 for zero roots or slide 7 for repeated roots.
+
+**Optional extension:** p. 398, **Q8(d, f)** — clear the numerical denominators using Lesson 11, then solve by factorisation.
+
+[Return to the quadratics unit](../units/quadratics.qmd) · [Return to program](../index.qmd)

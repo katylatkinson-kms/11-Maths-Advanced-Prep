@@ -1,0 +1,66 @@
+## Check every root in the original equation {#check-roots .substitution-check .quadratic-lesson}
+
+We found $x=-5$ or $x=2$ for $x^2+3x=10$. Check each value separately, replacing every blue $\mathbf{x}$ with the value **in brackets**.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Check $x=-5$</h3>
+
+$\mathrm{LHS}=\mathbf{x}^2+3\mathbf{x}$
+
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=\mathbf{(-5)}^2+3\mathbf{(-5)}$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=25-15$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=10$
+
+$\mathrm{RHS}=10$
+
+$\mathrm{LHS}=\mathrm{RHS}$, so $x=-5$ is a solution.
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Check $x=2$</h3>
+
+$\mathrm{LHS}=\mathbf{x}^2+3\mathbf{x}$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=\mathbf{(2)}^2+3\mathbf{(2)}$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=4+6$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=10$
+
+$\mathrm{RHS}=10$
+
+$\mathrm{LHS}=\mathrm{RHS}$, so $x=2$ is also a solution.
+
+:::
+:::::
+::::::
+
+::: {.fragment}
+
+Keep the brackets: $(-5)^2=25$. If a check gives $\mathrm{LHS}\ne\mathrm{RHS}$, that value does not solve the original equation.
+
+:::

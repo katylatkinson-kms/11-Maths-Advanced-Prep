@@ -1,0 +1,66 @@
+## Special products: two roots or one? {#special-products .quadratic-lesson}
+
+Use the special products you already know. Count **different values of $x$**, not the number of brackets.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example: difference of squares</h3>
+
+$9x^2=25$
+
+::: {.fragment}
+
+$9x^2-25=0$ [Subtract $25$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$(3x-5)(3x+5)=0$ [Difference of squares.]{.annotation}
+
+:::
+::: {.fragment}
+
+$3x-5=0\quad\text{or}\quad 3x+5=0$
+
+:::
+::: {.fragment}
+
+$3x=5\quad\text{or}\quad 3x=-5$
+
+:::
+::: {.fragment}
+
+$x=\dfrac{5}{3}\quad\text{or}\quad x=-\dfrac{5}{3}$
+
+Two different factors give two distinct roots here.
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$x^2-8x+16=0$
+
+1. Factorise and solve.
+2. State how many different solutions you found.
+
+:::
+::: {.fragment}
+
+[Check: product $16$, sum $-8$; choose $-4,-4$.]{.annotation}
+
+$\begin{aligned}
+(x-4)(x-4)&=0\\
+(x-4)^2&=0\\
+x-4&=0\\
+x&=4
+\end{aligned}$
+
+Both factors give the same value. There is **one distinct solution**, $x=4$, called a repeated root.
+
+:::
+:::::
+::::::

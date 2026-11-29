@@ -1,0 +1,64 @@
+## Do not lose the zero solution {#zero-root .quadratic-lesson}
+
+When every term contains $x$, **take out the common factor**. Dividing by $x$ assumes $x\ne0$ and can lose a valid solution.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$3x^2=12x$
+
+::: {.fragment}
+
+$3x^2-12x=0$ [Subtract $12x$ from both sides.]{.annotation}
+
+:::
+::: {.fragment}
+
+$3x(x-4)=0$ [Take out $3x$.]{.annotation}
+
+:::
+::: {.fragment}
+
+[The constant factor $3$ cannot be zero.]{.annotation}
+
+$x=0\quad\text{or}\quad x-4=0$
+
+:::
+::: {.fragment}
+
+$x=0\quad\text{or}\quad x=4$
+
+Dividing the original equation by $x$ would leave $3x=12$ and miss $x=0$.
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$2x(x+3)=10x$
+
+1. Expand and set the equation equal to zero.
+2. Take out a common factor and find all solutions.
+
+:::
+::: {.fragment}
+
+[Check your working]{.annotation}
+
+$\begin{aligned}
+2x^2+6x&=10x\\
+2x^2-4x&=0\\
+2x(x-2)&=0\\
+x=0&\quad\text{or}\quad x-2=0\\
+x=0&\quad\text{or}\quad x=2
+\end{aligned}$
+
+Keep the factor $x$ until you have used it to find the zero solution.
+
+:::
+:::::
+::::::
