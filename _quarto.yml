@@ -12,6 +12,9 @@ website:
   navbar:
     title: "Year 11 Maths Advanced"
     background: light
+    left:
+      - href: study-calendar.qmd
+        text: Study calendar
   page-footer:
     left: "Year 11 Mathematics Advanced · Holiday Preparation"
   search: false

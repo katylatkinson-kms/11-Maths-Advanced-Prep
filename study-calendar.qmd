@@ -5,7 +5,7 @@ page-layout: full
 
 [Back to holiday program](index.qmd)
 
-Set aside 8–9 am Sydney time for each lesson and its practice. Open the lesson from its date, then tick it when you finish.
+Study from 8–9 am Sydney time. Select a lesson to open it. Tick the box beside the date when you finish.
 
 [Download the January calendar (.ics)](assets/january-2027-study.ics){download="january-2027-study.ics"}
 
@@ -26,36 +26,56 @@ Set aside 8–9 am Sydney time for each lesson and its practice. Open the lesson
 <td><time datetime="2027-01-03">3</time></td>
 </tr>
 <tr>
-<td><time datetime="2027-01-04">4</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-1.html">Lesson 1. Index laws with integer indices</a><label><input type="checkbox" data-study-day="1" aria-label="Lesson 1 complete"> Done</label></td>
-<td><time datetime="2027-01-05">5</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-2.html">Lesson 2. Fractional indices</a><label><input type="checkbox" data-study-day="2" aria-label="Lesson 2 complete"> Done</label></td>
-<td><time datetime="2027-01-06">6</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-3.html">Lesson 3. Expanding brackets</a><label><input type="checkbox" data-study-day="3" aria-label="Lesson 3 complete"> Done</label></td>
-<td><time datetime="2027-01-07">7</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-4.html">Lesson 4. Factorising fully</a><label><input type="checkbox" data-study-day="4" aria-label="Lesson 4 complete"> Done</label></td>
-<td><time datetime="2027-01-08">8</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-5.html">Lesson 5. Monic quadratics using PSF</a><label><input type="checkbox" data-study-day="5" aria-label="Lesson 5 complete"> Done</label></td>
-<td><time datetime="2027-01-09">9</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-6.html">Lesson 6. Non-monic quadratics using PSF</a><label><input type="checkbox" data-study-day="6" aria-label="Lesson 6 complete"> Done</label></td>
+<td><div class="study-date"><time datetime="2027-01-04">4</time><label title="Mark lesson 1 complete"><input type="checkbox" data-study-day="1" aria-label="Lesson 1 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-1.html" aria-label="Lesson 1. Index laws with integer indices"><span>Lesson 1</span>Integer indices</a></td>
+<td><div class="study-date"><time datetime="2027-01-05">5</time><label title="Mark lesson 2 complete"><input type="checkbox" data-study-day="2" aria-label="Lesson 2 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-2.html" aria-label="Lesson 2. Fractional indices"><span>Lesson 2</span>Fractional indices</a></td>
+<td><div class="study-date"><time datetime="2027-01-06">6</time><label title="Mark lesson 3 complete"><input type="checkbox" data-study-day="3" aria-label="Lesson 3 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-3.html" aria-label="Lesson 3. Expanding brackets"><span>Lesson 3</span>Expanding brackets</a></td>
+<td><div class="study-date"><time datetime="2027-01-07">7</time><label title="Mark lesson 4 complete"><input type="checkbox" data-study-day="4" aria-label="Lesson 4 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-4.html" aria-label="Lesson 4. Factorising fully"><span>Lesson 4</span>Factorising fully</a></td>
+<td><div class="study-date"><time datetime="2027-01-08">8</time><label title="Mark lesson 5 complete"><input type="checkbox" data-study-day="5" aria-label="Lesson 5 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-5.html" aria-label="Lesson 5. Monic quadratics using PSF"><span>Lesson 5</span>Monic PSF</a></td>
+<td><div class="study-date"><time datetime="2027-01-09">9</time><label title="Mark lesson 6 complete"><input type="checkbox" data-study-day="6" aria-label="Lesson 6 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-6.html" aria-label="Lesson 6. Non-monic quadratics using PSF"><span>Lesson 6</span>Non-monic PSF</a></td>
 <td><time datetime="2027-01-10">10</time></td>
 </tr>
 <tr>
-<td><time datetime="2027-01-11">11</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-7.html">Lesson 7. Simplifying algebraic fractions</a><label><input type="checkbox" data-study-day="7" aria-label="Lesson 7 complete"> Done</label></td>
-<td><time datetime="2027-01-12">12</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-8.html">Lesson 8. Multiplying and dividing algebraic fractions</a><label><input type="checkbox" data-study-day="8" aria-label="Lesson 8 complete"> Done</label></td>
-<td><time datetime="2027-01-13">13</time><a href="courses/year-11-advanced/holiday-preparation/units/factorising-and-algebraic-fractions.html">Lesson 9. Adding and subtracting algebraic fractions</a> <span class="planned">Planned</span><label><input type="checkbox" data-study-day="9" aria-label="Lesson 9 complete"> Done</label></td>
-<td><time datetime="2027-01-14">14</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-10.html">Lesson 10. Linear equations with brackets</a><label><input type="checkbox" data-study-day="10" aria-label="Lesson 10 complete"> Done</label></td>
-<td><time datetime="2027-01-15">15</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-11.html">Lesson 11. Linear equations with fractions</a><label><input type="checkbox" data-study-day="11" aria-label="Lesson 11 complete"> Done</label></td>
-<td><time datetime="2027-01-16">16</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-12.html">Lesson 12. Solving quadratics by factorisation</a><label><input type="checkbox" data-study-day="12" aria-label="Lesson 12 complete"> Done</label></td>
+<td><div class="study-date"><time datetime="2027-01-11">11</time><label title="Mark lesson 7 complete"><input type="checkbox" data-study-day="7" aria-label="Lesson 7 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-7.html" aria-label="Lesson 7. Simplifying algebraic fractions"><span>Lesson 7</span>Simplify fractions</a></td>
+<td><div class="study-date"><time datetime="2027-01-12">12</time><label title="Mark lesson 8 complete"><input type="checkbox" data-study-day="8" aria-label="Lesson 8 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-8.html" aria-label="Lesson 8. Multiplying and dividing algebraic fractions"><span>Lesson 8</span>Multiply and divide fractions</a></td>
+<td><div class="study-date"><time datetime="2027-01-13">13</time><label title="Mark lesson 9 complete"><input type="checkbox" data-study-day="9" aria-label="Lesson 9 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/units/factorising-and-algebraic-fractions.html" aria-label="Lesson 9. Adding and subtracting algebraic fractions"><span>Lesson 9</span>Add and subtract fractions</a> <span class="planned">Planned</span></td>
+<td><div class="study-date"><time datetime="2027-01-14">14</time><label title="Mark lesson 10 complete"><input type="checkbox" data-study-day="10" aria-label="Lesson 10 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-10.html" aria-label="Lesson 10. Linear equations with brackets"><span>Lesson 10</span>Linear equations with brackets</a></td>
+<td><div class="study-date"><time datetime="2027-01-15">15</time><label title="Mark lesson 11 complete"><input type="checkbox" data-study-day="11" aria-label="Lesson 11 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-11.html" aria-label="Lesson 11. Linear equations with fractions"><span>Lesson 11</span>Linear equations with fractions</a></td>
+<td><div class="study-date"><time datetime="2027-01-16">16</time><label title="Mark lesson 12 complete"><input type="checkbox" data-study-day="12" aria-label="Lesson 12 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-12.html" aria-label="Lesson 12. Solving quadratics by factorisation"><span>Lesson 12</span>Solve by factorising</a></td>
 <td><time datetime="2027-01-17">17</time></td>
 </tr>
 <tr>
-<td><time datetime="2027-01-18">18</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-13.html">Lesson 13. Modelling with quadratics</a><label><input type="checkbox" data-study-day="13" aria-label="Lesson 13 complete"> Done</label></td>
-<td><time datetime="2027-01-19">19</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-14.html">Lesson 14. Completing the square</a><label><input type="checkbox" data-study-day="14" aria-label="Lesson 14 complete"> Done</label></td>
-<td><time datetime="2027-01-20">20</time><a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-15.html">Lesson 15. Solving by completing the square</a><label><input type="checkbox" data-study-day="15" aria-label="Lesson 15 complete"> Done</label></td>
-<td><time datetime="2027-01-21">21</time><a href="courses/year-11-advanced/holiday-preparation/units/quadratics.html">Lesson 16. The quadratic formula</a> <span class="planned">Planned</span><label><input type="checkbox" data-study-day="16" aria-label="Lesson 16 complete"> Done</label></td>
-<td><time datetime="2027-01-22">22</time><a href="courses/year-11-advanced/holiday-preparation/units/quadratics.html">Lesson 17. The discriminant and method choice</a> <span class="planned">Planned</span><label><input type="checkbox" data-study-day="17" aria-label="Lesson 17 complete"> Done</label></td>
-<td><time datetime="2027-01-23">23</time><a href="courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.html">Lesson 18. Simultaneous equations by substitution</a> <span class="planned">Planned</span><label><input type="checkbox" data-study-day="18" aria-label="Lesson 18 complete"> Done</label></td>
+<td><div class="study-date"><time datetime="2027-01-18">18</time><label title="Mark lesson 13 complete"><input type="checkbox" data-study-day="13" aria-label="Lesson 13 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-13.html" aria-label="Lesson 13. Modelling with quadratics"><span>Lesson 13</span>Quadratic models</a></td>
+<td><div class="study-date"><time datetime="2027-01-19">19</time><label title="Mark lesson 14 complete"><input type="checkbox" data-study-day="14" aria-label="Lesson 14 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-14.html" aria-label="Lesson 14. Completing the square"><span>Lesson 14</span>Complete the square</a></td>
+<td><div class="study-date"><time datetime="2027-01-20">20</time><label title="Mark lesson 15 complete"><input type="checkbox" data-study-day="15" aria-label="Lesson 15 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-15.html" aria-label="Lesson 15. Solving by completing the square"><span>Lesson 15</span>Solve by completing the square</a></td>
+<td><div class="study-date"><time datetime="2027-01-21">21</time><label title="Mark lesson 16 complete"><input type="checkbox" data-study-day="16" aria-label="Lesson 16 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/units/quadratics.html" aria-label="Lesson 16. The quadratic formula"><span>Lesson 16</span>Quadratic formula</a> <span class="planned">Planned</span></td>
+<td><div class="study-date"><time datetime="2027-01-22">22</time><label title="Mark lesson 17 complete"><input type="checkbox" data-study-day="17" aria-label="Lesson 17 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/units/quadratics.html" aria-label="Lesson 17. The discriminant and method choice"><span>Lesson 17</span>Discriminant and method choice</a> <span class="planned">Planned</span></td>
+<td><div class="study-date"><time datetime="2027-01-23">23</time><label title="Mark lesson 18 complete"><input type="checkbox" data-study-day="18" aria-label="Lesson 18 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.html" aria-label="Lesson 18. Simultaneous equations by substitution"><span>Lesson 18</span>Substitution</a> <span class="planned">Planned</span></td>
 <td><time datetime="2027-01-24">24</time></td>
 </tr>
 <tr>
-<td><time datetime="2027-01-25">25</time><a href="courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.html">Lesson 19. Simultaneous equations by elimination</a> <span class="planned">Planned</span><label><input type="checkbox" data-study-day="19" aria-label="Lesson 19 complete"> Done</label></td>
+<td><div class="study-date"><time datetime="2027-01-25">25</time><label title="Mark lesson 19 complete"><input type="checkbox" data-study-day="19" aria-label="Lesson 19 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.html" aria-label="Lesson 19. Simultaneous equations by elimination"><span>Lesson 19</span>Elimination</a> <span class="planned">Planned</span></td>
 <td><time datetime="2027-01-26">26</time></td>
-<td><time datetime="2027-01-27">27</time><a href="courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.html">Lesson 20. Intersections of a line and a parabola</a> <span class="planned">Planned</span><label><input type="checkbox" data-study-day="20" aria-label="Lesson 20 complete"> Done</label></td>
+<td><div class="study-date"><time datetime="2027-01-27">27</time><label title="Mark lesson 20 complete"><input type="checkbox" data-study-day="20" aria-label="Lesson 20 complete"></label></div>
+<a href="courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.html" aria-label="Lesson 20. Intersections of a line and a parabola"><span>Lesson 20</span>Line and parabola intersections</a> <span class="planned">Planned</span></td>
 <td><time datetime="2027-01-28">28</time></td>
 <td><time datetime="2027-01-29">29</time></td>
 <td><time datetime="2027-01-30">30</time></td>
