@@ -1,0 +1,20 @@
+## Textbook practice {#practice .modelling-practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024). **Exercise 5H**.
+
+| Time | Core practice |
+|:--|:--|
+| 8 min | **p. 402: Q2, Q4.** Form equations for rectangle and triangle dimensions. |
+| 8 min | **p. 402: Q5, Q6.** Model consecutive integers and apply the restrictions. |
+| 6 min | **p. 402: Q9.** Draw a labelled diagram and model the veranda area. |
+| 5 min | **p. 403: Q12(b)(i, ii).** Use the supplied sum formula; interpret the positive count. |
+| 8 min | **p. 403: Q13(b, c, d).** Interpret height, time and ground-level roots. |
+| 5 min | Check the **answers on p. 912**. Correct errors and explain why each discarded root is unsuitable. |
+
+**Q9 hint:** a border of width $x$ on both sides adds $2x$ to each outer side length. Label the inner and outer squares before finding the veranda area.
+
+**If you get stuck:** revisit slide 2 for dimensions, slide 3 for integers or slide 4 for a supplied model. Revisit Lesson 12 if solving the equation is the difficult part.
+
+**Optional extension:** p. 402, **Q11** — form an area equation for a rectangular picture and its frame.
+
+[Return to the quadratics unit](../units/quadratics.qmd) · [Return to program](../index.qmd)

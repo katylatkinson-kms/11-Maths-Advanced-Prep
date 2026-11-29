@@ -1,0 +1,88 @@
+## Dimensions must make sense {#dimensions .modelling-lesson}
+
+Use the area formula to connect the dimensions. Check that **every length** is positive.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+:::: {.geometry-intro}
+
+A rectangle has area $84\text{ m}^2$ and length $5\text{ m}$ more than its width. Find both lengths.
+
+![](../../../../assets/lesson-13/rectangle.svg){fig-alt="Rectangle with area 84 square metres, width w metres and length w plus 5 metres."}
+
+::::
+::: {.fragment}
+
+Let the width be $w\text{ m}$, so the length is $(w+5)\text{ m}$ and $w>0$.
+
+:::
+::: {.fragment}
+
+$w(w+5)=84$ [Area = width × length.]{.annotation}
+
+:::
+::: {.fragment}
+
+$w^2+5w-84=0$ [Set equal to zero.]{.annotation}
+
+:::
+::: {.fragment}
+
+$(w+12)(w-7)=0$ [Factorise.]{.annotation}
+
+:::
+::: {.fragment}
+
+$w=-12\quad\text{or}\quad w=7$
+
+:::
+::: {.fragment}
+
+Reject $-12$: a width cannot be negative.
+
+**Width $7\text{ m}$; length $12\text{ m}$.**
+
+[Check: $7\times12=84$ and $12-7=5$.]{.annotation}
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 2 minutes</h3>
+
+:::: {.geometry-intro}
+
+A triangle has area $30\text{ cm}^2$ and base $4\text{ cm}$ shorter than its perpendicular height. Find both lengths.
+
+![](../../../../assets/lesson-13/triangle.svg){fig-alt="Triangle with area 30 square centimetres; a dashed perpendicular height meets the base at a right angle."}
+
+::::
+
+Use the five-step approach on paper.
+
+:::
+::: {.fragment}
+
+Height $h\text{ cm}$; base $(h-4)\text{ cm}$; $h>4$.
+
+$\begin{aligned}
+\dfrac{1}{2}h(h-4)&=30\\
+h(h-4)&=60\\
+h^2-4h-60&=0\\
+(h-10)(h+6)&=0\\
+h=10&\quad\text{or}\quad h=-6
+\end{aligned}$
+
+Reject $-6$: lengths must be positive.
+
+**Height $10\text{ cm}$; base $6\text{ cm}$.**
+
+[Check: $\dfrac{1}{2}\times10\times6=30$ and $10-6=4$.]{.annotation}
+
+:::
+:::::
+::::::

@@ -1,0 +1,27 @@
+## Which roots should we keep? {#interpretation}
+
+**Solve the equation first. Then use the context to decide which roots answer the question.**
+
+::::: {.root-interpretation}
+:::: {.root-table}
+
+| What does the variable represent? | What must we check? |
+|:--|:--|
+| A length | It must be positive, and so must the other lengths calculated from it. |
+| An integer | It must be an integer. A negative value may be allowed: read the wording. |
+| Time after an event | It must be $t\ge0$. Two times may both answer the question. |
+
+::::
+:::: {.root-graph}
+
+![](../../../../assets/lesson-13/height-time.svg){fig-alt="Graph of h equals 5t times 6 minus t, for time from 0 to 6 seconds. The horizontal line at height 40 metres intersects the curve at t equals 2 and t equals 4 seconds."}
+
+::: {.graph-caption}
+
+For $h=5t(6-t)$, the ball reaches $40\text{ m}$ at **two times**: once rising and once falling.
+
+:::
+::::
+:::::
+
+**Do not automatically discard a negative root.** Explain the restriction that rules it out, or keep it if it fits.

@@ -1,0 +1,19 @@
+## From words to an answer {#recap}
+
+**Lesson 13 · Modelling with quadratics · About 20 minutes**
+
+**We are learning to** represent problems with quadratic equations and interpret their solutions.
+
+**I can** define a variable, form and solve a quadratic equation, and justify which roots answer the original question.
+
+Use your factorising and equation-solving skills from Lesson 12.
+
+1. **Define** a variable, including units and any restrictions.
+2. **Express** the other quantities using that variable.
+3. **Form** an equation from the information in the problem.
+4. **Solve:** set equal to zero, factorise and find all roots.
+5. **Interpret:** choose the roots that fit the context and answer the question.
+
+A root can satisfy the equation but still be **unsuitable in the context**.
+
+Have paper ready. Use **Next** to reveal each step, then attempt each **Your turn** before revealing its solution.

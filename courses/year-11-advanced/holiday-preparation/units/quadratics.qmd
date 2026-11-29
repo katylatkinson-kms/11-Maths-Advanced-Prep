@@ -16,7 +16,7 @@ Set the equation equal to zero and find its roots.
 :::
 
 ::: {.unit-lesson}
-13\. Modelling with quadratics [Planned]{.planned}
+[13. Modelling with quadratics](../lessons/lesson-13.qmd)
 
 Build an equation from a problem and justify which roots make sense.
 

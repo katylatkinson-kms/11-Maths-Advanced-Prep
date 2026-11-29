@@ -1,0 +1,74 @@
+## A negative root may be valid {#integers .modelling-lesson}
+
+Consecutive integers differ by $1$. Read whether the question requires them to be **positive**.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+The product of two consecutive integers is $56$. Find the integers.
+
+::: {.fragment}
+
+Let the smaller integer be $n$; the next is $n+1$. Negative integers are allowed.
+
+:::
+::: {.fragment}
+
+$n(n+1)=56$ [Translate the product.]{.annotation}
+
+:::
+::: {.fragment}
+
+$n^2+n-56=0$ [Set equal to zero.]{.annotation}
+
+:::
+::: {.fragment}
+
+$(n+8)(n-7)=0$ [Factorise.]{.annotation}
+
+:::
+::: {.fragment}
+
+$n=-8\quad\text{or}\quad n=7$
+
+:::
+::: {.fragment}
+
+Both roots are valid: **$-8,-7$ or $7,8$**.
+
+[Check: $(-8)(-7)=56$ and $7\times8=56$. Both pairs differ by $1$.]{.annotation}
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 3 minutes</h3>
+
+The **sum of the squares** of two consecutive **positive** integers is $85$. Find the integers.
+
+Use the five-step approach on paper.
+
+:::
+::: {.fragment}
+
+Let the smaller integer be $n$; the next is $n+1$, with $n>0$.
+
+$\begin{aligned}
+n^2+(n+1)^2&=85\\
+2n^2+2n+1&=85\\
+2n^2+2n-84&=0\\
+n^2+n-42&=0\\
+(n+7)(n-6)&=0\\
+n=-7&\quad\text{or}\quad n=6
+\end{aligned}$
+
+Reject $-7$: the integers must be positive.
+
+**The integers are $6$ and $7$.** Check: $6^2+7^2=36+49=85$.
+
+:::
+:::::
+::::::

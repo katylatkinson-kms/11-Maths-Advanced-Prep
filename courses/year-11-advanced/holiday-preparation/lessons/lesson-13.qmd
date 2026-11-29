@@ -1,0 +1,32 @@
+---
+pagetitle: "Lesson 13 | Modelling with quadratics"
+order: 13
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-in-header: ../../../../assets/quadratic-modelling.html
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-13/_01-recap.qmd >}}
+
+{{< include lesson-13/_02-dimensions.qmd >}}
+
+{{< include lesson-13/_03-integers.qmd >}}
+
+{{< include lesson-13/_04-height.qmd >}}
+
+{{< include lesson-13/_05-interpretation.qmd >}}
+
+{{< include lesson-13/_06-readiness.qmd >}}
+
+{{< include lesson-13/_07-practice.qmd >}}
