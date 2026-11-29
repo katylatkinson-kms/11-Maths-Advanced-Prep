@@ -24,7 +24,7 @@ Build an equation from a problem and justify which roots make sense.
 :::
 
 ::: {.unit-lesson}
-14\. Completing the square [Planned]{.planned}
+[14. Completing the square](../lessons/lesson-14.qmd)
 
 Rewrite a quadratic in completed-square form and expand to check.
 

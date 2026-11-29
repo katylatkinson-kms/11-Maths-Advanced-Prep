@@ -1,0 +1,21 @@
+## Textbook practice {#practice .square-practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024). **Exercise 5F**.
+
+**For Q2–4, use this lesson's instruction:** rewrite each expression in completed-square form, then check by expanding. Stop at a squared bracket plus or minus a constant.
+
+| Time | Core practice |
+|:--|:--|
+| 5 min | **p. 392: Q1(b, e, i, n).** Find the missing constant and factorise the resulting perfect square. |
+| 10 min | **p. 392: Q2(a, d, e).** Add and subtract the required number, then factorise the first three terms. |
+| 6 min | **p. 392: Q3(a, g).** Obtain a positive constant outside the square. |
+| 13 min | **p. 392: Q4(a, e, g).** Use odd coefficients and fractional constants. |
+| 6 min | Check and correct using the [revealable practice answers](../practice/lesson-14.qmd){target="_blank" rel="noopener"}. Q1 also has answers on **p. 910**. |
+
+The textbook asks for further factorisation in Q2–4; the linked answers match **this lesson's completed-square task**.
+
+**If you get stuck:** revisit slide 2 for choosing the brackets, slide 3 for adding and subtracting, or slide 5 for fractions.
+
+**Optional extension:** p. 393, **Q10(b)(iii)**. Hint: $(x-3)^2\ge0$ for every real $x$.
+
+[Return to the quadratics unit](../units/quadratics.qmd) · [Return to program](../index.qmd)

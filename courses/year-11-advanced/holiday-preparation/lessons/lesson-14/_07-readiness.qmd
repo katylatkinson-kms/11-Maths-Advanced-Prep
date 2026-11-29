@@ -1,0 +1,47 @@
+## Ready to practise? {#readiness .complete-square}
+
+Rewrite $x^2-4x+7$ in completed-square form **on paper**, then choose your answer.
+
+<div class="index-check" role="group" aria-label="Choose the completed-square form">
+
+<button type="button" data-choice="a" aria-pressed="false">A. $(x-4)^2-9$</button>
+<button type="button" data-choice="b" aria-pressed="false">B. $(x-2)^2+7$</button>
+<button type="button" data-choice="c" aria-pressed="false">C. $(x-2)^2+3$</button>
+<button type="button" data-choice="d" aria-pressed="false">D. $(x-2)^2+11$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite" aria-atomic="true">
+<div data-result="a" hidden>
+
+**Halve the coefficient before choosing the bracket number.** Two brackets containing $-4$ produce $-4x-4x=-8x$. We need $-4x$, so each bracket must contain $-2$. Reconsider the constant and try again.
+
+</div>
+<div data-result="b" hidden>
+
+**Compensate for the constant inside the square.** $(x-2)^2$ already contains $+4$. Subtract that $4$ when you add it to the expression, then simplify the remaining constants and try again.
+
+</div>
+<div data-result="c" hidden>
+
+**Correct.** The bracket number is $\dfrac{-4}{2}=-2$, so add and subtract $(-2)^2=4$.
+
+$\begin{aligned}
+x^2-4x+7&=x^2-4x+\mathbf4-\mathbf4+7\\
+&=(x-2)(x-2)-4+7\\
+&=(x-2)^2+3.
+\end{aligned}$
+
+Check the factorisation: $-2+(-2)=-4$ and $(-2)(-2)=4$.
+
+Check by expanding: $(x-2)^2+3=x^2-4x+4+3=x^2-4x+7$.
+
+</div>
+<div data-result="d" hidden>
+
+**Subtract the amount you inserted.** Adding $4$ and then another $4$ changes the expression. Use $+4-4$ so the net change is zero. Simplify $-4+7$ and try again.
+
+</div>
+</div>
+
+<button class="reset-check" type="button" hidden>Try again from the start</button>

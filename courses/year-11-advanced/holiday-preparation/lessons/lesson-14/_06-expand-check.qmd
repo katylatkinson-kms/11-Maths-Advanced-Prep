@@ -1,0 +1,30 @@
+## Expand to check {#expand-check .complete-square}
+
+Check the previous answer by expanding the squared bracket, including its **middle term**.
+
+$$\left(x-\dfrac32\right)^2-\dfrac34$$
+
+::: {.fragment}
+
+$$=x^2-\dfrac32x-\dfrac32x+\dfrac94-\dfrac34$$
+
+The two cross terms are $-\dfrac32x$ and $-\dfrac32x$.
+
+:::
+::: {.fragment}
+
+$$=x^2-3x+\dfrac64$$
+
+:::
+::: {.fragment}
+
+$$=x^2-3x+\dfrac32$$
+
+This matches the original expression: the coefficients of $x^2$ and $x$, and the constant, are all correct.
+
+:::
+::: {.fragment}
+
+**If the middle term is wrong:** check the bracket number and its sign. **If the constant is wrong:** check the amount you subtracted and your fraction arithmetic.
+
+:::

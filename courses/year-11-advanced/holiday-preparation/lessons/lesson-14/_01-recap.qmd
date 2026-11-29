@@ -1,0 +1,22 @@
+## Make a perfect square {#recap}
+
+**Lesson 14 · Completing the square · About 20 minutes**
+
+**We are learning to** rewrite quadratic expressions by completing the square.
+
+**I can** complete the square, preserve the value of an expression and check my result by expanding.
+
+Recall from Lessons 3 and 5:
+
+$$
+\begin{aligned}
+(x+a)(x+a)&=x^2+ax+ax+a^2\\
+(x+a)^2&=x^2+2ax+a^2.
+\end{aligned}
+$$
+
+The two identical brackets produce **two equal cross terms**. This is why we halve the coefficient of $x$.
+
+We will rewrite $x^2+bx+c$ as **a squared bracket plus or minus a constant**. The expression will keep the same value for every $x$.
+
+Have paper ready. Use **Next** for each step, then attempt each **Your turn** before revealing its solution.

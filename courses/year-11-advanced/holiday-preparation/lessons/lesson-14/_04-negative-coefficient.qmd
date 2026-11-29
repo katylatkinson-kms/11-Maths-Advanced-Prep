@@ -1,0 +1,71 @@
+## Keep the sign in the bracket {#negative-coefficient .complete-square}
+
+Halve the **signed** coefficient. Squaring a negative bracket number gives a positive constant.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+Rewrite $x^2-10x+31$ by completing the square.
+
+::: {.fragment}
+
+[Bracket number: $\dfrac{-10}{2}=-5$. Constant needed: $(-5)^2=25$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x^2-10x+31$
+
+$=x^2-10x+\mathbf{25}-\mathbf{25}+31$
+
+:::
+::: {.fragment}
+
+$=(x-5)(x-5)-25+31$
+
+[The bracket numbers add to $-10$ and multiply to $25$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$=(x-5)^2-25+31$
+
+:::
+::: {.fragment}
+
+$=(x-5)^2+6$
+
+[The final constant is positive because $31-25=6$.]{.annotation}
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 90 seconds</h3>
+
+Rewrite $x^2-6x+13$ by completing the square.
+
+1. Find the number to add and subtract.
+2. Factorise the first three terms.
+3. Simplify the remaining constants.
+
+:::
+::: {.fragment}
+
+[Bracket number: $-3$. Constant needed: $(-3)^2=9$.]{.annotation}
+
+$\begin{aligned}
+x^2-6x+13&=x^2-6x+\mathbf{9}-\mathbf{9}+13\\
+&=(x-3)(x-3)-9+13\\
+&=(x-3)^2-9+13\\
+&=(x-3)^2+4.
+\end{aligned}$
+
+[Bracket check: $-3+(-3)=-6$ and $(-3)(-3)=9$.]{.annotation}
+
+:::
+:::::
+::::::

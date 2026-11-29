@@ -1,0 +1,69 @@
+## Add and subtract the same amount {#add-subtract .complete-square}
+
+Adding $9-9$ adds **zero**. [The blue terms balance, so the expression keeps its value.]{.balance-key}
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+Rewrite $x^2+6x+2$ by completing the square.
+
+::: {.fragment}
+
+[Bracket number: $\dfrac{6}{2}=3$. Constant needed: $3^2=9$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x^2+6x+2$
+
+$=\underbrace{x^2+6x+\mathbf{9}}_{\text{first three terms}}-\mathbf{9}+2$
+
+:::
+::: {.fragment}
+
+$=(x+3)(x+3)-9+2$
+
+[Factorise the first three terms: $3+3=6$ and $3\times3=9$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$=(x+3)^2-9+2$ [Use squared-bracket notation.]{.annotation}
+
+:::
+::: {.fragment}
+
+$=(x+3)^2-7$ [Simplify the remaining constants.]{.annotation}
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 2 minutes</h3>
+
+Rewrite $x^2-8x+5$ by completing the square.
+
+1. Find the number to add and subtract.
+2. Factorise the first three terms.
+3. Simplify the remaining constants.
+
+:::
+::: {.fragment}
+
+[Bracket number: $\dfrac{-8}{2}=-4$. Constant needed: $(-4)^2=16$.]{.annotation}
+
+$\begin{aligned}
+x^2-8x+5&=x^2-8x+\mathbf{16}-\mathbf{16}+5\\
+&=(x-4)(x-4)-16+5\\
+&=(x-4)^2-16+5\\
+&=(x-4)^2-11.
+\end{aligned}$
+
+[Bracket check: $-4+(-4)=-8$ and $(-4)(-4)=16$.]{.annotation}
+
+:::
+:::::
+::::::

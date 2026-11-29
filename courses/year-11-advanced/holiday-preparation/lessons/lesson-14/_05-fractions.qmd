@@ -1,0 +1,67 @@
+## Odd coefficients give fractions {#fractions .complete-square}
+
+The same steps work. Keep fractions exact, including when you square the bracket number.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+Rewrite $x^2+5x+1$ by completing the square.
+
+::: {.fragment}
+
+[Bracket number: $\dfrac52$. Constant needed: $\left(\dfrac52\right)^2=\dfrac{25}{4}$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x^2+5x+1$
+
+$=x^2+5x+\dfrac{\mathbf{25}}{\mathbf{4}}-\dfrac{\mathbf{25}}{\mathbf{4}}+1$
+
+:::
+::: {.fragment}
+
+$=\left(x+\dfrac52\right)^2-\dfrac{25}{4}+1$
+
+[Two identical brackets: $\dfrac52+\dfrac52=5$ and $\dfrac52\times\dfrac52=\dfrac{25}{4}$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$=\left(x+\dfrac52\right)^2-\dfrac{25}{4}+\dfrac44$
+
+:::
+::: {.fragment}
+
+$=\left(x+\dfrac52\right)^2-\dfrac{21}{4}$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 2 minutes</h3>
+
+Rewrite $x^2-3x+\dfrac32$ by completing the square.
+
+1. Find the number to add and subtract.
+2. Factorise the first three terms.
+3. Simplify the remaining constants.
+
+:::
+::: {.fragment}
+
+[Bracket number: $-\dfrac32$. Constant needed: $\left(-\dfrac32\right)^2=\dfrac94$.]{.annotation}
+
+$\begin{aligned}
+x^2-3x+\dfrac32&=x^2-3x+\dfrac{\mathbf9}{\mathbf4}-\dfrac{\mathbf9}{\mathbf4}+\dfrac32\\
+&=\left(x-\dfrac32\right)^2-\dfrac94+\dfrac32\\
+&=\left(x-\dfrac32\right)^2-\dfrac94+\dfrac64\\
+&=\left(x-\dfrac32\right)^2-\dfrac34.
+\end{aligned}$
+
+:::
+:::::
+::::::

@@ -1,0 +1,34 @@
+---
+pagetitle: "Lesson 14 | Completing the square"
+order: 14
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-in-header: ../../../../assets/completing-square.html
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-14/_01-recap.qmd >}}
+
+{{< include lesson-14/_02-perfect-square.qmd >}}
+
+{{< include lesson-14/_03-add-subtract.qmd >}}
+
+{{< include lesson-14/_04-negative-coefficient.qmd >}}
+
+{{< include lesson-14/_05-fractions.qmd >}}
+
+{{< include lesson-14/_06-expand-check.qmd >}}
+
+{{< include lesson-14/_07-readiness.qmd >}}
+
+{{< include lesson-14/_08-practice.qmd >}}

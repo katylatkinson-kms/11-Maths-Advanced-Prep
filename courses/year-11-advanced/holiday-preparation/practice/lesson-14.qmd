@@ -1,0 +1,195 @@
+---
+title: "Lesson 14 practice answers"
+subtitle: "Completing the square · Exercise 5F"
+format:
+  html:
+    html-math-method: mathml
+    toc: false
+---
+
+[Return to Lesson 14](../lessons/lesson-14.qmd#practice) · [Quadratics unit](../units/quadratics.qmd)
+
+Attempt the questions on paper before opening the answers. These refer to **CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024), Exercise 5F, p. 392**.
+
+For **Q2–4**, the lesson task is to **rewrite in completed-square form and check by expanding**. The worked answers below stop at a squared bracket plus or minus a constant.
+
+1. Compare your first line with the expression in the question.
+2. Check the number you added and subtracted.
+3. Check the two identical brackets.
+4. Expand your final answer to recover the original expression.
+
+## Q1 — Make a perfect square
+
+<details>
+<summary>Q1(b, e, i, n): Reveal the missing constants and squares</summary>
+
+| Part | Bracket number: halve the coefficient | Number to add: square it | Resulting perfect square |
+|:--|:--|:--|:--|
+| b | $\dfrac{12}{2}=6$ | $6^2=36$ | $x^2+12x+36=(x+6)^2$ |
+| e | $\dfrac{-10}{2}=-5$ | $(-5)^2=25$ | $x^2-10x+25=(x-5)^2$ |
+| i | $\dfrac52$ | $\left(\dfrac52\right)^2=\dfrac{25}{4}$ | $x^2+5x+\dfrac{25}{4}=\left(x+\dfrac52\right)^2$ |
+| n | $-\dfrac72$ | $\left(-\dfrac72\right)^2=\dfrac{49}{4}$ | $x^2-7x+\dfrac{49}{4}=\left(x-\dfrac72\right)^2$ |
+
+Here the question asks you to **add** the missing number to make a new perfect square. In Q2–4, you will **add and subtract** the same number to preserve the original expression. Q1's printed answers are on **p. 910**.
+
+</details>
+
+## Q2 — Add, subtract and factorise
+
+<details>
+<summary>Q2(a): Reveal working</summary>
+
+Half of $4$ is $2$, and $2^2=4$.
+
+$$
+\begin{aligned}
+x^2+4x+1&=x^2+4x+4-4+1\\
+&=(x+2)(x+2)-4+1\\
+&=(x+2)^2-3.
+\end{aligned}
+$$
+
+Check: $(x+2)^2-3=x^2+4x+4-3=x^2+4x+1$.
+
+</details>
+
+<details>
+<summary>Q2(d): Reveal working</summary>
+
+Half of $10$ is $5$, and $5^2=25$.
+
+$$
+\begin{aligned}
+x^2+10x-4&=x^2+10x+25-25-4\\
+&=(x+5)(x+5)-25-4\\
+&=(x+5)^2-29.
+\end{aligned}
+$$
+
+Check: $(x+5)^2-29=x^2+10x+25-29=x^2+10x-4$.
+
+</details>
+
+<details>
+<summary>Q2(e): Reveal working</summary>
+
+Half of $-8$ is $-4$, and $(-4)^2=16$.
+
+$$
+\begin{aligned}
+x^2-8x+13&=x^2-8x+16-16+13\\
+&=(x-4)(x-4)-16+13\\
+&=(x-4)^2-3.
+\end{aligned}
+$$
+
+Check: $(x-4)^2-3=x^2-8x+16-3=x^2-8x+13$.
+
+</details>
+
+## Q3 — A positive constant outside the square
+
+<details>
+<summary>Q3(a): Reveal working</summary>
+
+Half of $6$ is $3$, and $3^2=9$.
+
+$$
+\begin{aligned}
+x^2+6x+11&=x^2+6x+9-9+11\\
+&=(x+3)(x+3)-9+11\\
+&=(x+3)^2+2.
+\end{aligned}
+$$
+
+Check: $(x+3)^2+2=x^2+6x+9+2=x^2+6x+11$.
+
+</details>
+
+<details>
+<summary>Q3(g): Reveal working</summary>
+
+Half of $-10$ is $-5$, and $(-5)^2=25$.
+
+$$
+\begin{aligned}
+x^2-10x+30&=x^2-10x+25-25+30\\
+&=(x-5)(x-5)-25+30\\
+&=(x-5)^2+5.
+\end{aligned}
+$$
+
+Check: $(x-5)^2+5=x^2-10x+25+5=x^2-10x+30$.
+
+</details>
+
+## Q4 — Exact fractions
+
+<details>
+<summary>Q4(a): Reveal working</summary>
+
+The bracket number is $\dfrac32$, so add and subtract $\dfrac94$.
+
+$$
+\begin{aligned}
+x^2+3x+1&=x^2+3x+\dfrac94-\dfrac94+1\\
+&=\left(x+\dfrac32\right)^2-\dfrac94+\dfrac44\\
+&=\left(x+\dfrac32\right)^2-\dfrac54.
+\end{aligned}
+$$
+
+Check: $\left(x+\dfrac32\right)^2-\dfrac54=x^2+3x+\dfrac94-\dfrac54=x^2+3x+1$.
+
+</details>
+
+<details>
+<summary>Q4(e): Reveal working</summary>
+
+The bracket number is $-\dfrac32$, so add and subtract $\dfrac94$.
+
+$$
+\begin{aligned}
+x^2-3x+\dfrac12&=x^2-3x+\dfrac94-\dfrac94+\dfrac12\\
+&=\left(x-\dfrac32\right)^2-\dfrac94+\dfrac24\\
+&=\left(x-\dfrac32\right)^2-\dfrac74.
+\end{aligned}
+$$
+
+Check: $\left(x-\dfrac32\right)^2-\dfrac74=x^2-3x+\dfrac94-\dfrac74=x^2-3x+\dfrac12$.
+
+</details>
+
+<details>
+<summary>Q4(g): Reveal working</summary>
+
+The bracket number is $-\dfrac52$, so add and subtract $\dfrac{25}{4}$.
+
+$$
+\begin{aligned}
+x^2-5x-\dfrac32&=x^2-5x+\dfrac{25}{4}-\dfrac{25}{4}-\dfrac32\\
+&=\left(x-\dfrac52\right)^2-\dfrac{25}{4}-\dfrac64\\
+&=\left(x-\dfrac52\right)^2-\dfrac{31}{4}.
+\end{aligned}
+$$
+
+Check: $\left(x-\dfrac52\right)^2-\dfrac{31}{4}=x^2-5x+\dfrac{25}{4}-\dfrac{31}{4}=x^2-5x-\dfrac32$.
+
+</details>
+
+## Optional extension — p. 393, Q10(b)(iii)
+
+<details>
+<summary>Reveal the explanation</summary>
+
+$$
+\begin{aligned}
+x^2-6x+6&=x^2-6x+9-9+6\\
+&=(x-3)^2-3.
+\end{aligned}
+$$
+
+For every real $x$, $(x-3)^2\ge0$. Therefore $x^2-6x+6\ge-3$, with equality when $x=3$.
+
+</details>
+
+[Return to Lesson 14](../lessons/lesson-14.qmd#practice) · [Return to program](../index.qmd)

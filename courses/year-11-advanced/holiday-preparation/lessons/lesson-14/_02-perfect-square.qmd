@@ -1,0 +1,51 @@
+## How do we choose the brackets? {#perfect-square .complete-square}
+
+Factorise $x^2+6x+9$. A perfect square has **two identical brackets**.
+
+::::: {.square-explanation}
+:::: {.square-reasoning}
+
+We want $(x+a)(x+a)$.
+
+::: {.fragment}
+
+The bracket numbers must add to $6$:
+
+$a+a=6$, so $a=3$.
+
+:::
+::: {.fragment}
+
+Check their product: $3\times3=9$.
+
+The cross terms are $3x+3x=6x$.
+
+:::
+::: {.fragment}
+
+$\begin{aligned}
+x^2+6x+9&=(x+3)(x+3)\\
+&=(x+3)^2.
+\end{aligned}$
+
+:::
+::::
+:::: {.square-diagram}
+
+![](../../../../assets/lesson-14/perfect-square.svg){fig-alt="An area model for positive x. A square of side x plus 3 contains an x-squared square, two rectangles of area 3x, and a blue corner of area 9."}
+
+::: {.diagram-caption}
+
+Split $6x$ into **two lots of $3x$**. The missing corner has area $3^2=9$. Each full side is $x+3$.
+
+:::
+::::
+:::::
+
+::: {.fragment}
+
+**Bracket number:** halve the signed coefficient of $x$. **Constant needed:** square that number.
+
+For $x^2-8x$, the bracket number is $-4$, and the constant needed is $(-4)^2=16$.
+
+:::
