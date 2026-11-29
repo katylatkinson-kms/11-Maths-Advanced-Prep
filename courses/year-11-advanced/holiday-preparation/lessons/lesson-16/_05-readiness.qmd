@@ -1,0 +1,46 @@
+## Ready to practise? {#readiness .quadratic-formula .formula-readiness}
+
+Solve $x^2-4x-1=0$ using the quadratic formula **on paper**, then select both exact solutions.
+
+<div class="index-check" role="group" aria-label="Choose both exact solutions">
+
+<button type="button" data-choice="a" aria-pressed="false">A. $x=-2\pm\sqrt5$</button>
+<button type="button" data-choice="b" aria-pressed="false">B. $x=2+\sqrt5$ only</button>
+<button type="button" data-choice="c" aria-pressed="false">C. $x=2\pm\sqrt5$</button>
+<button type="button" data-choice="d" aria-pressed="false">D. $x=4\pm\sqrt5$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite" aria-atomic="true">
+<div data-result="a" hidden>
+
+**Reconsider $-b$.** Here $b=-4$, so $-b=-(-4)=4$. Keep the formula's minus sign outside the substituted brackets and try again.
+
+</div>
+<div data-result="b" hidden>
+
+**Include the second solution.** You calculated the $+$ branch only. Calculate the $-$ branch too, then retry.
+
+</div>
+<div data-result="c" hidden>
+
+**Correct.** $\mathbf{a=1}$, $\mathsf{b=-4}$ and $\mathtt{c=-1}$.
+
+$\begin{aligned}
+x&=\frac{-\mathsf{(-4)}\pm\sqrt{\mathsf{(-4)}^2-4\mathbf{(1)}\mathtt{(-1)}}}{2\mathbf{(1)}}\\
+&=\frac{4\pm\sqrt{20}}2\\
+&=\frac{4\pm2\sqrt5}2\\
+&=2\pm\sqrt5
+\end{aligned}$
+
+Both $2+\sqrt5$ and $2-\sqrt5$ solve the equation.
+
+</div>
+<div data-result="d" hidden>
+
+**Divide both numerator terms by $2$.** In $\dfrac{4\pm2\sqrt5}{2}$, the $4$ must also be divided by $2$. Correct that step and try again.
+
+</div>
+</div>
+
+<button class="reset-check" type="button" hidden>Try again from the start</button>

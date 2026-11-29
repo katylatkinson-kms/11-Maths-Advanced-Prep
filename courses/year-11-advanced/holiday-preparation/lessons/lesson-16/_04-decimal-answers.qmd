@@ -1,0 +1,76 @@
+## Round only at the end {#decimal-answers .quadratic-formula}
+
+Use your calculator's fraction template, or put the **whole numerator in brackets** before dividing. Use $\approx$ for rounded answers.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example · 3 decimal places</h3>
+
+$\mathbf{2}x^2+x\mathtt{-4}=0$
+
+::: {.fragment}
+
+$\mathbf{a=2},\quad\mathsf{b=1},\quad\mathtt{c=-4}$
+
+[$x$ means $1x$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-\mathsf{(1)}\pm\sqrt{\mathsf{(1)}^2-4\mathbf{(2)}\mathtt{(-4)}}}{2\mathbf{(2)}}$
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-1\pm\sqrt{33}}4$
+
+[Keep $\sqrt{33}$ exact in the calculator.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-1+\sqrt{33}}4\approx1.186$
+
+[Calculate the $+$ branch.]{.annotation}
+
+:::
+::: {.fragment}
+
+or $x=\dfrac{-1-\sqrt{33}}4\approx-1.686$
+
+[Calculate the $-$ branch separately.]{.annotation}
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 90 seconds</h3>
+
+$\mathbf{3}x^2\mathtt{-5}=0$
+
+1. Identify the coefficients, including the missing term.
+2. Use the quadratic formula to find both roots.
+3. Round each root to three decimal places.
+
+[There is no $x$-term, so $b=0$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$\mathbf{a=3},\quad\mathsf{b=0},\quad\mathtt{c=-5}$
+
+$\begin{aligned}
+x&=\frac{-\mathsf{(0)}\pm\sqrt{\mathsf{(0)}^2-4\mathbf{(3)}\mathtt{(-5)}}}{2\mathbf{(3)}}\\
+&=\pm\frac{\sqrt{60}}6\\
+&=\pm\frac{\sqrt{15}}3
+\end{aligned}$
+
+$x\approx1.291\quad\text{or}\quad x\approx-1.291$
+
+[The two roots are opposites because $b=0$.]{.annotation}
+
+:::
+:::::
+::::::

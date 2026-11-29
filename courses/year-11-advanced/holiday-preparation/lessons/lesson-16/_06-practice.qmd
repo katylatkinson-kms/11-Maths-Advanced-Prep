@@ -1,0 +1,23 @@
+## Textbook practice {#practice .formula-practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024). **Exercise 5J, printed p. 415**. Use the quadratic formula.
+
+| Time | Core practice |
+|:--|:--|
+| 9 min | **Q2(a, c, h).** Substitute signed coefficients in monic and non-monic equations. |
+| 6 min | **Q2(e, k).** Handle a negative leading coefficient. |
+| 15 min | **Q3(a, c, f, g).** Simplify the exact surd answers. |
+| 5 min | Also give your answers to **Q2(c, h) to three decimal places**. Keep the exact expressions until the final calculation. |
+| 5 min | Check exact answers on **p. 913** and the decimal answers below. Find your first incorrect line and redo any part you missed. |
+
+::: {.fragment}
+
+**Decimal checks:** Q2(c): $x\approx6.193$ or $0.807$; Q2(h): $x\approx0.180$ or $-1.847$.
+
+:::
+
+**If you get stuck:** revisit slide 2 for signed substitution, slide 3 for surds or slide 4 for calculator entry and rounding.
+
+**Optional extension:** p. 415, **Q4**, the triangle problem. Start from $x^2+5x-20=0$ and explain why only one root can be its height. [Reveal the extra worked checks](../practice/lesson-16.qmd).
+
+[Return to the quadratics unit](../units/quadratics.qmd) · [Return to program](/index.qmd)

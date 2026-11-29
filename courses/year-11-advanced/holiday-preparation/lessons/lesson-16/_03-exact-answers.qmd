@@ -1,0 +1,72 @@
+## Keep exact answers as surds {#exact-answers .quadratic-formula}
+
+Simplify the square root, then look for a factor common to **both numerator terms** and the denominator.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$x^2\mathsf{-6}x+\mathtt{2}=0$
+
+::: {.fragment}
+
+$\mathbf{a=1},\quad\mathsf{b=-6},\quad\mathtt{c=2}$
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-\mathsf{(-6)}\pm\sqrt{\mathsf{(-6)}^2-4\mathbf{(1)}\mathtt{(2)}}}{2\mathbf{(1)}}$
+
+:::
+::: {.fragment}
+
+$x=\dfrac{6\pm\sqrt{28}}2$
+
+[$36-8=28$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=\dfrac{6\pm2\sqrt7}{2}$
+
+[$\sqrt{28}=\sqrt{4\times7}=2\sqrt7$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=3\pm\sqrt7$
+
+[Divide **both** numerator terms by $2$.]{.annotation}
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 2 minutes</h3>
+
+$\mathbf{3}x^2+\mathsf{4}x\mathtt{-2}=0$
+
+1. Substitute the signed coefficients.
+2. Simplify the square root.
+3. Give both exact solutions in simplest form.
+
+:::
+::: {.fragment}
+
+$\mathbf{a=3},\quad\mathsf{b=4},\quad\mathtt{c=-2}$
+
+$\begin{aligned}
+x&=\frac{-\mathsf{(4)}\pm\sqrt{\mathsf{(4)}^2-4\mathbf{(3)}\mathtt{(-2)}}}{2\mathbf{(3)}}\\
+&=\frac{-4\pm\sqrt{40}}6\\
+&=\frac{-4\pm2\sqrt{10}}6\\
+&=\frac{2(-2\pm\sqrt{10})}6\\
+&=\frac{-2\pm\sqrt{10}}3
+\end{aligned}$
+
+[The common factor is $2$; a denominator of $3$ remains.]{.annotation}
+
+:::
+:::::
+::::::

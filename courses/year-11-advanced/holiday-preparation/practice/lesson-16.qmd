@@ -1,0 +1,71 @@
+---
+title: "Lesson 16 extra practice checks"
+subtitle: "The quadratic formula · Exercise 5J"
+format:
+  html:
+    html-math-method: mathml
+    include-in-header: ../../../../assets/quadratic-formula.html
+    toc: false
+---
+
+[Return to Lesson 16](../lessons/lesson-16.qmd#practice) · [Quadratics unit](../units/quadratics.qmd)
+
+Attempt each question before revealing its working. References are to **CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024), Exercise 5J, printed p. 415**. The textbook's exact answers are on **p. 913**.
+
+::: {.quadratic-formula}
+
+<details>
+<summary>Q2(c): Reveal exact and decimal answers</summary>
+
+For $x^2-7x+5=0$, $\mathbf{a=1}$, $\mathsf{b=-7}$ and $\mathtt{c=5}$.
+
+$$
+\begin{aligned}
+x&=\frac{-\mathsf{(-7)}\pm\sqrt{\mathsf{(-7)}^2-4\mathbf{(1)}\mathtt{(5)}}}{2\mathbf{(1)}}\\
+&=\frac{7\pm\sqrt{29}}2.
+\end{aligned}
+$$
+
+Calculate each branch without rounding the square root:
+
+$$x=\frac{7+\sqrt{29}}2\approx6.193\quad\text{or}\quad x=\frac{7-\sqrt{29}}2\approx0.807.$$
+
+</details>
+
+<details>
+<summary>Q2(h): Reveal exact and decimal answers</summary>
+
+For $3x^2+5x-1=0$, $\mathbf{a=3}$, $\mathsf{b=5}$ and $\mathtt{c=-1}$.
+
+$$
+\begin{aligned}
+x&=\frac{-\mathsf{(5)}\pm\sqrt{\mathsf{(5)}^2-4\mathbf{(3)}\mathtt{(-1)}}}{2\mathbf{(3)}}\\
+&=\frac{-5\pm\sqrt{37}}6.
+\end{aligned}
+$$
+
+$$x=\frac{-5+\sqrt{37}}6\approx0.180\quad\text{or}\quad x=\frac{-5-\sqrt{37}}6\approx-1.847.$$
+
+</details>
+
+<details>
+<summary>Optional Q4: Reveal the triangle solution</summary>
+
+The triangle has height $x$ cm, base $(x+5)$ cm and area $10\text{ cm}^2$.
+
+$$\frac12x(x+5)=10\quad\Longrightarrow\quad x^2+5x-20=0.$$
+
+With $\mathbf{a=1}$, $\mathsf{b=5}$ and $\mathtt{c=-20}$:
+
+$$
+\begin{aligned}
+x&=\frac{-\mathsf{(5)}\pm\sqrt{\mathsf{(5)}^2-4\mathbf{(1)}\mathtt{(-20)}}}{2\mathbf{(1)}}\\
+&=\frac{-5\pm\sqrt{105}}2.
+\end{aligned}
+$$
+
+The root $\dfrac{-5-\sqrt{105}}2$ is negative, so it cannot be the height. The height is **$\dfrac{-5+\sqrt{105}}2\text{ cm}$** (approximately $2.623\text{ cm}$).
+
+</details>
+
+:::

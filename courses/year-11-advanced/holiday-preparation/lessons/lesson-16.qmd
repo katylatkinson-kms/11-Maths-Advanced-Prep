@@ -1,0 +1,33 @@
+---
+pagetitle: "Lesson 16 | The quadratic formula"
+order: 16
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-in-header: ../../../../assets/quadratic-formula.html
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu:
+      openButton: false
+      openSlideNumber: false
+      keyboard: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-16/_01-recap.qmd >}}
+
+{{< include lesson-16/_02-signed-coefficients.qmd >}}
+
+{{< include lesson-16/_03-exact-answers.qmd >}}
+
+{{< include lesson-16/_04-decimal-answers.qmd >}}
+
+{{< include lesson-16/_05-readiness.qmd >}}
+
+{{< include lesson-16/_06-practice.qmd >}}

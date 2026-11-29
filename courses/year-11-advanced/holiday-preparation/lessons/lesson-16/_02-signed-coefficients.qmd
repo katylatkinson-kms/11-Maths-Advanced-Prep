@@ -1,0 +1,94 @@
+## Keep each coefficient's sign {#signed-coefficients .quadratic-formula}
+
+Write down $a$, $b$ and $c$ first. The fixed minus sign in $-b$ stays outside the substituted brackets.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\mathbf{2}x^2\mathsf{-5}x\mathtt{-3}=0$
+
+::: {.fragment}
+
+$\mathbf{a=2},\quad\mathsf{b=-5},\quad\mathtt{c=-3}$
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-\mathsf{(-5)}\pm\sqrt{\mathsf{(-5)}^2-4\mathbf{(2)}\mathtt{(-3)}}}{2\mathbf{(2)}}$
+
+[Bracket the complete signed value each time.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=\dfrac{5\pm\sqrt{25+24}}{4}$
+
+[$-(-5)=5$; $(-5)^2=25$; $-4(2)(-3)=24$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=\dfrac{5\pm7}{4}$
+
+:::
+::: {.fragment}
+
+Both branches:
+
+:::: {.formula-branches}
+::: {}
+
+$x=\dfrac{5+7}{4}=3$
+
+:::
+::: {}
+
+$x=\dfrac{5-7}{4}=-\dfrac12$
+
+:::
+::::
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 90 seconds</h3>
+
+$\mathbf{-}x^2\mathsf{-3}x+\mathtt{10}=0$
+
+1. Identify the signed coefficients.
+2. Substitute each value in brackets.
+3. Calculate both solutions.
+
+[The coefficient of $-x^2$ is $-1$, so $2a=-2$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$\mathbf{a=-1},\quad\mathsf{b=-3},\quad\mathtt{c=10}$
+
+$\begin{aligned}
+x&=\frac{-\mathsf{(-3)}\pm\sqrt{\mathsf{(-3)}^2-4\mathbf{(-1)}\mathtt{(10)}}}{2\mathbf{(-1)}}\\
+&=\frac{3\pm\sqrt{9+40}}{-2}\\
+&=\frac{3\pm7}{-2}
+\end{aligned}$
+
+:::: {.formula-branches}
+::: {}
+
+$x=\dfrac{3+7}{-2}=-5$
+
+:::
+::: {}
+
+$x=\dfrac{3-7}{-2}=2$
+
+:::
+::::
+
+:::
+:::::
+::::::

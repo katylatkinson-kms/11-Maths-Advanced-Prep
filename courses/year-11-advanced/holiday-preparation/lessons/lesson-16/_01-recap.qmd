@@ -1,0 +1,19 @@
+## A formula from completing the square {#recap .quadratic-formula .formula-recap}
+
+**Lesson 16 · The quadratic formula · About 18–20 minutes**
+
+**We are learning to** use the quadratic formula to solve quadratic equations.
+
+**I can** substitute signed coefficients correctly and give both solutions in exact form or to a specified accuracy.
+
+Completing the square gives a general formula. For $\mathbf{a}x^2+\mathsf{b}x+\mathtt{c}=0$, where $a\ne0$:
+
+$$x=\frac{-\mathsf{b}\pm\sqrt{\mathsf{b}^2-4\mathbf{a}\mathtt{c}}}{2\mathbf{a}}.$$
+
+The colours follow $\mathbf{a}$ (blue), $\mathsf{b}$ (purple) and $\mathtt{c}$ (orange) into the substitution.
+
+- The sign belongs to the coefficient. Substitute the **whole value in brackets**.
+- Divide the **whole numerator** by $2a$.
+- Calculate both the $+$ and $-$ branches. Keep exact values until any final rounding.
+
+Have paper ready. Use **Next** for each step, then attempt each **Your turn** before revealing its solution.

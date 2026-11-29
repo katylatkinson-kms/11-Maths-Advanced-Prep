@@ -40,7 +40,7 @@ Recover both roots and handle a leading coefficient other than one.
 :::
 
 ::: {.unit-lesson}
-16\. The quadratic formula [Planned]{.planned}
+[16. The quadratic formula](../lessons/lesson-16.qmd)
 
 Substitute signed coefficients and give exact or approximate solutions.
 
