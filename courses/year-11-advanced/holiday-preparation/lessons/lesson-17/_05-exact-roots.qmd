@@ -1,0 +1,71 @@
+## Carry the discriminant into exact answers {#exact-roots .quadratic-formula .discriminant-lesson}
+
+A positive discriminant need not be a perfect square. Keep the resulting surds exact.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\mathbf3x^2+\mathsf2x\mathtt{-2}=0$
+
+::: {.fragment}
+
+$\mathbf{a=3},\quad\mathsf{b=2},\quad\mathtt{c=-2}$
+
+:::
+::: {.fragment}
+
+$\begin{aligned}\Delta&=\mathsf{(2)}^2-4\mathbf{(3)}\mathtt{(-2)}\\&=4+24\\&=\boxed{28}\end{aligned}$
+
+:::
+::: {.fragment}
+
+$\Delta>0$: **two distinct real solutions**.
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-\mathsf{(2)}\pm\sqrt{\boxed{28}}}{2\mathbf{(3)}}$
+
+[Carry $28$ straight into the formula.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-2\pm2\sqrt7}{6}$
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-1\pm\sqrt7}{3}$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 90 seconds</h3>
+
+$x^2\mathsf{-3}x+\mathtt1=0$
+
+1. Calculate the discriminant.
+2. State the number of real solutions.
+3. Reuse $\Delta$ in the formula and give exact answers.
+
+:::
+::: {.fragment}
+
+$\mathbf{a=1},\quad\mathsf{b=-3},\quad\mathtt{c=1}$
+
+$\begin{aligned}\Delta&=\mathsf{(-3)}^2-4\mathbf{(1)}\mathtt{(1)}\\&=9-4\\&=\boxed5\end{aligned}$
+
+$\Delta>0$: **two distinct real solutions**.
+
+$\begin{aligned}x&=\frac{-\mathsf{(-3)}\pm\sqrt{\boxed5}}{2\mathbf{(1)}}\\&=\frac{3\pm\sqrt5}{2}\end{aligned}$
+
+[The surd cannot be simplified further.]{.annotation}
+
+:::
+:::::
+::::::

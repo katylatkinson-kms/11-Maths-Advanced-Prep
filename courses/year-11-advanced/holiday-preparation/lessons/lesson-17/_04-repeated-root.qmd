@@ -1,0 +1,64 @@
+## Zero gives one repeated solution {#repeated-root .quadratic-formula .discriminant-lesson}
+
+When $\Delta=0$, both branches of the formula give the same answer. List that value once.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\mathbf4x^2\mathsf{-12}x+\mathtt9=0$
+
+::: {.fragment}
+
+$\mathbf{a=4},\quad\mathsf{b=-12},\quad\mathtt{c=9}$
+
+:::
+::: {.fragment}
+
+$\begin{aligned}\Delta&=\mathsf{(-12)}^2-4\mathbf{(4)}\mathtt{(9)}\\&=144-144\\&=\boxed0\end{aligned}$
+
+:::
+::: {.fragment}
+
+$\Delta=0$: **one repeated real solution**.
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-\mathsf{(-12)}\pm\sqrt{\boxed0}}{2\mathbf{(4)}}$
+
+[Reuse $0$; adding or subtracting $\sqrt0=0$ has the same effect.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=\dfrac{12}{8}=\dfrac32$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 90 seconds</h3>
+
+$x^2+\mathsf{10}x+\mathtt{25}=0$
+
+1. Calculate the discriminant.
+2. State the number of real solutions.
+3. Reuse $\Delta$ in the formula to find the solution.
+
+:::
+::: {.fragment}
+
+$\mathbf{a=1},\quad\mathsf{b=10},\quad\mathtt{c=25}$
+
+$\begin{aligned}\Delta&=\mathsf{(10)}^2-4\mathbf{(1)}\mathtt{(25)}\\&=100-100\\&=\boxed0\end{aligned}$
+
+$\Delta=0$: **one repeated real solution**.
+
+$\begin{aligned}x&=\frac{-\mathsf{(10)}\pm\sqrt{\boxed0}}{2\mathbf{(1)}}\\&=\frac{-10}{2}\\&=-5\end{aligned}$
+
+:::
+:::::
+::::::

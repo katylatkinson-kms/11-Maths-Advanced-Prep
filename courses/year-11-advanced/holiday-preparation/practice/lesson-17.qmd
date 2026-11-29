@@ -1,0 +1,140 @@
+---
+title: "Lesson 17 practice checks"
+subtitle: "The discriminant and real solutions · Exercise 5J"
+format:
+  html:
+    html-math-method: mathml
+    include-in-header: ../../../../assets/quadratic-formula.html
+    toc: false
+---
+
+[Return to Lesson 17](../lessons/lesson-17.qmd#practice) · [Quadratics unit reflection](../units/quadratics.qmd#reflection)
+
+Attempt each task before opening its working. These references are to **CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024), Exercise 5J, pp. 415–416**. Printed answers are on **p. 913**, with Q11 on **p. 914**.
+
+For Q2–3, calculate the discriminant first, state the number of real solutions, then reuse the value in the quadratic formula. For Q10, create **one equation for each case**, rather than three.
+
+::: {.quadratic-formula}
+
+<details>
+<summary>Q1: Reveal the discriminants and numbers of real solutions</summary>
+
+| Part | Discriminant | Conclusion |
+|:--|:--|:--|
+| a | $\Delta=(5)^2-4(1)(3)=13$ | Two distinct real solutions. |
+| b | $\Delta=(3)^2-4(1)(4)=-7$ | No real solutions. |
+| c | $\Delta=(6)^2-4(1)(9)=0$ | One repeated real solution. |
+| g | $\Delta=(5)^2-4(4)(3)=-23$ | No real solutions. |
+| i | $\Delta=(12)^2-4(2)(9)=72$ | Two distinct real solutions. |
+| j | $\Delta=(-6)^2-4(-1)(-9)=0$ | One repeated real solution. |
+| k | $\Delta=(3)^2-4(-2)(-4)=-23$ | No real solutions. |
+| l | $\Delta=(-6)^2-4(-4)(3)=84$ | Two distinct real solutions. |
+
+Q1 asks only for the number of solutions, so no root calculations are needed.
+
+</details>
+
+<details>
+<summary>Q9: Why does a zero discriminant give one solution?</summary>
+
+When $\Delta=0$, $\sqrt\Delta=0$. Both branches give the same value:
+
+$$x=\frac{-b+0}{2a}=\frac{-b}{2a}\qquad\text{and}\qquad x=\frac{-b-0}{2a}=\frac{-b}{2a}.$$
+
+The equation has one repeated real solution; list that value once.
+
+</details>
+
+<details>
+<summary>Q2(d): Reveal the full solution</summary>
+
+Solve $x^2-8x+16=0$.
+
+$\mathbf{a=1},\quad\mathsf{b=-8},\quad\mathtt{c=16}$
+
+$$\Delta=\mathsf{(-8)}^2-4\mathbf{(1)}\mathtt{(16)}=0.$$
+
+Since $\Delta=0$, there is **one repeated real solution**. Reuse the discriminant under the square root:
+
+$$\begin{aligned}x&=\frac{-\mathsf{(-8)}\pm\sqrt0}{2\mathbf{(1)}}\\&=\frac82\\&=4\end{aligned}$$
+
+</details>
+
+<details>
+<summary>Q2(f): Reveal the full solution</summary>
+
+Solve $-x^2-8x-7=0$.
+
+$\mathbf{a=-1},\quad\mathsf{b=-8},\quad\mathtt{c=-7}$
+
+$$\Delta=\mathsf{(-8)}^2-4\mathbf{(-1)}\mathtt{(-7)}=36.$$
+
+Since $\Delta>0$, there are **two distinct real solutions**. Reuse the discriminant under the square root:
+
+$$\begin{aligned}x&=\frac{-\mathsf{(-8)}\pm\sqrt{36}}{2\mathbf{(-1)}}\\&=\frac{8\pm6}{-2}\\x&=-7\quad\text{or}\quad x=-1\end{aligned}$$
+
+</details>
+
+<details>
+<summary>Q2(g): Reveal the full solution</summary>
+
+Solve $4x^2+7x-1=0$.
+
+$\mathbf{a=4},\quad\mathsf{b=7},\quad\mathtt{c=-1}$
+
+$$\Delta=\mathsf{(7)}^2-4\mathbf{(4)}\mathtt{(-1)}=65.$$
+
+Since $\Delta>0$, there are **two distinct real solutions**. Reuse the discriminant under the square root:
+
+$$\begin{aligned}x&=\frac{-\mathsf{(7)}\pm\sqrt{65}}{2\mathbf{(4)}}\\&=\frac{-7\pm\sqrt{65}}8\end{aligned}$$
+
+</details>
+
+<details>
+<summary>Q3(b): Reveal the full solution</summary>
+
+Solve $x^2-6x+4=0$.
+
+$\mathbf{a=1},\quad\mathsf{b=-6},\quad\mathtt{c=4}$
+
+$$\Delta=\mathsf{(-6)}^2-4\mathbf{(1)}\mathtt{(4)}=20.$$
+
+Since $\Delta>0$, there are **two distinct real solutions**. Reuse the discriminant under the square root:
+
+$$\begin{aligned}x&=\frac{-\mathsf{(-6)}\pm\sqrt{20}}{2\mathbf{(1)}}\\&=\frac{6\pm2\sqrt5}2\\&=3\pm\sqrt5\end{aligned}$$
+
+</details>
+
+<details>
+<summary>Q10 (adapted): Reveal one possible equation for each case</summary>
+
+Your equations may differ. They are correct if they are quadratic equations and their discriminants have the required signs.
+
+| Required case | One possible equation | Check |
+|:--|:--|:--|
+| No real solutions | $x^2+4x+5=0$ | $\Delta=(4)^2-4(1)(5)=-4<0$ |
+| One repeated real solution | $x^2-6x+9=0$ | $\Delta=(-6)^2-4(1)(9)=0$ |
+| Two distinct real solutions | $x^2+x-2=0$ | $\Delta=(1)^2-4(1)(-2)=9>0$ |
+
+You only need to verify the number of real solutions for this question.
+
+</details>
+
+<details>
+<summary>Optional Q11: Reveal the two values of k</summary>
+
+For $x^2+kx+9=0$, the coefficients are $a=1$, $b=k$ and $c=9$.
+
+$$\Delta=(k)^2-4(1)(9)=k^2-36.$$
+
+One repeated real solution requires $\Delta=0$:
+
+$$\begin{aligned}k^2-36&=0\\k^2&=36\\k&=6\quad\text{or}\quad k=-6.\end{aligned}$$
+
+Both work: $(6)^2-36=0$ and $(-6)^2-36=0$.
+
+</details>
+
+:::
+
+[Complete the quadratics unit reflection](../units/quadratics.qmd#reflection)

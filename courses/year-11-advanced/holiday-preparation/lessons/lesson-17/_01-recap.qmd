@@ -1,0 +1,19 @@
+## Calculate once, then reuse {#recap .quadratic-formula .discriminant-recap}
+
+**Lesson 17 · The discriminant and real solutions · About 18–20 minutes**
+
+**We are learning to** use the discriminant to check for real solutions and carry its value into the quadratic formula.
+
+**I can** state how many real solutions exist and reuse the discriminant to find them when they exist.
+
+For $\mathbf{a}x^2+\mathsf{b}x+\mathtt{c}=0$, where $a\ne0$, recall:
+
+$$x=\frac{-\mathsf{b}\pm\sqrt{\mathsf{b}^2-4\mathbf{a}\mathtt{c}}}{2\mathbf{a}}.$$
+
+The **discriminant**, $\Delta$ (delta), is the expression inside the square root:
+
+$$\Delta=\mathsf{b}^2-4\mathbf{a}\mathtt{c}\qquad\Longrightarrow\qquad x=\frac{-\mathsf{b}\pm\sqrt{\Delta}}{2\mathbf{a}}.$$
+
+Calculate $\Delta$ first. If real solutions exist, put that **same value** under the square root. You do not need to calculate $b^2-4ac$ again.
+
+Keep each signed coefficient in brackets. Have paper ready for the **Your turn** questions.

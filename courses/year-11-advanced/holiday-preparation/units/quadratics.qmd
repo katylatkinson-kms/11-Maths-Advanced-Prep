@@ -48,11 +48,11 @@ Substitute signed coefficients and give exact or approximate solutions.
 :::
 
 ::: {.unit-lesson}
-17\. The discriminant and method choice [Planned]{.planned}
+[17. The discriminant and real solutions](../lessons/lesson-17.qmd)
 
-Predict the number of real roots and choose a solving method.
+Check for real solutions, then reuse the discriminant in the quadratic formula.
 
-[Revisit first: 12, 15, 16]{.prereq}
+[Revisit first: 16]{.prereq}
 :::
 
 {{< include _reflect.qmd >}}

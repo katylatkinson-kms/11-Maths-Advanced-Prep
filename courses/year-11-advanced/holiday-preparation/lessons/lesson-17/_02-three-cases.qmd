@@ -1,0 +1,13 @@
+## What does the discriminant tell us? {#three-cases .discriminant-cases}
+
+In $x=\dfrac{-b\pm\sqrt{\Delta}}{2a}$, the sign of $\Delta$ determines the number of **real** solutions.
+
+| Discriminant | Square-root step | What to do |
+|:--|:--|:--|
+| $\Delta>0$ | $+\sqrt\Delta$ and $-\sqrt\Delta$ give different values. | **Two distinct real solutions.** Continue with the formula. |
+| $\Delta=0$ | Adding or subtracting $0$ gives the same value. | **One repeated real solution.** Continue and list it once. |
+| $\Delta<0$ | A negative number has no real square root. | **No real solutions. Stop.** |
+
+<img src="../../../../assets/discriminant-roots.svg" alt="Three parabolas illustrate two x-axis intersections for a positive discriminant, one touching point for zero, and no intersections for a negative discriminant.">
+
+These are the intersections of $y=ax^2+bx+c$ with the $x$-axis. A **negative discriminant** does not mean negative roots: it means **no real roots**.

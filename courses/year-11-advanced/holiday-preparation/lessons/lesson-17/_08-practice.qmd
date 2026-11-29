@@ -1,0 +1,19 @@
+## Practise, then reflect on the unit {#practice .discriminant-practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024). **Exercise 5J**.
+
+| Time | Core practice |
+|:--|:--|
+| 12 min | **p. 415, Q1(a, b, c, g, i, j, k, l).** Calculate $\Delta$ and state the number of real solutions. These questions ask for the number only. |
+| 4 min | **p. 416, Q9.** Explain why $\Delta=0$ gives only one real solution. |
+| 12 min | **p. 415, Q2(d, f, g) and Q3(b).** Calculate $\Delta$ first, state the number of real solutions, then reuse it in the quadratic formula. Give exact answers. |
+| 7 min | **p. 416, Q10 — adapted:** create **one equation for each case** (no real solutions, one repeated real solution, two distinct real solutions). Verify each with $\Delta$. |
+| 5 min | Check answers on **p. 913** or use the [worked practice checks](../practice/lesson-17.qmd). Find your first incorrect line and correct it. |
+
+**If you get stuck:** revisit slide 2 for the three cases, slide 3 for stopping or continuing, slide 4 for a repeated root, or slide 5 for exact surds.
+
+**Optional extension:** p. 416, **Q11**. Hint: one repeated solution means $\Delta=0$. A worked answer is included in the practice checks (textbook answer: p. 914).
+
+**After practice:** [Complete the quadratics unit reflection](../units/quadratics.qmd#reflection). Record what you can now do and any question you want to ask your teacher.
+
+[Return to program](/index.qmd)

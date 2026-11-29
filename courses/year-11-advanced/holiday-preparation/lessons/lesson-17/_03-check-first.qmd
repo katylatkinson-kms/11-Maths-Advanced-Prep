@@ -1,0 +1,71 @@
+## Check first: continue or stop? {#check-first .quadratic-formula .discriminant-lesson}
+
+Calculate $\Delta$, state the number of real solutions, then use $x=\dfrac{-b\pm\sqrt\Delta}{2a}$ if they exist.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\mathbf2x^2\mathsf{-3}x\mathtt{-2}=0$
+
+::: {.fragment}
+
+$\mathbf{a=2},\quad\mathsf{b=-3},\quad\mathtt{c=-2}$
+
+:::
+::: {.fragment}
+
+$\begin{aligned}\Delta&=\mathsf{(-3)}^2-4\mathbf{(2)}\mathtt{(-2)}\\&=9+16\\&=\boxed{25}\end{aligned}$
+
+:::
+::: {.fragment}
+
+$\Delta>0$: **two distinct real solutions**.
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-\mathsf{(-3)}\pm\sqrt{\boxed{25}}}{2\mathbf{(2)}}$
+
+[Reuse $25$ under the square root.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=\dfrac{3\pm5}{4}$
+
+:::
+::: {.fragment}
+
+$x=2\quad\text{or}\quad x=-\dfrac12$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 90 seconds</h3>
+
+$\mathbf{-3}x^2\mathsf{-6}x\mathtt{-5}=0$
+
+1. Calculate the discriminant.
+2. State the number of real solutions.
+3. Stop or reuse $\Delta$ in the formula, as appropriate.
+
+:::
+::: {.fragment}
+
+$\mathbf{a=-3},\quad\mathsf{b=-6},\quad\mathtt{c=-5}$
+
+$\begin{aligned}\Delta&=\mathsf{(-6)}^2-4\mathbf{(-3)}\mathtt{(-5)}\\&=36-60\\&=-24\end{aligned}$
+
+$\Delta<0$: **no real solutions**.
+
+**Stop here.** There is no real square root of $-24$.
+
+[The sign of $a$ does not decide the number of roots; the sign of $\Delta$ does.]{.annotation}
+
+:::
+:::::
+::::::

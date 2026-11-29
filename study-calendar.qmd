@@ -65,7 +65,7 @@ Study from 8–9 am Sydney time. Select a lesson to open it. Tick the box beside
 <td><div class="study-date"><time datetime="2027-01-21">21</time><label title="Mark lesson 16 complete"><input type="checkbox" data-study-day="16" aria-label="Lesson 16 complete"></label></div>
 <a href="courses/year-11-advanced/holiday-preparation/units/quadratics.html" aria-label="Lesson 16. The quadratic formula"><span>Lesson 16</span>Quadratic formula</a> <span class="planned">Planned</span></td>
 <td><div class="study-date"><time datetime="2027-01-22">22</time><label title="Mark lesson 17 complete"><input type="checkbox" data-study-day="17" aria-label="Lesson 17 complete"></label></div>
-<a href="courses/year-11-advanced/holiday-preparation/units/quadratics.html" aria-label="Lesson 17. The discriminant and method choice"><span>Lesson 17</span>Discriminant and method choice</a> <span class="planned">Planned</span></td>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-17.html" aria-label="Lesson 17. The discriminant and real solutions"><span>Lesson 17</span>Discriminant and real solutions</a></td>
 <td><div class="study-date"><time datetime="2027-01-23">23</time><label title="Mark lesson 18 complete"><input type="checkbox" data-study-day="18" aria-label="Lesson 18 complete"></label></div>
 <a href="courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.html" aria-label="Lesson 18. Simultaneous equations by substitution"><span>Lesson 18</span>Substitution</a> <span class="planned">Planned</span></td>
 <td><time datetime="2027-01-24">24</time></td>

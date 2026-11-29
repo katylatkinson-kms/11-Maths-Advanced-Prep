@@ -1,0 +1,39 @@
+---
+pagetitle: "Lesson 17 | The discriminant and real solutions"
+order: 17
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-in-header:
+      - ../../../../assets/quadratic-formula.html
+      - ../../../../assets/discriminant.html
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu:
+      openButton: false
+      openSlideNumber: false
+      keyboard: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-17/_01-recap.qmd >}}
+
+{{< include lesson-17/_02-three-cases.qmd >}}
+
+{{< include lesson-17/_03-check-first.qmd >}}
+
+{{< include lesson-17/_04-repeated-root.qmd >}}
+
+{{< include lesson-17/_05-exact-roots.qmd >}}
+
+{{< include lesson-17/_06-mixed.qmd >}}
+
+{{< include lesson-17/_07-readiness.qmd >}}
+
+{{< include lesson-17/_08-practice.qmd >}}
