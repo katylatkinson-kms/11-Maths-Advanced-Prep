@@ -7,7 +7,8 @@
     reflect: 'What did I do well?',
     evaluate: 'What can I improve?',
     act: 'What will I do next?',
-    'progress-made': 'What can I now do independently?'
+    'progress-made': 'What can I now do independently?',
+    'teacher-question': 'What question would I like to ask my teacher?'
   };
 
   function showSummary(link) {

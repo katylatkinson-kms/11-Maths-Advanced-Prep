@@ -10,7 +10,7 @@ Start with Unit 1 and work through the lessons in order. Have paper, a pen and y
 
 1. **Work through the lesson (15–20 minutes).** Try each question on paper before revealing the working.
 2. **Practise (about 40 minutes).** Complete the selected textbook questions, check your answers and correct any errors.
-3. **Reflect at the end of each unit.** Record what you can do independently and what you’ll practise next.
+3. **Reflect at the end of each unit.** Record what you can do independently and what you’ll practise next. If a step is still difficult, write down a question to ask your teacher.
 
 [View the January study calendar](study-calendar.qmd){#study-calendar}
 
