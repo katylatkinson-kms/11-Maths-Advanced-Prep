@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Year 11 Maths Advanced//Holiday Study Plan//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:202701-lesson-1@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270103T210000Z
+DTEND:20270103T220000Z
+SUMMARY:Lesson 1. Index laws with integer indices
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-2@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270104T210000Z
+DTEND:20270104T220000Z
+SUMMARY:Lesson 2. Fractional indices
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-3@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270105T210000Z
+DTEND:20270105T220000Z
+SUMMARY:Lesson 3. Expanding brackets
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-4@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270106T210000Z
+DTEND:20270106T220000Z
+SUMMARY:Lesson 4. Factorising fully
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-5@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270107T210000Z
+DTEND:20270107T220000Z
+SUMMARY:Lesson 5. Monic quadratics using PSF
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-6@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270108T210000Z
+DTEND:20270108T220000Z
+SUMMARY:Lesson 6. Non-monic quadratics using PSF
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-7@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270110T210000Z
+DTEND:20270110T220000Z
+SUMMARY:Lesson 7. Simplifying algebraic fractions
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-8@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270111T210000Z
+DTEND:20270111T220000Z
+SUMMARY:Lesson 8. Multiplying and dividing algebraic fractions
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-9@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270112T210000Z
+DTEND:20270112T220000Z
+SUMMARY:Lesson 9. Adding and subtracting algebraic fractions
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/units/factorising-and-algebraic-fractio
+ ns.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-10@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270113T210000Z
+DTEND:20270113T220000Z
+SUMMARY:Lesson 10. Linear equations with brackets
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-10.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-11@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270114T210000Z
+DTEND:20270114T220000Z
+SUMMARY:Lesson 11. Linear equations with fractions
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-11.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-12@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270115T210000Z
+DTEND:20270115T220000Z
+SUMMARY:Lesson 12. Solving quadratics by factorisation
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-12.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-13@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270117T210000Z
+DTEND:20270117T220000Z
+SUMMARY:Lesson 13. Modelling with quadratics
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-14@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270118T210000Z
+DTEND:20270118T220000Z
+SUMMARY:Lesson 14. Completing the square
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-14.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-15@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270119T210000Z
+DTEND:20270119T220000Z
+SUMMARY:Lesson 15. Solving by completing the square
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/lessons/lesson-15.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-16@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270120T210000Z
+DTEND:20270120T220000Z
+SUMMARY:Lesson 16. The quadratic formula
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/units/quadratics.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-17@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270121T210000Z
+DTEND:20270121T220000Z
+SUMMARY:Lesson 17. The discriminant and method choice
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/units/quadratics.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-18@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270122T210000Z
+DTEND:20270122T220000Z
+SUMMARY:Lesson 18. Simultaneous equations by substitution
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/units/simultaneous-equations.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-19@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270124T210000Z
+DTEND:20270124T220000Z
+SUMMARY:Lesson 19. Simultaneous equations by elimination
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/units/simultaneous-equations.html
+END:VEVENT
+BEGIN:VEVENT
+UID:202701-lesson-20@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270126T210000Z
+DTEND:20270126T220000Z
+SUMMARY:Lesson 20. Intersections of a line and a parabola
+DESCRIPTION:Work through the lesson on paper then complete and check your 
+ textbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
+ r-11-advanced/holiday-preparation/units/simultaneous-equations.html
+END:VEVENT
+END:VCALENDAR

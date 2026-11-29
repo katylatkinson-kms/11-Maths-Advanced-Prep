@@ -236,3 +236,8 @@ button:focus-visible {
   color: var(--prep-ink); background: #fcfdfd; border: 1px solid #92a8ac; padding: .55rem .75rem; }
 .reflection-field textarea:focus-visible { outline: 3px solid var(--prep-teal); outline-offset: 2px; }
 @media(max-width: 600px) { .program-grid { grid-template-columns: 1fr; } }
+
+.study-day { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem 1rem;
+  padding: .6rem 0; border-bottom: 1px solid var(--prep-line); }
+.study-day label { min-width: 8rem; cursor: pointer; }
+.study-day input { margin-right: .45rem; accent-color: var(--prep-teal); }
