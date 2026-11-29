@@ -1,0 +1,34 @@
+---
+pagetitle: "Lesson 11 | Linear equations with fractions"
+order: 11
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-in-header:
+      - ../../../../assets/substitution-colours.html
+      - ../../../../assets/fraction-equations.html
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-11/_01-recap.qmd >}}
+
+{{< include lesson-11/_02-one-fraction.qmd >}}
+
+{{< include lesson-11/_03-two-denominators.qmd >}}
+
+{{< include lesson-11/_04-subtract-fraction.qmd >}}
+
+{{< include lesson-11/_05-substitution.qmd >}}
+
+{{< include lesson-11/_06-readiness.qmd >}}
+
+{{< include lesson-11/_07-practice.qmd >}}

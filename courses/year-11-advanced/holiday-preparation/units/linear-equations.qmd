@@ -16,7 +16,7 @@ Solve equations with unknowns on both sides and check by substitution.
 :::
 
 ::: {.unit-lesson}
-11\. Linear equations with fractions [Planned]{.planned}
+[11. Linear equations with fractions](../lessons/lesson-11.qmd)
 
 Clear the denominators from every term before solving.
 
