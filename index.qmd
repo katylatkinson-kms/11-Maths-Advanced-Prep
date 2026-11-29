@@ -12,7 +12,7 @@ Start with Unit 1 and work through the lessons in order. Have paper, a pen and y
 2. **Practise (about 40 minutes).** Complete the selected textbook questions, check your answers and correct any errors.
 3. **Reflect at the end of each unit.** Record what you can do independently and what you’ll practise next.
 
-[View the January study calendar](#study-calendar)
+[View the January study calendar](study-calendar.qmd){#study-calendar}
 
 ::: {.program-grid}
 [[Unit 01 · Lessons 1–3]{.tile-meta} [aᵐ · aⁿ]{.tile-maths aria-hidden="true"} [Indices and expansion]{.tile-title}](courses/year-11-advanced/holiday-preparation/units/indices-and-expansion.qmd){.unit-tile}
@@ -27,61 +27,3 @@ Start with Unit 1 and work through the lessons in order. Have paper, a pen and y
 
 [[Units 01–05]{.tile-meta} [My reflections]{.tile-title}](courses/year-11-advanced/holiday-preparation/reflections.qmd){.unit-tile .reflections-tile}
 :::
-
-## Study calendar {#study-calendar}
-
-Aim to start at 8 or 9 am while your morning is free. This example sets aside 8–9 am Sydney time for each lesson and its practice.
-
-[Download the January calendar (.ics)](assets/january-2027-study.ics){download="january-2027-study.ics"}
-
-<p id="study-status" role="status">Tick each lesson after you finish the practice.</p>
-
-### Week of 4 January
-
-<div class="study-day"><label><input type="checkbox" data-study-day="1" aria-label="Lesson 1 complete"> Mon 4 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-1.html">Lesson 1. Index laws with integer indices</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="2" aria-label="Lesson 2 complete"> Tue 5 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-2.html">Lesson 2. Fractional indices</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="3" aria-label="Lesson 3 complete"> Wed 6 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-3.html">Lesson 3. Expanding brackets</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="4" aria-label="Lesson 4 complete"> Thu 7 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-4.html">Lesson 4. Factorising fully</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="5" aria-label="Lesson 5 complete"> Fri 8 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-5.html">Lesson 5. Monic quadratics using PSF</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="6" aria-label="Lesson 6 complete"> Sat 9 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-6.html">Lesson 6. Non-monic quadratics using PSF</a></div>
-
-### Week of 11 January
-
-<div class="study-day"><label><input type="checkbox" data-study-day="7" aria-label="Lesson 7 complete"> Mon 11 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-7.html">Lesson 7. Simplifying algebraic fractions</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="8" aria-label="Lesson 8 complete"> Tue 12 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-8.html">Lesson 8. Multiplying and dividing algebraic fractions</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="9" aria-label="Lesson 9 complete"> Wed 13 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/units/factorising-and-algebraic-fractions.html">Lesson 9. Adding and subtracting algebraic fractions</a> <span class="planned">Planned</span></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="10" aria-label="Lesson 10 complete"> Thu 14 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-10.html">Lesson 10. Linear equations with brackets</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="11" aria-label="Lesson 11 complete"> Fri 15 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-11.html">Lesson 11. Linear equations with fractions</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="12" aria-label="Lesson 12 complete"> Sat 16 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-12.html">Lesson 12. Solving quadratics by factorisation</a></div>
-
-### Week of 18 January
-
-<div class="study-day"><label><input type="checkbox" data-study-day="13" aria-label="Lesson 13 complete"> Mon 18 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-13.html">Lesson 13. Modelling with quadratics</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="14" aria-label="Lesson 14 complete"> Tue 19 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-14.html">Lesson 14. Completing the square</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="15" aria-label="Lesson 15 complete"> Wed 20 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-15.html">Lesson 15. Solving by completing the square</a></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="16" aria-label="Lesson 16 complete"> Thu 21 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/units/quadratics.html">Lesson 16. The quadratic formula</a> <span class="planned">Planned</span></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="17" aria-label="Lesson 17 complete"> Fri 22 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/units/quadratics.html">Lesson 17. The discriminant and method choice</a> <span class="planned">Planned</span></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="18" aria-label="Lesson 18 complete"> Sat 23 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.html">Lesson 18. Simultaneous equations by substitution</a> <span class="planned">Planned</span></div>
-
-### Week of 25 January
-
-<div class="study-day"><label><input type="checkbox" data-study-day="19" aria-label="Lesson 19 complete"> Mon 25 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.html">Lesson 19. Simultaneous equations by elimination</a> <span class="planned">Planned</span></div>
-
-<div class="study-day"><label><input type="checkbox" data-study-day="20" aria-label="Lesson 20 complete"> Wed 27 Jan</label> <a href="courses/year-11-advanced/holiday-preparation/units/simultaneous-equations.html">Lesson 20. Intersections of a line and a parabola</a> <span class="planned">Planned</span></div>
-
-<script defer src="assets/study-calendar.js"></script>

@@ -237,7 +237,14 @@ button:focus-visible {
 .reflection-field textarea:focus-visible { outline: 3px solid var(--prep-teal); outline-offset: 2px; }
 @media(max-width: 600px) { .program-grid { grid-template-columns: 1fr; } }
 
-.study-day { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem 1rem;
-  padding: .6rem 0; border-bottom: 1px solid var(--prep-line); }
-.study-day label { min-width: 8rem; cursor: pointer; }
-.study-day input { margin-right: .45rem; accent-color: var(--prep-teal); }
+.calendar-scroll { max-width: 100%; min-width: 0; overflow-x: auto; }
+.study-month { width: 100%; min-width: 48rem; table-layout: fixed; border-collapse: collapse; }
+.study-month th, .study-month td { border: 1px solid var(--prep-line); padding: .55rem; }
+.study-month th { background: var(--prep-teal); color: white; text-align: left; }
+.study-month td { vertical-align: top; }
+.study-month time { display: block; font-weight: 700; }
+.study-month a { display: block; margin: .35rem 0; line-height: 1.3; }
+.study-month label { display: block; font-size: .9rem; cursor: pointer; }
+.study-month input { accent-color: var(--prep-teal); }
+.study-month .planned { display: block; margin: 0; }
+.study-month .outside-month { background: #f5f9f8; }
