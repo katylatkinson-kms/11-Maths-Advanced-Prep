@@ -1,0 +1,81 @@
+## Complete the square, then solve {#monic .complete-square .square-solve}
+
+Keep the squared bracket together until it is isolated. Then include **both** square-root possibilities.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$x^2+6x+5=0$
+
+::: {.fragment}
+
+[Bracket number $3$; add and subtract $3^2=9$.]{.annotation}
+
+$x^2+6x+\mathbf9-\mathbf9+5=0$
+
+:::
+::: {.fragment}
+
+$(x+3)(x+3)-9+5=0$
+
+[Factorise the first three terms.]{.annotation}
+
+:::
+::: {.fragment}
+
+$(x+3)^2-4=0$
+
+:::
+::: {.fragment}
+
+$(x+3)^2=4$ [Add $4$ to both sides.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x+3=\pm2$ [Recover both bracket values.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=-3\pm2$ [Subtract $3$ from both sides.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=-1\quad\text{or}\quad x=-5$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 90 seconds</h3>
+
+$x^2-8x+7=0$
+
+1. Complete the square.
+2. Isolate the squared bracket.
+3. Find both values of $x$.
+
+:::
+::: {.fragment}
+
+[Bracket number $-4$; add and subtract $(-4)^2=16$.]{.annotation}
+
+$\begin{aligned}
+x^2-8x+\mathbf{16}-\mathbf{16}+7&=0\\
+(x-4)^2-9&=0\\
+(x-4)^2&=9\\
+x-4&=\pm3\\
+x&=4\pm3\\
+x=1&\quad\text{or}\quad x=7
+\end{aligned}$
+
+Both roots are positive here. The $\pm$ describes the two values of $x-4$.
+
+:::
+:::::
+::::::

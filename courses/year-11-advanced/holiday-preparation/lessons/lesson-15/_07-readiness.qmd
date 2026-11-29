@@ -1,0 +1,49 @@
+## Ready to practise? {#readiness .complete-square .square-solve}
+
+Solve $3x^2+6x-6=0$ by completing the square **on paper**, then select the complete answer.
+
+<div class="index-check" role="group" aria-label="Choose all real solutions">
+
+<button type="button" data-choice="a" aria-pressed="false">A. $x=-1+\sqrt3$ only</button>
+<button type="button" data-choice="b" aria-pressed="false">B. $x=1\pm\sqrt3$</button>
+<button type="button" data-choice="c" aria-pressed="false">C. $x=-1\pm\sqrt3$</button>
+<button type="button" data-choice="d" aria-pressed="false">D. $x=-1\pm\sqrt7$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite" aria-atomic="true">
+<div data-result="a" hidden>
+
+**Include both square-root possibilities.** From $(x+1)^2=3$, the bracket can be $\sqrt3$ or $-\sqrt3$. Find the second value of $x$ and try again.
+
+</div>
+<div data-result="b" hidden>
+
+**Check the final inverse operation.** From $x+1=\pm\sqrt3$, subtract $1$ from both sides. Correct the sign outside the surd and try again.
+
+</div>
+<div data-result="c" hidden>
+
+**Correct.** Divide every term by $3$, then add and subtract $1^2=1$.
+
+$\begin{aligned}
+3x^2+6x-6&=0\\
+x^2+2x-2&=0\\
+x^2+2x+\mathbf1-\mathbf1-2&=0\\
+(x+1)^2-3&=0\\
+(x+1)^2&=3\\
+x+1&=\pm\sqrt3\\
+x&=-1\pm\sqrt3
+\end{aligned}$
+
+Both $-1+\sqrt3$ and $-1-\sqrt3$ are solutions.
+
+</div>
+<div data-result="d" hidden>
+
+**Divide the constant term as well.** $\dfrac{-6}{3}=-2$, so the equation after dividing is $x^2+2x-2=0$. Complete the square again from that line, then retry.
+
+</div>
+</div>
+
+<button class="reset-check" type="button" hidden>Try again from the start</button>

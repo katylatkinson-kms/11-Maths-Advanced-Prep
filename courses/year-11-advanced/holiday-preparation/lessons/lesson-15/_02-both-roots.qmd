@@ -1,0 +1,30 @@
+## Why do we need both roots? {#both-roots}
+
+Solve $(x+2)^2=9$. Both $3^2=9$ and $(-3)^2=9$.
+
+**The whole bracket** could equal $3$ or $-3$.
+
+<table class="root-branches">
+<thead><tr><th>Positive possibility</th><th>Negative possibility</th></tr></thead>
+<tbody>
+<tr class="fragment"><td>$x+2=3$</td><td>$x+2=-3$</td></tr>
+<tr class="fragment"><td>$x=1$</td><td>$x=-5$</td></tr>
+</tbody>
+</table>
+
+::: {.fragment}
+
+We can write both branches together:
+
+$$x+2=\pm3\quad\Longrightarrow\quad x=-2\pm3.$$
+
+This means $x=-2+3=1$ **or** $x=-2-3=-5$.
+
+:::
+::: {.fragment}
+
+**Use $\pm$ when recovering the squared quantity.** The final answers need not be opposites.
+
+$\sqrt9=3$ denotes the non-negative square root. Solving $u^2=9$ gives **two possibilities**, $u=\pm3$.
+
+:::

@@ -1,0 +1,75 @@
+## Keep answers exact {#exact-roots .complete-square .square-solve}
+
+Use surds when the square root is not a whole number. Simplify them and keep **both** roots.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$x^2+3x-1=0$
+
+::: {.fragment}
+
+[Bracket number $\dfrac32$; add and subtract $\dfrac94$.]{.annotation}
+
+$x^2+3x+\dfrac{\mathbf9}{\mathbf4}-\dfrac{\mathbf9}{\mathbf4}-1=0$
+
+:::
+::: {.fragment}
+
+$\left(x+\dfrac32\right)^2-\dfrac{13}{4}=0$
+
+:::
+::: {.fragment}
+
+$\left(x+\dfrac32\right)^2=\dfrac{13}{4}$
+
+:::
+::: {.fragment}
+
+$x+\dfrac32=\pm\dfrac{\sqrt{13}}2$
+
+[Use $\sqrt{\dfrac{13}{4}}=\dfrac{\sqrt{13}}{\sqrt4}=\dfrac{\sqrt{13}}2$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=-\dfrac32\pm\dfrac{\sqrt{13}}2$
+
+:::
+::: {.fragment}
+
+$x=\dfrac{-3\pm\sqrt{13}}2$ [Combine the fractions.]{.annotation}
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 2 minutes</h3>
+
+$x^2-6x-3=0$
+
+1. Complete the square.
+2. Find both roots.
+3. Simplify the surds in your answers.
+
+[Recall: $\sqrt{12}=\sqrt{4\times3}=2\sqrt3$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$\begin{aligned}
+x^2-6x+\mathbf9-\mathbf9-3&=0\\
+(x-3)^2-12&=0\\
+(x-3)^2&=12\\
+x-3&=\pm\sqrt{12}\\
+x&=3\pm2\sqrt3
+\end{aligned}$
+
+The roots are $3+2\sqrt3$ and $3-2\sqrt3$. Keep these exact values.
+
+:::
+:::::
+::::::

@@ -1,0 +1,19 @@
+## From rewriting to solving {#recap .complete-square}
+
+**Lesson 15 · Solving by completing the square · About 20 minutes**
+
+**We are learning to** solve quadratic equations by completing the square.
+
+**I can** complete the square, isolate the squared bracket and find all real solutions, including when the coefficient of $x^2$ is not $1$.
+
+Recall from Lesson 14:
+
+$$x^2+6x+2=x^2+6x+\mathbf9-\mathbf9+2=(x+3)^2-7.$$
+
+The first three terms factorise as $(x+3)(x+3)=(x+3)^2$. Adding and subtracting $9$ preserves the expression.
+
+If $x^2+6x+2=0$, we can rewrite the equation as $(x+3)^2-7=0$.
+
+**Our next steps:** isolate the squared bracket, recover both possible bracket values, then solve for $x$.
+
+Have paper ready. Use **Next** for each step, then attempt each **Your turn** before revealing its solution.

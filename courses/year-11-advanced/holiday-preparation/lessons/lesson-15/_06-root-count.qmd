@@ -1,0 +1,20 @@
+## Two, one or no real solutions {#root-count}
+
+Once the square is isolated, look at the number on the other side. A real square is **non-negative**.
+
+<table class="root-count-table">
+<thead><tr><th>Original equation</th><th>After completing the square</th><th>Real solutions</th></tr></thead>
+<tbody>
+<tr class="fragment"><td>$x^2-4x-5=0$</td><td>$(x-2)^2=9$</td><td>$x=5$ or $x=-1$: <strong>two</strong></td></tr>
+<tr class="fragment"><td>$x^2-4x+4=0$</td><td>$(x-2)^2=0$</td><td>$x=2$: <strong>one</strong></td></tr>
+<tr class="fragment"><td>$x^2-4x+8=0$</td><td>$(x-2)^2=-4$</td><td><strong>No real solutions</strong></td></tr>
+</tbody>
+</table>
+
+::: {.fragment}
+
+When the square equals zero, $+0$ and $-0$ give the same value. Count that solution once.
+
+When the square would have to be negative, stop and state **no real solutions**.
+
+:::

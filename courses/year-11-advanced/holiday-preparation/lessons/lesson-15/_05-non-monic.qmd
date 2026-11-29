@@ -1,0 +1,75 @@
+## Divide every term first {#non-monic .complete-square .square-solve}
+
+Divide both sides by the coefficient of $x^2$. **Then halve the new coefficient of $x$.**
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$2x^2+8x+2=0$
+
+::: {.fragment}
+
+$\dfrac{2x^2}{2}+\dfrac{8x}{2}+\dfrac22=\dfrac02$
+
+:::
+::: {.fragment}
+
+$x^2+4x+1=0$ [Now halve $4$: the bracket number is $2$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x^2+4x+\mathbf4-\mathbf4+1=0$
+
+:::
+::: {.fragment}
+
+$(x+2)^2-3=0$
+
+:::
+::: {.fragment}
+
+$(x+2)^2=3$
+
+:::
+::: {.fragment}
+
+$x+2=\pm\sqrt3$
+
+:::
+::: {.fragment}
+
+$x=-2\pm\sqrt3$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 2 minutes</h3>
+
+$3x^2-9x+3=0$
+
+1. Divide every term by $3$.
+2. Complete the square.
+3. Find both roots in exact form.
+
+:::
+::: {.fragment}
+
+[After dividing, halve $-3$ to get $-\dfrac32$.]{.annotation}
+
+$\begin{aligned}
+x^2-3x+1&=0\\
+x^2-3x+\dfrac{\mathbf9}{\mathbf4}-\dfrac{\mathbf9}{\mathbf4}+1&=0\\
+\left(x-\dfrac32\right)^2-\dfrac54&=0\\
+\left(x-\dfrac32\right)^2&=\dfrac54\\
+x-\dfrac32&=\pm\dfrac{\sqrt5}{2}\\
+x&=\dfrac{3\pm\sqrt5}{2}
+\end{aligned}$
+
+:::
+:::::
+::::::

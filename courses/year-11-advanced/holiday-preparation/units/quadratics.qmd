@@ -32,7 +32,7 @@ Rewrite a quadratic in completed-square form and expand to check.
 :::
 
 ::: {.unit-lesson}
-15\. Solving by completing the square [Planned]{.planned}
+[15. Solving by completing the square](../lessons/lesson-15.qmd)
 
 Recover both roots and handle a leading coefficient other than one.
 

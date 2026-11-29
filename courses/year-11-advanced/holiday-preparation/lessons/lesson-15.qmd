@@ -1,0 +1,39 @@
+---
+pagetitle: "Lesson 15 | Solving by completing the square"
+order: 15
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-in-header:
+      - ../../../../assets/completing-square.html
+      - ../../../../assets/solving-square.html
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu:
+      openButton: false
+      openSlideNumber: false
+      keyboard: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-15/_01-recap.qmd >}}
+
+{{< include lesson-15/_02-both-roots.qmd >}}
+
+{{< include lesson-15/_03-monic.qmd >}}
+
+{{< include lesson-15/_04-exact-roots.qmd >}}
+
+{{< include lesson-15/_05-non-monic.qmd >}}
+
+{{< include lesson-15/_06-root-count.qmd >}}
+
+{{< include lesson-15/_07-readiness.qmd >}}
+
+{{< include lesson-15/_08-practice.qmd >}}

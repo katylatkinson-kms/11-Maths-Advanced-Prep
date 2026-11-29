@@ -1,0 +1,20 @@
+## Textbook practice {#practice .square-practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024). **Exercise 5I**.
+
+| Time | Core practice |
+|:--|:--|
+| 8 min | **p. 408: Q1(b, g, k).** Complete the square and retain both roots. |
+| 6 min | **p. 408: Q2(b, d).** Simplify the resulting surds. |
+| 8 min | **p. 408: Q3(b, e).** Use fractional completion and give exact answers. |
+| 9 min | **p. 409: Q6(c, e).** Handle a leading coefficient other than $1$. |
+| 4 min | **p. 409: Q4(e, f); p. 410: Q9(a).** Recognise and explain the number of real solutions. |
+| 5 min | Check against the **answers on pp. 912–913**. Find the first incorrect line and redo any part you missed. |
+
+**For Q6:** you may start by dividing the whole equation by the coefficient of $x^2$. This removes the same nonzero common factor as the textbook's suggested first step.
+
+**If you get stuck:** revisit slide 2 for both roots, slide 4 for surds, slide 5 for dividing every term or slide 6 for no real solutions.
+
+**Optional extension:** p. 409, **Q5** — model the rectangle, solve by completing the square and explain why one root is unsuitable.
+
+[Return to the quadratics unit](../units/quadratics.qmd) · [Return to program](/index.qmd)
