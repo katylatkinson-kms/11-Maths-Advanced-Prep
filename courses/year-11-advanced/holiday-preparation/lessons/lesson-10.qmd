@@ -5,6 +5,7 @@ format:
   revealjs:
     html-math-method: mathml
     css: ../../../../assets/lesson.css
+    include-in-header: ../../../../assets/substitution-colours.html
     include-after-body: ../../../../assets/lesson-controls.html
     controls: false
     progress: false
