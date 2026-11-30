@@ -22,6 +22,24 @@
     for (const event of ['slidechanged', 'fragmentshown', 'fragmenthidden']) {
       Reveal.on(event, updateNavigation);
     }
+    function prepareSlide(slide) {
+      slide.tabIndex = 0;
+      slide.scrollTop = 0;
+      slide.scrollLeft = 0;
+    }
+    prepareSlide(Reveal.getCurrentSlide());
+    Reveal.on('slidechanged', event => prepareSlide(event.currentSlide));
+    Reveal.on('fragmentshown', event => {
+      const slide = Reveal.getCurrentSlide();
+      if (slide.scrollHeight <= slide.clientHeight) return;
+      const frame = slide.getBoundingClientRect();
+      const target = event.fragment.getBoundingClientRect();
+      if (target.bottom > frame.bottom || target.top < frame.top) {
+        const distance = target.height > frame.height || target.top < frame.top
+          ? target.top - frame.top : target.bottom - frame.bottom;
+        slide.scrollTop += distance / Reveal.getScale();
+      }
+    });
     updateNavigation();
     nav.hidden = false;
 

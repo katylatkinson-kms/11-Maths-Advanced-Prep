@@ -57,3 +57,14 @@
 .reveal .solution-columns { display: grid; grid-template-columns: .85fr 1.15fr; gap: 2em; align-items: start; }
 .reveal .solution-columns table { width: 100%; font-size: .92em; margin: .25em 0; }
 .reveal .solution-columns td, .reveal .solution-columns th { padding-block: .1em; }
+
+/* Keep long working inside the slide area above the fixed lesson controls. */
+@media screen {
+  .reveal-viewport:not(.print-pdf) .reveal { touch-action: pan-x pan-y pinch-zoom; }
+  .reveal-viewport:not(.print-pdf) .reveal .slides section.slide {
+    box-sizing: border-box;
+    max-height: 100%;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+}
