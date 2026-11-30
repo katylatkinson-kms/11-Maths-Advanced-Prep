@@ -10,7 +10,7 @@ Completing the square gives a general formula. For $\mathbf{a}x^2+\mathsf{b}x+\m
 
 $$x=\frac{-\mathsf{b}\pm\sqrt{\mathsf{b}^2-4\mathbf{a}\mathtt{c}}}{2\mathbf{a}}.$$
 
-The colours follow $\mathbf{a}$ (blue), $\mathsf{b}$ (purple) and $\mathtt{c}$ (orange) into the substitution.
+The colours follow $\mathbf{a}$ (red), $\mathsf{b}$ (purple) and $\mathtt{c}$ (orange) into the substitution.
 
 - The sign belongs to the coefficient. Substitute the **whole value in brackets**.
 - Divide the **whole numerator** by $2a$.
