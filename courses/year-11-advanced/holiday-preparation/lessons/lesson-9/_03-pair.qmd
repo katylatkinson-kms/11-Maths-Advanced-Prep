@@ -1,0 +1,71 @@
+## Add fractions {.psf-lesson .split-example}
+
+Use the LCD $x(x+2)$. Each numerator gains its denominator’s missing factor.
+
+:::::: {.example-pair}
+
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\dfrac{3}{x}+\dfrac{2}{x+2}$
+
+::: {.fragment}
+
+Supply each missing factor.
+
+$\dfrac{3(x+2)}{x(x+2)}+\dfrac{2x}{x(x+2)}$
+
+:::
+
+::: {.fragment}
+
+Combine the numerators.
+
+$\dfrac{3(x+2)+2x}{x(x+2)}$
+
+:::
+
+::: {.fragment}
+
+Expand and collect.
+
+$\dfrac{5x+6}{x(x+2)},\quad x\ne0,-2$
+
+:::
+
+:::::
+
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$\dfrac{4}{x}+\dfrac{3}{x+2}$
+
+Simplify on paper and state the restrictions.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{4(x+2)}{x(x+2)}+\dfrac{3x}{x(x+2)}$
+
+:::
+
+::: {.fragment}
+
+$\dfrac{4(x+2)+3x}{x(x+2)}$
+
+:::
+
+::: {.fragment}
+
+$\dfrac{7x+8}{x(x+2)},\quad x\ne0,-2$
+
+:::
+
+:::::
+
+::::::

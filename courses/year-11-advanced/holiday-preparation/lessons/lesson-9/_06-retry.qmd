@@ -1,0 +1,9 @@
+## Try the sign again
+
+Expand $3x-2(x+4)$ on paper.
+
+::: {.fragment}
+
+$3x-2x-8=x-8$. The multiplier $-2$ acts on both terms.
+
+:::

@@ -1,0 +1,15 @@
+## Textbook practice {#practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024).
+
+| Time | Core practice |
+|:--|:--|
+| 2 min | Complete the preceding “Your turn” on paper. |
+| 10 min | Exercise 1D, p. 24, Q1(c, e, g), Q2(a, c). Show the combined numerator. |
+| 18 min | Exercise 5D, p. 383, Q12(a, b, c). Factorise each denominator and record the restrictions. |
+| 5 min | Check Q12(c) at $x=1$. Both forms should give $\dfrac{11}{15}$. |
+| 5 min | Correct a missed step. Complete the [Unit 2 reflection](../units/factorising-and-algebraic-fractions.qmd#reflection). |
+
+**Optional extension:** Exercise 5D, p. 383, Q12(d). Find the factor the denominators share.
+
+[Return to program](/index.qmd)

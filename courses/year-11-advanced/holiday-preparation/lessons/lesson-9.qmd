@@ -1,0 +1,37 @@
+---
+pagetitle: "Lesson 9 | Adding and subtracting algebraic fractions"
+order: 9
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-9/_01-recall.qmd >}}
+
+{{< include lesson-9/_02-missing.qmd >}}
+
+{{< include lesson-9/_03-pair.qmd >}}
+
+{{< include lesson-9/_04-pair.qmd >}}
+
+{{< include lesson-9/_05-check.qmd >}}
+
+{{< include lesson-9/_06-retry.qmd >}}
+
+{{< include lesson-9/_07-shared.qmd >}}
+
+{{< include lesson-9/_08-readiness.qmd >}}
+
+{{< include lesson-9/_09-cancel.qmd >}}
+
+{{< include lesson-9/_10-practice.qmd >}}

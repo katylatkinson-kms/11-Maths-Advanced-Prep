@@ -1,0 +1,27 @@
+## Spot the shared factor
+
+$\dfrac{2}{x-3}+\dfrac{1}{x^2-9}$
+
+::: {.fragment}
+
+Factorise: $x^2-9=(x-3)(x+3)$. Exclude $3,-3$.
+
+:::
+
+::: {.fragment}
+
+The second denominator is already the LCD. The first needs $x+3$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{2(x+3)}{(x-3)(x+3)}+\dfrac{1}{(x-3)(x+3)}$
+
+:::
+
+::: {.fragment}
+
+$\dfrac{2(x+3)+1}{(x-3)(x+3)}=\dfrac{2x+7}{(x-3)(x+3)},\quad x\ne3,-3$.
+
+:::

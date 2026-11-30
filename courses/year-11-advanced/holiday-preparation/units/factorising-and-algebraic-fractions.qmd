@@ -48,7 +48,7 @@ Factorise, take a reciprocal when dividing and identify restrictions.
 :::
 
 ::: {.unit-lesson}
-9\. Adding and subtracting algebraic fractions [Planned]{.planned}
+[9. Adding and subtracting algebraic fractions](../lessons/lesson-9.qmd)
 
 Find a common denominator and manage a subtracted numerator.
 

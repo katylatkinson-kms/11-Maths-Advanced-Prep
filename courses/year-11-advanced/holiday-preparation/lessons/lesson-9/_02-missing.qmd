@@ -1,0 +1,15 @@
+## Find the missing factor
+
+For $x\ne0,-2$, fill the box: $\dfrac{3}{x}=\dfrac{\square}{x(x+2)}$.
+
+::: {.fragment}
+
+The denominator gained a factor of $x+2$. Multiply the numerator by the same factor.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{3}{x}\times\dfrac{x+2}{x+2}=\dfrac{3(x+2)}{x(x+2)}$. The multiplier equals $1$.
+
+:::

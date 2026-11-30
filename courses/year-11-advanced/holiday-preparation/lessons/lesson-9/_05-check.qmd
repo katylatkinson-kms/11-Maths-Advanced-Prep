@@ -1,0 +1,37 @@
+## Check the subtraction sign
+
+For $\dfrac{2}{x+3}-\dfrac{5}{x}$, the combined numerator is $2x-5(x+3)$. Choose its expansion.
+
+<div class="index-check" role="group" aria-label="Choose one expansion">
+
+<button type="button" data-choice="a" aria-pressed="false">A. $2x-5x-15$</button>
+<button type="button" data-choice="b" aria-pressed="false">B. $2x-5x+15$</button>
+<button type="button" data-choice="c" aria-pressed="false">C. $2x-5x+3$</button>
+<button type="button" data-choice="d" aria-pressed="false">D. $2x+5x+15$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite">
+<div data-result="a" hidden>
+
+Correct. $2x-5(x+3)=2x-5x-15=-3x-15$. The result is $\dfrac{-3x-15}{x(x+3)}$, with $x\ne0,-3$.
+
+</div>
+<div data-result="b" hidden>
+
+Check the constant: what is $(-5)(3)$?
+
+</div>
+<div data-result="c" hidden>
+
+Multiply both terms inside the bracket by $-5$.
+
+</div>
+<div data-result="d" hidden>
+
+Check the sign before $5(x+3)$. Use $-5$ as the multiplier.
+
+</div>
+</div>
+
+<button class="reset-check" type="button" hidden>Try again</button>

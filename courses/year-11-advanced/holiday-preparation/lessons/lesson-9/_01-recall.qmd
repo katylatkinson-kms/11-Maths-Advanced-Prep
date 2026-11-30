@@ -1,0 +1,18 @@
+## Recall: like denominators
+
+We are learning to add and subtract algebraic fractions. I can choose the lowest common denominator (LCD), combine the numerators and state the excluded values.
+
+1. Simplify $\dfrac{7}{x+2}-\dfrac{3}{x+2}$ on paper.
+2. State the excluded value.
+
+::: {.fragment}
+
+**Reminder.** Keep the common denominator. Subtract the numerators.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{7-3}{x+2}=\dfrac{4}{x+2},\quad x\ne-2$. The original denominator is zero at $-2$.
+
+:::
