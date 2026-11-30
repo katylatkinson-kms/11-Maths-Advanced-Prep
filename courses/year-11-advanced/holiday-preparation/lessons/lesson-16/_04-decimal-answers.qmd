@@ -48,28 +48,27 @@ or $x=\dfrac{-1-\sqrt{33}}4\approx-1.686$
 
 <h3>Your turn · about 90 seconds</h3>
 
-$\mathbf{3}x^2\mathtt{-5}=0$
+$\mathbf{5}x^2\mathsf{-8}x+\mathtt{1}=0$
 
-1. Identify the coefficients, including the missing term.
+1. Identify the signed coefficients.
 2. Use the quadratic formula to find both roots.
 3. Round each root to three decimal places.
-
-[There is no $x$-term, so $b=0$.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$\mathbf{a=3},\quad\mathsf{b=0},\quad\mathtt{c=-5}$
+$\mathbf{a=5},\quad\mathsf{b=-8},\quad\mathtt{c=1}$
 
 $\begin{aligned}
-x&=\frac{-\mathsf{(0)}\pm\sqrt{\mathsf{(0)}^2-4\mathbf{(3)}\mathtt{(-5)}}}{2\mathbf{(3)}}\\
-&=\pm\frac{\sqrt{60}}6\\
-&=\pm\frac{\sqrt{15}}3
+x&=\frac{-\mathsf{(-8)}\pm\sqrt{\mathsf{(-8)}^2-4\mathbf{(5)}\mathtt{(1)}}}{2\mathbf{(5)}}\\
+&=\frac{8\pm\sqrt{44}}{10}\\
+&=\frac{8\pm2\sqrt{11}}{10}\\
+&=\frac{4\pm\sqrt{11}}5
 \end{aligned}$
 
-$x\approx1.291\quad\text{or}\quad x\approx-1.291$
+$x\approx1.463\quad\text{or}\quad x\approx0.137$
 
-[The two roots are opposites because $b=0$.]{.annotation}
+[Both roots are positive. Keep the surd exact until the final calculation.]{.annotation}
 
 :::
 :::::
