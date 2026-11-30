@@ -8,9 +8,9 @@ subtitle: "Unit 05 · Lessons 18–20"
 ## Lessons
 
 ::: {.unit-lesson}
-18\. Simultaneous equations by substitution [Planned]{.planned}
+[18. Simultaneous equations by substitution](../lessons/lesson-18.qmd)
 
-Recover both unknowns and check the ordered pair.
+Isolate a whole variable, substitute its bracketed expression and check both unknowns.
 
 [Revisit first: 10, 11]{.prereq}
 :::

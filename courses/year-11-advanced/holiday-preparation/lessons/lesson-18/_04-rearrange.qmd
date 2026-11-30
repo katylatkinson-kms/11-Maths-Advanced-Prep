@@ -1,0 +1,89 @@
+## Rearrange until one variable is by itself {#rearrange .simultaneous-substitution}
+
+A variable with coefficient $1$ is often convenient to isolate. Then substitute into the **other** equation.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$x+y=7\quad[1]$
+
+$2\mathbf{x}-3y=4\quad[2]$
+
+::: {.fragment}
+
+$\mathbf{x}=7-y$
+
+[Isolate the whole variable $x$ using [1].]{.annotation}
+
+:::
+::: {.fragment}
+
+$2\mathbf{(7-y)}-3y=4$
+
+[Replace $x$ in [2]. The coefficient $2$ still multiplies the bracket.]{.annotation}
+
+:::
+::: {.fragment}
+
+$14-2y-3y=4$
+
+:::
+::: {.fragment}
+
+$-5y=-10$
+
+:::
+::: {.fragment}
+
+$y=2$
+
+:::
+::: {.fragment}
+
+$x=7-\mathsf{(2)}=5$
+
+:::
+::: {.fragment}
+
+$(x,y)=(5,2)$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 2 minutes</h3>
+
+$3x+y=8,\qquad x-y=2$
+
+<p class="checkpoint">Checkpoint: get $x=$ or $y=$ with coefficient $1$.</p>
+
+1. Isolate a whole variable in one equation.
+2. Substitute its bracketed expression into the other equation.
+3. Solve for the first unknown.
+4. Substitute back to find the second unknown.
+
+[Give your answer in $(x,y)$ order.]{.annotation}
+
+:::
+::: {.fragment}
+
+One convenient choice: $\mathsf{y}=8-3x$.
+
+$\begin{aligned}
+x-\mathsf{(8-3x)}&=2\\
+x-8+3x&=2\\
+4x&=10\\
+x&=\frac52\\
+y&=8-3\mathbf{\left(\frac52\right)}=\frac12
+\end{aligned}$
+
+$(x,y)=\left(\dfrac52,\dfrac12\right)$
+
+[A different valid substitution gives the same pair.]{.annotation}
+
+:::
+:::::
+::::::

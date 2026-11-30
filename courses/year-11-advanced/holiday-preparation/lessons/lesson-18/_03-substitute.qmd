@@ -1,0 +1,91 @@
+## Replace the variable with a whole bracket {#substitute .simultaneous-substitution}
+
+Isolate one variable, replace it in the other equation, then find **both** unknowns.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\mathsf{y}=2x+1\quad[1]$
+
+$x-2\mathsf{y}=-11\quad[2]$
+
+::: {.fragment}
+
+[$y$ is already by itself. Replace $y$ in [2].]{.annotation}
+
+$x-2\mathsf{(2x+1)}=-11$
+
+:::
+::: {.fragment}
+
+$x-4x-2=-11$
+
+[Multiply **both** bracket terms by $-2$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$-3x-2=-11$
+
+:::
+::: {.fragment}
+
+$-3x=-9$
+
+:::
+::: {.fragment}
+
+$x=3$
+
+:::
+::: {.fragment}
+
+$y=2\mathbf{(3)}+1=7$
+
+[Use [1] to find the other unknown.]{.annotation}
+
+:::
+::: {.fragment}
+
+$(x,y)=(3,7)$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 90 seconds</h3>
+
+$\mathbf{x}=3y-4,\qquad 2\mathbf{x}+y=13$
+
+<p class="checkpoint">Checkpoint: $x=$ or $y=$, with the variable by itself.</p>
+
+1. Write the isolated-variable equation.
+2. Replace that variable in the other equation with a bracket.
+3. Solve for the first unknown.
+4. Substitute back to find the second unknown.
+
+[Give your answer in $(x,y)$ order.]{.annotation}
+
+:::
+::: {.fragment}
+
+$\mathbf{x}=3y-4$ is ready to substitute.
+
+$\begin{aligned}
+2\mathbf{(3y-4)}+y&=13\\
+6y-8+y&=13\\
+7y&=21\\
+y&=3\\
+x&=3\mathsf{(3)}-4=5
+\end{aligned}$
+
+$(x,y)=(5,3)$
+
+[You found $y$ first, but still write $x$ first in the ordered pair.]{.annotation}
+
+:::
+:::::
+::::::

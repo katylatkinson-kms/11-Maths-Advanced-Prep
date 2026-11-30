@@ -1,0 +1,74 @@
+## Two expressions for the same variable {#same-variable .simultaneous-substitution}
+
+When both equations have the **same variable by itself**, replace it with the expression from the other equation. The two expressions must be equal.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\mathsf{y}=3x-2\quad[1]$
+
+$\mathsf{y}=-x+6\quad[2]$
+
+::: {.fragment}
+
+$\mathsf{(-x+6)}=3x-2$
+
+[Replace $y$ in [1] using [2].]{.annotation}
+
+:::
+::: {.fragment}
+
+$8=4x$
+
+:::
+::: {.fragment}
+
+$x=2$
+
+:::
+::: {.fragment}
+
+$y=3\mathbf{(2)}-2=4$
+
+:::
+::: {.fragment}
+
+$(x,y)=(2,4)$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn · about 90 seconds</h3>
+
+$\mathbf{x}=3-2y,\qquad\mathbf{x}=y-3$
+
+<p class="checkpoint">Checkpoint: the same whole variable is by itself in both equations.</p>
+
+1. Identify the isolated variable.
+2. Replace it using the expression from the other equation.
+3. Solve for the first unknown.
+4. Substitute back to find the second unknown.
+
+[Give your answer in $(x,y)$ order.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x$ is by itself in both equations.
+
+$\begin{aligned}
+\mathbf{(y-3)}&=3-2y\\
+3y&=6\\
+y&=2\\
+x&=\mathsf{(2)}-3=-1
+\end{aligned}$
+
+$(x,y)=(-1,2)$
+
+:::
+:::::
+::::::

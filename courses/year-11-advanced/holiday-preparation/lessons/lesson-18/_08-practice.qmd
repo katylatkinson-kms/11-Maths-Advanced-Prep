@@ -1,0 +1,25 @@
+## Textbook practice {#practice .substitution-practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024). **Exercise 1I, printed p. 59**.
+
+| Time | Core practice |
+|:--|:--|
+| 15 min | **Q1(a, e, f, g, j).** Replace either variable with a bracketed expression; handle positive and negative multipliers. |
+| 10 min | **Q2(b, c, f).** Equate expressions for the same variable, including a fractional coefficient. |
+| 10 min | **Q3(a–c).** Form and solve the earnings equations. Explain what both values mean, including their units. |
+| 5 min | Check against the **answers on p. 868**. Find your first incorrect line and redo any part you missed. |
+
+**For each pair:**
+
+1. Write $x=$ or $y=$ (or the relevant variable), with coefficient $1$.
+2. Replace that variable with its **whole bracketed expression** in the other equation.
+3. Solve for both unknowns.
+4. Check both original equations using bracketed values.
+
+For Q1–2, record your answer in $(x,y)$ order. Graphical checking is optional.
+
+**If you get stuck:** revisit slide 2 for isolating a variable, slide 3 for brackets, slide 4 for rearranging, slide 5 for the same subject or slide 6 for checking both equations.
+
+**Optional extension:** p. 59, **Q4**, the ages problem. Find both ages before answering the question about their difference.
+
+[Return to the simultaneous equations unit](../units/simultaneous-equations.qmd) · [Return to program](/index.qmd)

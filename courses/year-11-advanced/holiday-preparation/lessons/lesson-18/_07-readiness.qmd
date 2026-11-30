@@ -1,0 +1,47 @@
+## Ready to practise? {#readiness .simultaneous-substitution .substitution-readiness}
+
+Solve $y=2x-3$ and $3x-2y=4$ **on paper**, then choose the ordered pair. Check that a whole variable is isolated before substituting.
+
+<div class="index-check" role="group" aria-label="Choose the simultaneous solution in x y order">
+
+<button type="button" data-choice="a" aria-pressed="false">A. $(1,2)$</button>
+<button type="button" data-choice="b" aria-pressed="false">B. $(-10,-23)$</button>
+<button type="button" data-choice="c" aria-pressed="false">C. $(-2,-7)$</button>
+<button type="button" data-choice="d" aria-pressed="false">D. $(2,1)$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite" aria-atomic="true">
+<div data-result="a" hidden>
+
+**Check the order.** An ordered pair is $(x,y)$, with $x$ first. Label each value in your working, then retry.
+
+</div>
+<div data-result="b" hidden>
+
+**Check the expansion of the whole bracket.** $-2(2x-3)=-4x+6$ because $-2(-3)=+6$. Correct that sign and try again.
+
+</div>
+<div data-result="c" hidden>
+
+**Check the final division.** From $-x=-2$, divide both sides by $-1$. Recalculate $y$ using your corrected $x$, then retry.
+
+</div>
+<div data-result="d" hidden>
+
+**Correct.** $y$ is already by itself, so replace it in the second equation.
+
+$\begin{aligned}
+3x-2\mathsf{(2x-3)}&=4\\
+3x-4x+6&=4\\
+-x&=-2\\
+x&=2\\
+y&=2\mathbf{(2)}-3=1
+\end{aligned}$
+
+$(x,y)=(2,1)$. Both original equations hold: $(1)=2(2)-3$ and $3(2)-2(1)=4$.
+
+</div>
+</div>
+
+<button class="reset-check" type="button" hidden>Try again from the start</button>

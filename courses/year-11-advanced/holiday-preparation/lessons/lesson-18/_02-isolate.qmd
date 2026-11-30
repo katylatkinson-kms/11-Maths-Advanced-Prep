@@ -1,0 +1,22 @@
+## Is the whole variable by itself? {#isolate .simultaneous-substitution .substitution-isolate}
+
+For substitution, first write **$x=\text{expression}$** or **$y=\text{expression}$**. The isolated variable must have coefficient $1$.
+
+From $2x+y=8$:
+
+| Rearrangement | Ready to replace a variable? |
+|:--|:--|
+| $\mathsf{y}=8-2x$ | **Yes.** The whole variable $y$ is by itself. |
+| $\mathbf{x}=\dfrac{8-y}{2}$ | **Yes.** The whole variable $x$ is by itself. |
+| $2x=8-y$ | **Not yet.** This gives an expression for $2x$, not for $x$. |
+| $8=2x+y$ | **Not yet.** Neither variable is isolated. |
+
+::: {.fragment}
+
+Using $\mathsf{y}=8-2x$ in the **other equation**, $3x-2\mathsf{y}=4$:
+
+$$3x-2\mathsf{(8-2x)}=4.$$
+
+The **whole bracket replaces $y$**. The coefficient $2$ still multiplies it. We now have an equation with only $x$.
+
+:::

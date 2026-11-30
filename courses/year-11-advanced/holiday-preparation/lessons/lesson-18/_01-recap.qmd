@@ -1,0 +1,28 @@
+## One pair that satisfies both equations {#recap .simultaneous-substitution .substitution-intro}
+
+**Lesson 18 · Simultaneous equations by substitution · About 18–20 minutes**
+
+**We are learning to** solve simultaneous linear equations by substitution.
+
+**I can** isolate one variable, substitute a bracketed expression, find both unknowns and check the ordered pair in both original equations.
+
+:::: {.meaning-grid}
+::: {}
+
+A simultaneous solution makes **both equations true at the same time**.
+
+On a graph, it is the point where the two lines meet. Write the answer in **$(x,y)$ order**: $x$ first, then $y$.
+
+Finding only one unknown is unfinished work.
+
+:::
+::: {}
+
+<img src="../../../../assets/simultaneous-solution.svg" alt="The lines y equals 2x plus 1 and x minus 2y equals negative 11 meet at the point (3, 7), which satisfies both equations.">
+
+:::
+::::
+
+**Our starting checkpoint:** get $x=$ or $y=$ with that variable **by itself**, then replace it in the **other equation**.
+
+Have paper ready. Use **Next** for each step and attempt each **Your turn** before revealing the working.
