@@ -1,0 +1,37 @@
+## Check your coordinate pairs
+
+For $y=x^2$ and $y=2x+8$, which answer gives every intersection?
+
+<div class="index-check" role="group" aria-label="Choose one answer">
+
+<button type="button" data-choice="a" aria-pressed="false">A. $x=-2,4$</button>
+<button type="button" data-choice="b" aria-pressed="false">B. $(-2,16)$ and $(4,4)$</button>
+<button type="button" data-choice="c" aria-pressed="false">C. $(4,16)$ only</button>
+<button type="button" data-choice="d" aria-pressed="false">D. $(-2,4)$ and $(4,16)$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite">
+<div data-result="a" hidden>
+
+You found both roots. Substitute each to find its matching $y$.
+
+</div>
+<div data-result="b" hidden>
+
+Keep each $x$ with its own square: $(-2)^2=4$.
+
+</div>
+<div data-result="c" hidden>
+
+The discriminant predicted two points. Revisit $x+2=0$.
+
+</div>
+<div data-result="d" hidden>
+
+Correct. For $x=-2$, both equations give $4$. For $x=4$, both give $16$.
+
+</div>
+</div>
+
+<button type="button" class="reset-check" hidden>Try again</button>

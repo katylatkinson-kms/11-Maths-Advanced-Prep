@@ -1,0 +1,35 @@
+---
+pagetitle: "Lesson 19 | Simultaneous equations by elimination"
+order: 19
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-19/_01-recall.qmd >}}
+
+{{< include lesson-19/_02-immediate.qmd >}}
+
+{{< include lesson-19/_03-choose.qmd >}}
+
+{{< include lesson-19/_04-scale-one.qmd >}}
+
+{{< include lesson-19/_05-scale-check.qmd >}}
+
+{{< include lesson-19/_06-scale-both.qmd >}}
+
+{{< include lesson-19/_07-sign-error.qmd >}}
+
+{{< include lesson-19/_08-pricing.qmd >}}
+
+{{< include lesson-19/_09-practice.qmd >}}

@@ -1,0 +1,43 @@
+## Readiness check
+
+Find all intersections of $y=x^2-2$ and $x+y=4$.
+
+1. Predict the number of intersections.
+2. Solve on paper.
+3. Check each point in both equations.
+
+::: {.fragment}
+
+Rearrange the line: $y=4-x$.
+
+:::
+
+::: {.fragment}
+
+Set $x^2-2=4-x$. Then $x^2+x-6=0$.
+
+:::
+
+::: {.fragment}
+
+Predict: $\Delta=1-4(1)(-6)=25>0$. Expect two points.
+
+:::
+
+::: {.fragment}
+
+$(x+3)(x-2)=0$, so $x=-3$ or $x=2$.
+
+:::
+
+::: {.fragment}
+
+For $(-3,7)$: $(-3)^2-2=7$ and $-3+7=4$.
+
+:::
+
+::: {.fragment}
+
+For $(2,2)$: $2^2-2=2$ and $2+2=4$.
+
+:::

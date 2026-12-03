@@ -1,0 +1,65 @@
+## Spot the mistake
+
+A student chose subtraction and wrote:
+
+::: {.equation-row}
+[①]{.row-op} [$4x$]{.term} [$+3y$]{.term} [$=$]{.term} [$14$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$-2x$]{.term} [$+3y$]{.term} [$=$]{.term} [$2$]{.term}
+:::
+
+::: {.equation-row .elimination-result}
+[① − ②]{.row-op} [$2x$]{.term} []{.term} [$=$]{.term} [$12$]{.term}
+:::
+
+1. Is subtraction the right choice?
+2. Correct the first incorrect column.
+
+::: {.fragment}
+
+The $y$-terms cancel: $3y-(+3y)=0$.
+
+:::
+
+::: {.fragment}
+
+In the $x$-column, $4x-(-2x)=4x+2x=6x$.
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row .elimination-result}
+[① − ②]{.row-op} [$6x$]{.term} []{.term} [$=$]{.term} [$12$]{.term}
+:::
+
+Hence $x=2$.
+
+:::
+
+::: {.fragment}
+
+**Retry.** Subtract ② from ①.
+
+::: {.equation-row}
+[①]{.row-op} [$5x$]{.term} [$-3y$]{.term} [$=$]{.term} [$10$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$2x$]{.term} [$-3y$]{.term} [$=$]{.term} [$1$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row .elimination-result}
+[① − ②]{.row-op} [$3x$]{.term} []{.term} [$=$]{.term} [$9$]{.term}
+:::
+
+Here $-3y-(-3y)=0$.
+
+:::

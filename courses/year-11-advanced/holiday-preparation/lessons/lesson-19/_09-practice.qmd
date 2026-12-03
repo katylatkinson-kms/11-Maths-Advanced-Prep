@@ -1,0 +1,12 @@
+## Textbook practice {#practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024).
+
+| Time | Core practice |
+|:--|:--|
+| 8 min | Exercise 1J, p. 63, Q1(a, e, k). Mark add or subtract in the margin. |
+| 15 min | Exercise 1J, p. 63, Q2(b, d), Q3(a, d). Show each scaled row. |
+| 12 min | Exercise 1J, p. 64, Q5 and Q7. Model the prices, then diagnose a sign error. |
+| 5 min | Substitute one solution into both original equations. Redo a missed step. |
+
+[Return to Unit 5](../units/simultaneous-equations.qmd)

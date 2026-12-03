@@ -1,0 +1,57 @@
+## Which operation eliminates y?
+
+**System A**
+
+::: {.equation-row}
+[①]{.row-op} [$2x$]{.term} [$+3y$]{.term} [$=$]{.term} [$12$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$5x$]{.term} [$-3y$]{.term} [$=$]{.term} [$15$]{.term}
+:::
+
+**System B**
+
+::: {.equation-row}
+[①]{.row-op} [$2x$]{.term} [$+3y$]{.term} [$=$]{.term} [$12$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$5x$]{.term} [$+3y$]{.term} [$=$]{.term} [$15$]{.term}
+:::
+
+Choose an operation for each system.
+
+<div class="index-check" role="group" aria-label="Choose one answer">
+
+<button type="button" data-choice="a" aria-pressed="false">A. Add both</button>
+<button type="button" data-choice="b" aria-pressed="false">B. A add, B subtract</button>
+<button type="button" data-choice="c" aria-pressed="false">C. A subtract, B add</button>
+<button type="button" data-choice="d" aria-pressed="false">D. Subtract both</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite">
+<div data-result="a" hidden>
+
+Adding works in A. In B it gives $6y$. Try B again.
+
+</div>
+<div data-result="b" hidden>
+
+Correct. A gives $3y+(-3y)=0$. B gives $3y-(+3y)=0$.
+
+</div>
+<div data-result="c" hidden>
+
+Both choices give $6y$. Look for zero.
+
+</div>
+<div data-result="d" hidden>
+
+Subtracting works in B. In A it gives $3y-(-3y)=6y$. Try A again.
+
+</div>
+</div>
+
+<button type="button" class="reset-check" hidden>Try again</button>

@@ -1,0 +1,79 @@
+## Eliminate one variable
+
+Look down the $y$-column. Which operation gives zero?
+
+:::::: {.example-pair}
+
+::::: {.model}
+
+<h3>Worked example</h3>
+
+::: {.equation-row}
+[①]{.row-op} [$2x$]{.term} [$+3y$]{.term} [$=$]{.term} [$16$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$x$]{.term} [$-3y$]{.term} [$=$]{.term} [$-10$]{.term}
+:::
+
+
+::: {.fragment}
+
+::: {.equation-row .elimination-result}
+[① + ②]{.row-op} [$3x$]{.term} []{.term} [$=$]{.term} [$6$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+$x=2$. In ①, $4+3y=16$, so $y=4$.
+
+:::
+
+::: {.fragment}
+
+$(x,y)=(2,4)$.
+
+:::
+
+:::::
+
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+::: {.equation-row}
+[①]{.row-op} [$2x$]{.term} [$+3y$]{.term} [$=$]{.term} [$16$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$x$]{.term} [$+3y$]{.term} [$=$]{.term} [$14$]{.term}
+:::
+
+
+Solve on paper before selecting Next.
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row .elimination-result}
+[① − ②]{.row-op} [$x$]{.term} []{.term} [$=$]{.term} [$2$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+$2+3y=14$, so $y=4$. Both systems give $(2,4)$.
+
+:::
+
+:::::
+
+::::::

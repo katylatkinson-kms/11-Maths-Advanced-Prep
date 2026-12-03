@@ -68,3 +68,12 @@
     overscroll-behavior: contain;
   }
 }
+
+.reveal .equation-row p { display: grid; grid-template-columns: 6em 2.6em 3em 1.2em 2em; align-items: baseline; margin: .12em 0; }
+.reveal .equation-row .term { text-align: right; }
+.reveal .row-op { color: #a63229; font-size: .85em; font-weight: 650; }
+.reveal .intersection-panels p { display: flex; gap: .4em; }
+.reveal .intersection-panels img { width: 32%; margin: 0; }
+.reveal .model img[src*="intersections/coordinates"] { width: 65%; margin: 0; }
+
+.reveal .elimination-result p { border-top: 1px solid currentColor; width: max-content; padding-top: .12em; }

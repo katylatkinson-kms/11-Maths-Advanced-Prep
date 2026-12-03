@@ -1,0 +1,56 @@
+## Readiness check: canteen prices
+
+Two notebooks and three pens cost $16. Three notebooks and two pens cost $19.
+
+1. Define variables for the two prices.
+2. Stack and solve the equations.
+3. Check both purchases.
+
+::: {.fragment}
+
+Let $n$ and $p$ be the prices in dollars of one notebook and one pen.
+
+::: {.equation-row}
+[①]{.row-op} [$2n$]{.term} [$+3p$]{.term} [$=$]{.term} [$16$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$3n$]{.term} [$+2p$]{.term} [$=$]{.term} [$19$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row}
+[③ = 3 × ①]{.row-op} [$6n$]{.term} [$+9p$]{.term} [$=$]{.term} [$48$]{.term}
+:::
+
+::: {.equation-row}
+[④ = 2 × ②]{.row-op} [$6n$]{.term} [$+4p$]{.term} [$=$]{.term} [$38$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row .elimination-result}
+[③ − ④]{.row-op} []{.term} [$5p$]{.term} [$=$]{.term} [$10$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+$p=2$. In ①, $2n+6=16$, so $n=5$. A notebook costs five dollars and a pen costs two dollars.
+
+:::
+
+::: {.fragment}
+
+Check: $2(5)+3(2)=16$ and $3(5)+2(2)=19$.
+
+:::

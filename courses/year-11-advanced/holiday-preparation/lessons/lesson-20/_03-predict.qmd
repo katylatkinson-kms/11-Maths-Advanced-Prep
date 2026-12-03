@@ -1,0 +1,27 @@
+## Predict before solving
+
+Each distinct real root gives one intersection. Use $\Delta=b^2-4ac$ on the intersection quadratic.
+
+<div class="intersection-panels">
+
+![Parabola y = x² and line y = 2x − 2](../../../../assets/intersections/A.svg) ![Parabola y = x² and line y = 2x − 1](../../../../assets/intersections/B.svg) ![Parabola y = x² and line y = 2x + 3](../../../../assets/intersections/C.svg)
+
+</div>
+
+::: {.fragment}
+
+**Left:** $x^2-2x+2=0$. $\Delta=(-2)^2-4(1)(2)=-4<0$. No real points.
+
+:::
+
+::: {.fragment}
+
+**Middle:** $x^2-2x+1=0$. $\Delta=4-4=0$. One point.
+
+:::
+
+::: {.fragment}
+
+**Right:** $x^2-2x-3=0$. $\Delta=4+12=16>0$. Two points.
+
+:::

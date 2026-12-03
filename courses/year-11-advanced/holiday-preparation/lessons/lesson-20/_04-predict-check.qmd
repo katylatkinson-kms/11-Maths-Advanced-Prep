@@ -1,0 +1,49 @@
+## Check your prediction
+
+How many intersections do $y=x^2$ and $y=4x-4$ have?
+
+<div class="index-check" role="group" aria-label="Choose one answer">
+
+<button type="button" data-choice="a" aria-pressed="false">A. Zero</button>
+<button type="button" data-choice="b" aria-pressed="false">B. One</button>
+<button type="button" data-choice="c" aria-pressed="false">C. Two</button>
+<button type="button" data-choice="d" aria-pressed="false">D. Infinitely many</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite">
+<div data-result="a" hidden>
+
+Recheck the signed constant after rearranging. Is the discriminant negative?
+
+</div>
+<div data-result="b" hidden>
+
+Correct. $x^2-4x+4=0$ gives $\Delta=16-16=0$. A repeated root gives one point.
+
+</div>
+<div data-result="c" hidden>
+
+Two distinct points require a positive discriminant. Calculate $16-16$.
+
+</div>
+<div data-result="d" hidden>
+
+The equations would need to agree for every $x$. Test $x=0$, then calculate the discriminant.
+
+</div>
+</div>
+
+<button type="button" class="reset-check" hidden>Try again</button>
+
+::: {.fragment}
+
+**Retry:** For $y=x^2$ and $y=2x-1$, find the single point.
+
+:::
+
+::: {.fragment}
+
+$x^2-2x+1=(x-1)^2=0$, so $x=1$ and $y=1$. The point is $(1,1)$.
+
+:::

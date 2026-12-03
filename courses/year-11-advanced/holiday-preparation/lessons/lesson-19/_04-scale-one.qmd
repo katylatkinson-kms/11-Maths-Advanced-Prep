@@ -1,0 +1,99 @@
+## Scale one whole equation
+
+:::::: {.example-pair}
+
+::::: {.model}
+
+<h3>Worked example</h3>
+
+::: {.equation-row}
+[① × 2]{.row-op} [$2x$]{.term} [$+y$]{.term} [$=$]{.term} [$7$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$3x$]{.term} [$-2y$]{.term} [$=$]{.term} [$0$]{.term}
+:::
+
+
+::: {.fragment}
+
+Double both sides of ①.
+
+::: {.equation-row}
+[③]{.row-op} [$4x$]{.term} [$+2y$]{.term} [$=$]{.term} [$14$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$3x$]{.term} [$-2y$]{.term} [$=$]{.term} [$0$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row .elimination-result}
+[③ + ②]{.row-op} [$7x$]{.term} []{.term} [$=$]{.term} [$14$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+$x=2$. In ①, $4+y=7$, so $(x,y)=(2,3)$.
+
+:::
+
+:::::
+
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+::: {.equation-row}
+[①]{.row-op} [$2x$]{.term} [$+y$]{.term} [$=$]{.term} [$8$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$3x$]{.term} [$-2y$]{.term} [$=$]{.term} [$5$]{.term}
+:::
+
+
+Solve on paper before selecting Next.
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row}
+[③ = 2 × ①]{.row-op} [$4x$]{.term} [$+2y$]{.term} [$=$]{.term} [$16$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$3x$]{.term} [$-2y$]{.term} [$=$]{.term} [$5$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row .elimination-result}
+[③ + ②]{.row-op} [$7x$]{.term} []{.term} [$=$]{.term} [$21$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+$x=3$, so $6+y=8$. Answer $(3,2)$.
+
+:::
+
+:::::
+
+::::::

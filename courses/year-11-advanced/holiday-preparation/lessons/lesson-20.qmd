@@ -1,0 +1,33 @@
+---
+pagetitle: "Lesson 20 | Intersections of a line and a parabola"
+order: 20
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-20/_01-graphs.qmd >}}
+
+{{< include lesson-20/_02-quadratic.qmd >}}
+
+{{< include lesson-20/_03-predict.qmd >}}
+
+{{< include lesson-20/_04-predict-check.qmd >}}
+
+{{< include lesson-20/_05-solve.qmd >}}
+
+{{< include lesson-20/_06-pairs.qmd >}}
+
+{{< include lesson-20/_07-readiness.qmd >}}
+
+{{< include lesson-20/_08-practice.qmd >}}

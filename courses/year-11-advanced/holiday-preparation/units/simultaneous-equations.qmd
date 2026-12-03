@@ -16,7 +16,7 @@ Isolate a whole variable, substitute its bracketed expression and check both unk
 :::
 
 ::: {.unit-lesson}
-19\. Simultaneous equations by elimination [Planned]{.planned}
+[19. Simultaneous equations by elimination](../lessons/lesson-19.qmd)
 
 Choose a scaling step and solve a pricing problem.
 
@@ -24,7 +24,7 @@ Choose a scaling step and solve a pricing problem.
 :::
 
 ::: {.unit-lesson}
-20\. Intersections of a line and a parabola [Planned]{.planned}
+[20. Intersections of a line and a parabola](../lessons/lesson-20.qmd)
 
 Find all intersection points and check each in both equations.
 

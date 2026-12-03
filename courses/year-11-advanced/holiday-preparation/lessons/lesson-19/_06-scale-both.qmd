@@ -1,0 +1,113 @@
+## Scale both rows
+
+:::::: {.example-pair}
+
+::::: {.model}
+
+<h3>Worked example</h3>
+
+::: {.equation-row}
+[① × 4]{.row-op} [$3a$]{.term} [$+2b$]{.term} [$=$]{.term} [$16$]{.term}
+:::
+
+::: {.equation-row}
+[② × 3]{.row-op} [$4a$]{.term} [$-5b$]{.term} [$=$]{.term} [$6$]{.term}
+:::
+
+
+::: {.fragment}
+
+::: {.equation-row}
+[③]{.row-op} [$12a$]{.term} [$+8b$]{.term} [$=$]{.term} [$64$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row}
+[④]{.row-op} [$12a$]{.term} [$-15b$]{.term} [$=$]{.term} [$18$]{.term}
+:::
+
+Look at the $a$-column. Add or subtract?
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row .elimination-result}
+[③ − ④]{.row-op} []{.term} [$23b$]{.term} [$=$]{.term} [$46$]{.term}
+:::
+
+$8b-(-15b)=23b$.
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row}
+[÷ 23]{.row-op} []{.term} [$b$]{.term} [$=$]{.term} [$2$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+In ①, $3a+4=16$. Hence $(a,b)=(4,2)$.
+
+:::
+
+:::::
+
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+::: {.equation-row}
+[①]{.row-op} [$2x$]{.term} [$+3y$]{.term} [$=$]{.term} [$12$]{.term}
+:::
+
+::: {.equation-row}
+[②]{.row-op} [$3x$]{.term} [$+2y$]{.term} [$=$]{.term} [$13$]{.term}
+:::
+
+
+Solve on paper before selecting Next.
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row}
+[③ = 3 × ①]{.row-op} [$6x$]{.term} [$+9y$]{.term} [$=$]{.term} [$36$]{.term}
+:::
+
+::: {.equation-row}
+[④ = 2 × ②]{.row-op} [$6x$]{.term} [$+4y$]{.term} [$=$]{.term} [$26$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+::: {.equation-row .elimination-result}
+[③ − ④]{.row-op} []{.term} [$5y$]{.term} [$=$]{.term} [$10$]{.term}
+:::
+
+
+:::
+
+::: {.fragment}
+
+$y=2$. In ①, $2x+6=12$, so $(x,y)=(3,2)$.
+
+:::
+
+:::::
+
+::::::

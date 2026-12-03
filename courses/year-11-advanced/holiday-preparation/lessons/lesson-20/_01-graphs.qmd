@@ -1,0 +1,29 @@
+## How many intersection points?
+
+We are learning to predict the number of intersections and find their coordinates. I can use the discriminant, then check every point in both equations.
+
+Count the points the two graphs share in each panel, from left to right.
+
+<div class="intersection-panels">
+
+![Parabola y = x² and line y = 2x − 2](../../../../assets/intersections/A.svg) ![Parabola y = x² and line y = 2x − 1](../../../../assets/intersections/B.svg) ![Parabola y = x² and line y = 2x + 3](../../../../assets/intersections/C.svg)
+
+</div>
+
+::: {.fragment}
+
+**Left: zero.** The line misses the parabola.
+
+:::
+
+::: {.fragment}
+
+**Middle: one.** The line touches the parabola at a single point.
+
+:::
+
+::: {.fragment}
+
+**Right: two.** The line crosses the parabola twice.
+
+:::

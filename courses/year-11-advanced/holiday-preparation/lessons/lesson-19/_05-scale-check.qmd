@@ -1,0 +1,49 @@
+## Check the multiplier
+
+Double every term in $2x-3y=7$.
+
+<div class="index-check" role="group" aria-label="Choose one answer">
+
+<button type="button" data-choice="a" aria-pressed="false">A. $4x-6y=14$</button>
+<button type="button" data-choice="b" aria-pressed="false">B. $4x-3y=14$</button>
+<button type="button" data-choice="c" aria-pressed="false">C. $4x-6y=7$</button>
+<button type="button" data-choice="d" aria-pressed="false">D. $4x+6y=14$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite">
+<div data-result="a" hidden>
+
+Correct. $2(2x-3y)=2(7)$ gives $4x-6y=14$.
+
+</div>
+<div data-result="b" hidden>
+
+Double the $y$-term too.
+
+</div>
+<div data-result="c" hidden>
+
+Double the right-hand side too.
+
+</div>
+<div data-result="d" hidden>
+
+A positive multiplier keeps the $y$-term negative.
+
+</div>
+</div>
+
+<button type="button" class="reset-check" hidden>Try again</button>
+
+::: {.fragment}
+
+Try another on paper: triple $x-2y=5$.
+
+:::
+
+::: {.fragment}
+
+$3(x-2y)=3(5)$ gives $3x-6y=15$.
+
+:::

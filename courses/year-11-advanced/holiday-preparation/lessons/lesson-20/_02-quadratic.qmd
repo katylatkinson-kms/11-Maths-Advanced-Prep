@@ -1,0 +1,23 @@
+## Form the intersection quadratic
+
+At an intersection, both equations give the same $y$ for the same $x$.
+
+Consider $y=x^2$ and $y=2x+3$.
+
+::: {.fragment}
+
+Set the expressions equal: $x^2=2x+3$.
+
+:::
+
+::: {.fragment}
+
+Collect all terms on one side: $x^2-2x-3=0$.
+
+:::
+
+::: {.fragment}
+
+Read the signed coefficients from this equation: $a=1$, $b=-2$, $c=-3$.
+
+:::

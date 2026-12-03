@@ -1,0 +1,12 @@
+## Textbook practice and reflection {#practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024).
+
+| Time | Core practice |
+|:--|:--|
+| 10 min | Exercise 7G, p. 577, Q1(a), Q2(a, b). Write each point as an ordered pair. |
+| 15 min | Exercise 7G, p. 577, Q3(a, b), Q4(a). Use substitution and the quadratic formula where needed. |
+| 10 min | Exercise 7G, p. 577, Q5(a, b, c). Predict the count using the discriminant. |
+| 5 min | Check one point in both equations and complete the [Unit 5 reflection](../units/simultaneous-equations.qmd#reflection). |
+
+Which step can you do independently? Use one practice question as evidence. Record a question you still want to discuss with your teacher.

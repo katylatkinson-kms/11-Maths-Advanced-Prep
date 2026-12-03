@@ -1,0 +1,26 @@
+## Choose an operation
+
+We are learning to solve simultaneous equations by elimination. I can eliminate one variable and check both values.
+
+Which operation makes each pair zero?
+
+1. $+3y$ and $-3y$
+2. $+3y$ and $+3y$
+
+::: {.fragment}
+
+**Opposite coefficients:** add. $3y+(-3y)=0$.
+
+:::
+
+::: {.fragment}
+
+**Equal coefficients:** subtract. $3y-(+3y)=0$.
+
+:::
+
+::: {.fragment}
+
+Different sizes? Multiply a whole equation first, including its right-hand side.
+
+:::
