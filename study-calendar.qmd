@@ -63,7 +63,7 @@ Study from 8–9 am Sydney time. Select a lesson to open it. Tick Done when you 
 <td><div class="study-date"><time datetime="2027-01-20">20</time><label title="Mark lesson 15 complete"><input type="checkbox" data-study-day="15" aria-label="Done with lesson 15"> Done</label></div>
 <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-15.html" aria-label="Lesson 15. Solving by completing the square"><span>Lesson 15</span>Solve by completing the square</a></td>
 <td><div class="study-date"><time datetime="2027-01-21">21</time><label title="Mark lesson 16 complete"><input type="checkbox" data-study-day="16" aria-label="Done with lesson 16"> Done</label></div>
-<a href="courses/year-11-advanced/holiday-preparation/units/quadratics.html" aria-label="Lesson 16. The quadratic formula"><span>Lesson 16</span>Quadratic formula</a> <span class="planned">Planned</span></td>
+<a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-16.html" aria-label="Lesson 16. The quadratic formula"><span>Lesson 16</span>Quadratic formula</a></td>
 <td><div class="study-date"><time datetime="2027-01-22">22</time><label title="Mark lesson 17 complete"><input type="checkbox" data-study-day="17" aria-label="Done with lesson 17"> Done</label></div>
 <a href="courses/year-11-advanced/holiday-preparation/lessons/lesson-17.html" aria-label="Lesson 17. The discriminant and real solutions"><span>Lesson 17</span>Discriminant and real solutions</a></td>
 <td><div class="study-date"><time datetime="2027-01-23">23</time><label title="Mark lesson 18 complete"><input type="checkbox" data-study-day="18" aria-label="Done with lesson 18"> Done</label></div>

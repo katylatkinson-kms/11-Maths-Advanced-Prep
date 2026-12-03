@@ -169,14 +169,15 @@ URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
 END:VEVENT
 BEGIN:VEVENT
 UID:202701-lesson-16@katylatkinson-kms.github.io
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261203T063733Z
+SEQUENCE:1
 DTSTART:20270120T210000Z
 DTEND:20270120T220000Z
 SUMMARY:Lesson 16. The quadratic formula
 DESCRIPTION:Work through the lesson on paper then complete and check your 
  textbook practice.
-URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/yea
- r-11-advanced/holiday-preparation/units/quadratics.html
+URL:https://katylatkinson-kms.github.io/11-Maths-Advanced-Prep/courses/year
+ -11-advanced/holiday-preparation/lessons/lesson-16.html
 END:VEVENT
 BEGIN:VEVENT
 UID:202701-lesson-17@katylatkinson-kms.github.io
